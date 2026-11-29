@@ -1,7 +1,7 @@
 {
-  "generated": "2026-11-28",
+  "generated": "2026-11-29",
   "windowDays": 14,
-  "ledgerRecords": 395,
+  "ledgerRecords": 397,
   "method": "Trajectory compares the last 14 days against the 14 before it. A cluster is called close only when several independent actors repeat the same structural move. Counts are shown so a thin read stays visibly thin.",
   "trajectory": [
     {
@@ -20,9 +20,9 @@
       "id": "governed-autonomy",
       "title": "The product is governed autonomy — capability and its leash shipped together.",
       "trend": "steady",
-      "detail": "36 in the last 14 days vs 35 before.",
+      "detail": "36 in the last 14 days vs 34 before.",
       "recent": 36,
-      "prior": 35,
+      "prior": 34,
       "distinctActors": 14,
       "distinctRegions": 2,
       "signalCount": 4,
@@ -32,9 +32,9 @@
       "id": "gulf-industrialising",
       "title": "The Gulf is industrialising AI — ambition hardening into capacity.",
       "trend": "accelerating",
-      "detail": "24 in the last 14 days vs 14 before.",
+      "detail": "24 in the last 14 days vs 13 before.",
       "recent": 24,
-      "prior": 14,
+      "prior": 13,
       "distinctActors": 9,
       "distinctRegions": 1,
       "signalCount": 6,
@@ -44,10 +44,10 @@
       "id": "labor-structural",
       "title": "The labor story turned structural — from 'does AI help' to 'which functions go away.'",
       "trend": "steady",
-      "detail": "16 in the last 14 days vs 25 before.",
+      "detail": "16 in the last 14 days vs 24 before.",
       "recent": 16,
-      "prior": 25,
-      "distinctActors": 8,
+      "prior": 24,
+      "distinctActors": 9,
       "distinctRegions": 1,
       "signalCount": 2,
       "whatFollows": "What buyers are judged on is changing. Expect roadmaps and RFP language to be rewritten around it within a cycle or two."
@@ -126,7 +126,7 @@
       "id": "agent-capital",
       "label": "Capital forming around agent infrastructure",
       "count": 25,
-      "recent": 8,
+      "recent": 7,
       "distinctActors": 9,
       "distinctRegions": 2,
       "dominantTest": "Money",
@@ -193,8 +193,8 @@
     {
       "id": "agent-payments",
       "label": "Payment rails being rebuilt for machine actors",
-      "count": 7,
-      "recent": 1,
+      "count": 8,
+      "recent": 2,
       "distinctActors": 5,
       "distinctRegions": 2,
       "dominantTest": "Criterion-shift",
@@ -202,6 +202,11 @@
       "gap": "Enough independent actors to bind into a direction — needs an editorial read.",
       "whatFollows": "What buyers are judged on is changing. Expect roadmaps and RFP language to be rewritten around it within a cycle or two.",
       "examples": [
+        {
+          "title": "AI in Finance – News on AI in Banking & Payments",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFA0TGZZMDFwNXpwanlCbURRX2tKNG02bU5uSWdVZTctTThyYU9hMEVzZnNtV2d6V29NRzhaZUF5OXR1SWdvRFhr?oc=5",
+          "date": "November 29, 2026"
+        },
         {
           "title": "PathFin.ai Trial Tests How Banks and Payment Providers Verify AI Agents",
           "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxORnM1YXktcXd1VGF4VVpVbkdVcTVHWHNfbXpVWjh6NlJXelpZbjF6THlmbEhjSDBkcXNJSTJwUGlzOHE5TnRZN1JCTGZkdF9xemtGcEdkOUdFMmNFMFBRdHRIUE1IM3dSRFBQTFB6b1Q3ZXdSaGN4UE1RNTVTYmVBNEV3?oc=5",
@@ -216,11 +221,6 @@
           "title": "Should Government Websites Block Personal AI Agent Transactions?",
           "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPMk96QWlXWXlleDdULTRxeV9ES1gxNlA4dlpGQXViQTVlTkozVTZ1REsxSmlCYzVCVWFxNFVHSUduQ2padU1iYncwSnlqT0lNX0xNbEYyeEdmTGkzQVp0eEY4b3FUNjdIdGJqa1JSLUZCSGNhejVRTmpPTmRYemMwc2x3MXpLRThVZVJnekpMOUpWOTFYenB1bUtlaHYxMVB6YnlEMWpEWVAxcmFtV2JhQW5aNWQtcWZBWkJr?oc=5",
           "date": "October 26, 2026"
-        },
-        {
-          "title": "India plans AI registry as it looks to roll out agentic payments, sources say",
-          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOZThPUFgwTmlDSmg1Sjl2TmtiWXNNbHZDR3I2NnlxNTZ4blJUU1k5cEtGZ3dnVHNXZEljVnJCSnZWMjc0NGZNWEhqcS1lTmxoLTRRZTRvMXZhcEVMZ181SUdVMzFOSVd2ck1NNmtCSXY0VU5XbVA4WjlISE1QcDVEV25tY0JKbS12anMzU1NvRC1Mbm9EVG50Z21WTm1vYW9KbE9nQ0F4NXZCOENaR3laSm40RVltMWtxMmM2cWVRMjRSSkFIX1Z1bGJWV01xZGl0ZU5XNnJBeFhJeDJwOC1ySkpjUWtSb1ZHeFlR0gHwAUFVX3lxTE9ocWhrdkNkcG0zSTU1YnR2U3Y5OEx0TngxSEVUYlkybmpYU0xWbk5xUUwwWVRjS2hkc0JPQ2pvcUVjNHFRSXBzOG16YTNYbjVIa2dobTU1dXAxcE9VWGxKMzQzOTg3dUtFM2tkTm1raDNyRFhCcXJiMW1Vay0xZmwxVGlYVjFFcFpqRzZ2VWVfZXRQRHVhQVBtQVhJVER0YlZPUW9Sck95bWFoMV9URjRLVnBsY05IdzlOYmRyWG5ZXzIzdUl1STZjLVhEUkVQY1pYOGtfMExTUHJlSGlMLTNHTlR3SHRFVDRtaFBoVVoxQg?oc=5",
-          "date": "September 11, 2026"
         }
       ]
     },
@@ -282,16 +282,16 @@
     {
       "theme": "gcc-state-capacity",
       "recent": 23,
-      "prior": 12,
+      "prior": 11,
       "trend": "accelerating",
-      "detail": "23 in the last 14 days vs 12 before."
+      "detail": "23 in the last 14 days vs 11 before."
     },
     {
       "theme": "workflow-economics",
       "recent": 16,
-      "prior": 25,
+      "prior": 24,
       "trend": "steady",
-      "detail": "16 in the last 14 days vs 25 before."
+      "detail": "16 in the last 14 days vs 24 before."
     },
     {
       "theme": "governed-autonomy",
@@ -302,10 +302,10 @@
     },
     {
       "theme": "banking-execution",
-      "recent": 1,
+      "recent": 2,
       "prior": 1,
-      "trend": "steady",
-      "detail": "1 in the last 14 days vs 1 before."
+      "trend": "accelerating",
+      "detail": "2 in the last 14 days vs 1 before."
     },
     {
       "theme": "control-plane",
@@ -333,7 +333,7 @@
     },
     {
       "entity": "Microsoft",
-      "count": 4
+      "count": 5
     },
     {
       "entity": "United Kingdom",
@@ -352,7 +352,7 @@
       "count": 2
     },
     {
-      "entity": "Sovereign AI",
+      "entity": "Google",
       "count": 2
     }
   ]

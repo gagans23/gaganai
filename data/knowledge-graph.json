@@ -1,7 +1,7 @@
 {
-  "generated": "2026-11-28",
+  "generated": "2026-11-29",
   "stats": {
-    "articles": 395,
+    "articles": 397,
     "entities": 48,
     "edges": 90
   },
@@ -9,7 +9,7 @@
     {
       "id": 5,
       "label": "Agents & Applications",
-      "count": 316
+      "count": 318
     },
     {
       "id": 4,
@@ -35,7 +35,7 @@
   "themes": [
     {
       "id": "workflow-economics",
-      "count": 165
+      "count": 166
     },
     {
       "id": "gcc-state-capacity",
@@ -43,7 +43,7 @@
     },
     {
       "id": "banking-execution",
-      "count": 39
+      "count": 40
     },
     {
       "id": "governed-autonomy",
@@ -62,8 +62,8 @@
     {
       "id": "Agents",
       "type": "concept",
-      "count": 244,
-      "score": 18508,
+      "count": 245,
+      "score": 18582,
       "layer": 5,
       "themes": [
         "workflow-economics",
@@ -106,6 +106,21 @@
       "lastSeen": "September 29, 2026"
     },
     {
+      "id": "Google",
+      "type": "bigtech",
+      "count": 31,
+      "score": 2462,
+      "layer": 4,
+      "themes": [
+        "governed-autonomy",
+        "workflow-economics",
+        "control-plane",
+        "gcc-state-capacity"
+      ],
+      "firstSeen": "August 10, 2026",
+      "lastSeen": "September 22, 2026"
+    },
+    {
       "id": "Anthropic",
       "type": "lab",
       "count": 31,
@@ -119,21 +134,6 @@
         "responsible-ai"
       ],
       "firstSeen": "August 01, 2026",
-      "lastSeen": "September 22, 2026"
-    },
-    {
-      "id": "Google",
-      "type": "bigtech",
-      "count": 30,
-      "score": 2388,
-      "layer": 4,
-      "themes": [
-        "governed-autonomy",
-        "workflow-economics",
-        "control-plane",
-        "gcc-state-capacity"
-      ],
-      "firstSeen": "August 10, 2026",
       "lastSeen": "September 22, 2026"
     },
     {
@@ -153,8 +153,8 @@
     {
       "id": "Microsoft",
       "type": "bigtech",
-      "count": 18,
-      "score": 1492,
+      "count": 19,
+      "score": 1566,
       "layer": 5,
       "themes": [
         "workflow-economics",
@@ -711,7 +711,12 @@
     {
       "source": "Agents",
       "target": "Google",
-      "weight": 12
+      "weight": 13
+    },
+    {
+      "source": "Agents",
+      "target": "Microsoft",
+      "weight": 11
     },
     {
       "source": "Agents",
@@ -726,11 +731,6 @@
     {
       "source": "Agents",
       "target": "UAE",
-      "weight": 10
-    },
-    {
-      "source": "Agents",
-      "target": "Microsoft",
       "weight": 10
     },
     {
@@ -784,6 +784,11 @@
       "weight": 5
     },
     {
+      "source": "Google",
+      "target": "Microsoft",
+      "weight": 5
+    },
+    {
       "source": "Agents",
       "target": "IBM",
       "weight": 4
@@ -791,11 +796,6 @@
     {
       "source": "Agents",
       "target": "Amazon",
-      "weight": 4
-    },
-    {
-      "source": "Google",
-      "target": "Microsoft",
       "weight": 4
     },
     {

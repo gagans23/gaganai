@@ -1,17 +1,17 @@
 {
-  "generated": "2026-11-28",
+  "generated": "2026-11-29",
   "month": "2026-06",
   "window": {
     "from": "June 15, 2026",
-    "to": "November 28, 2026"
+    "to": "November 29, 2026"
   },
   "stats": {
-    "stimuli": 395,
-    "signal": 345,
+    "stimuli": 397,
+    "signal": 347,
     "mapped": 19,
     "noise": 50,
     "attractors": 4,
-    "unresolved": 326
+    "unresolved": 328
   },
   "attractors": [
     {
@@ -2421,6 +2421,24 @@
       ]
     },
     {
+      "title": "AI in Finance – News on AI in Banking & Payments",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFA0TGZZMDFwNXpwanlCbURRX2tKNG02bU5uSWdVZTctTThyYU9hMEVzZnNtV2d6V29NRzhaZUF5OXR1SWdvRFhr?oc=5",
+      "layer": 5,
+      "date": "November 29, 2026",
+      "tests": [
+        "Criterion-shift"
+      ]
+    },
+    {
+      "title": "Google introduces fees for high-volume AI agent access to Workspace. Will Microsoft follow suit?",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBham5mQ21nMU9NYVJRRkxnY0RrTVAwamZqR3RRSXFSYWM4LUJNOVB2T0ZtbnNObEZjbFVIMFM1cjZnRV9VdTJVVg?oc=5",
+      "layer": 5,
+      "date": "November 29, 2026",
+      "tests": [
+        "Criterion-shift"
+      ]
+    },
+    {
       "title": "Submer, ACES to boost AI-ready data centre capacity in Saudi Arabia",
       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOVXdwWUZxejBNWFNCRVFlOUlwR3gzdkk3ZFZYRWNxTThTWEVEd3VjTUtyakF2c1A3UGs4MThsWGJZT0FYeXRZRlBDc3NqYU9Zb2VndVEyZXhjX1FLXzhYTWZ3MFZJVkFhd1AyTXRoaVpaa012WnhOTDZ6S3NrVFV0MkhCXzB4RkZpSDZoMy1BNkkwdFA4ZjdjV0tzbFZiN1NwNXd4QzgzdTVhUWNKOW9uY1h3TWJtMTZBbUJrOVlJM3VpNXVLa1J4RkgxUzRLczNF?oc=5",
       "layer": 3,
@@ -3655,11 +3673,11 @@
     }
   ],
   "delta": {
-    "asOf": "2026-11-28",
-    "previous": "2026-11-27",
+    "asOf": "2026-11-29",
+    "previous": "2026-11-28",
     "newSignals": [
-      "Al Masraf Launches 'Omar' Bilingual Voice AI Agent Powered by Ringg AI",
-      "Working with AI"
+      "AI in Finance – News on AI in Banking & Payments",
+      "Google introduces fees for high-volume AI agent access to Workspace. Will Microsoft follow suit?"
     ],
     "removedSignals": [],
     "changes": []
