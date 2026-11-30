@@ -1,17 +1,17 @@
 {
-  "generated": "2026-11-29",
+  "generated": "2026-11-30",
   "month": "2026-06",
   "window": {
     "from": "June 15, 2026",
-    "to": "November 29, 2026"
+    "to": "November 30, 2026"
   },
   "stats": {
-    "stimuli": 397,
-    "signal": 347,
+    "stimuli": 400,
+    "signal": 350,
     "mapped": 19,
     "noise": 50,
     "attractors": 4,
-    "unresolved": 328
+    "unresolved": 331
   },
   "attractors": [
     {
@@ -679,6 +679,17 @@
       ]
     },
     {
+      "title": "Sovereign, agentic and AI-ready data: the world’s largest tech show maps the biggest infrastructure shifts",
+      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQOFc5azU4V0lVMzVGclYwY0U0QWYxeWxqdW5SQjZfMjdHcG5ZTVU0V0o1SU1LRjBkTi1nT1ZNbzI2RXktWW9DV3M1ZUtUMGxoWE9VRFczb2lFUFkzZFJpLUZybzJZSmlfaGZuVElNN2lPQUZtb0ZkUGpYWTY4SGRKWHdxTDJsT2cxTktaVy1CS0s4TVNJeG1QMGNIci1Wd3RPa1RiUkRRVWNKY2p5Q2NpajhHQU04SVVGTjJkWDZ3MlZkWlVhMEJuNGw0TkJxTml2Q1BiYjE0eHAzdVFYS1FFSzE2d0Exd1BhSUptMDY2SjlvcHY0Vi1ISTlUUFNWQQ?oc=5",
+      "layer": 5,
+      "date": "November 30, 2026",
+      "tests": [
+        "Machinery",
+        "Criterion-shift",
+        "Corroboration"
+      ]
+    },
+    {
       "title": "HCLSoftware to Acquire Robotiq.ai to Strengthen Enterprise Agentic Automation",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSG5KUGJQaE4xU1VlRjZORHdzeUlzQ3Nha1Baanl0eWk5eVluTl9nRUd6NWFkYWVjbWt2b0FIa1BMTk8wWXJTM1QtczFvck9EdS1icEJwTS1XalJfN0oyX1NQUjBqeWktdFVjY2RmVko0d0V4eFVfRmw3VnNBWFN6S0xUN0JLUnV2RWdyV2pMcl9YU2prV1pYTjZjUGdGR3ZzdGR3ZFBjZTZSTWt3WEMyMFNB?oc=5",
       "layer": 5,
@@ -1124,6 +1135,16 @@
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOYVJMMm1qb0RDd2IyaFFJV25zZGRrTHg2eWl0cnA3VHZkODNMQldqTjkyenl0Q0xpd3AyTmlwWVRNdmJSWFhKeVhRS09kN19pNjIyaTlKR0xOWFBwNFBmVEd1NzU5Snh3WVNkR2Q2azU4QjFVWFUyWkxqSUxzOHl1S2cxd3Q4VXgtZ3JwRlNJV1RxdV9xaXNsTmRoYUFLOGpMVFpKTlpqdFpkekNCMDJUbTlpQQ?oc=5",
       "layer": 5,
       "date": "November 27, 2026",
+      "tests": [
+        "Mandate",
+        "Corroboration"
+      ]
+    },
+    {
+      "title": "Rapyder Opens Dubai Office to Expand Cloud and AI Services Across the UAE and Saudi Arabia",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPMGcwaVNwaV90Q2YwU1EzUVJqMUd0UUVBZ3V5QVFuaGdVa2xwUUxSRW01aHBtQTdJdzlZVHBTbHZGREJEaVAyQUtiY3BtcjJQVVpib2JsUTZvYmk2T0ZHWnJERnQ2cTFYM2lXcHlPeXd1ZVZoU2RWdmx3OUREeVd1dURlMUhVUlhhUktkUU0ySTRPeUR0S0I2QVpVUXlUcjlBNVVpaXloWDRJUmZ1OS1tNHBsa1d0cG1VeV9acDlkV0Uzb1U5dFJRWNIBzgFBVV95cUxOWk1haUdMLVRYS2RscTltMDFsLUI4QS1oQkI1dkJJZFo3ZnYzcXlCNUVaRnBOMWJ4d1YwVEtDb0RTUnNmSWN3V2tzYmlkZUJZeGE3M0Y1cTZ3ZlR6U19Mb0dSOV9nLWFmSEd4S1hRVUxUZkFjSl9iVmp1bVoyZWtZVWFkXzc3TUhHcUVpZ0FWZzBwM1ZtQTNpRGFxaUZsclIxLUQtWEY2bS1DTVNLcDYwSFBHMkdYTlpYVDctbGNadU1Bbk1ONUFKdHM1ZlpUZw?oc=5",
+      "layer": 3,
+      "date": "November 30, 2026",
       "tests": [
         "Mandate",
         "Corroboration"
@@ -2439,6 +2460,15 @@
       ]
     },
     {
+      "title": "Banking's next shift: The rise of Agentic AI",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxORkRYRVBKMlFjVTkzLWczdHNjOGlIM29LMG9pWGpLcEZHeURLRHppN3RyVkZqVUdrdlNCenh5YjJ1anZHZHR3QnZ0S0ljUU9aRUhjeWdxVWJPc0pwRTUxNkFPSkw4MG1hb2x2V014QTE5djlYcUFsZTJhWnNxSXlObEEzcDY4dFNPeHBQVGpDamw2MUcxVkJ1ZC15azFBSEk?oc=5",
+      "layer": 5,
+      "date": "November 30, 2026",
+      "tests": [
+        "Criterion-shift"
+      ]
+    },
+    {
       "title": "Submer, ACES to boost AI-ready data centre capacity in Saudi Arabia",
       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOVXdwWUZxejBNWFNCRVFlOUlwR3gzdkk3ZFZYRWNxTThTWEVEd3VjTUtyakF2c1A3UGs4MThsWGJZT0FYeXRZRlBDc3NqYU9Zb2VndVEyZXhjX1FLXzhYTWZ3MFZJVkFhd1AyTXRoaVpaa012WnhOTDZ6S3NrVFV0MkhCXzB4RkZpSDZoMy1BNkkwdFA4ZjdjV0tzbFZiN1NwNXd4QzgzdTVhUWNKOW9uY1h3TWJtMTZBbUJrOVlJM3VpNXVLa1J4RkgxUzRLczNF?oc=5",
       "layer": 3,
@@ -3673,11 +3703,12 @@
     }
   ],
   "delta": {
-    "asOf": "2026-11-29",
-    "previous": "2026-11-28",
+    "asOf": "2026-11-30",
+    "previous": "2026-11-29",
     "newSignals": [
-      "AI in Finance – News on AI in Banking & Payments",
-      "Google introduces fees for high-volume AI agent access to Workspace. Will Microsoft follow suit?"
+      "Banking's next shift: The rise of Agentic AI",
+      "Rapyder Opens Dubai Office to Expand Cloud and AI Services Across the UAE and Saudi Arabia",
+      "Sovereign, agentic and AI-ready data: the world’s largest tech show maps the biggest infrastructure shifts"
     ],
     "removedSignals": [],
     "changes": []

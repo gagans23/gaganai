@@ -1,15 +1,15 @@
 {
-  "generated": "2026-11-29",
+  "generated": "2026-11-30",
   "stats": {
-    "articles": 397,
+    "articles": 400,
     "entities": 48,
-    "edges": 90
+    "edges": 91
   },
   "layers": [
     {
       "id": 5,
       "label": "Agents & Applications",
-      "count": 318
+      "count": 320
     },
     {
       "id": 4,
@@ -19,7 +19,7 @@
     {
       "id": 3,
       "label": "AI Factories & Cloud",
-      "count": 43
+      "count": 44
     },
     {
       "id": 2,
@@ -39,7 +39,7 @@
     },
     {
       "id": "gcc-state-capacity",
-      "count": 119
+      "count": 121
     },
     {
       "id": "banking-execution",
@@ -47,7 +47,7 @@
     },
     {
       "id": "governed-autonomy",
-      "count": 31
+      "count": 32
     },
     {
       "id": "control-plane",
@@ -62,8 +62,8 @@
     {
       "id": "Agents",
       "type": "concept",
-      "count": 245,
-      "score": 18582,
+      "count": 247,
+      "score": 18738,
       "layer": 5,
       "themes": [
         "workflow-economics",
@@ -94,8 +94,8 @@
     {
       "id": "UAE",
       "type": "place",
-      "count": 31,
-      "score": 2673,
+      "count": 32,
+      "score": 2765,
       "layer": 5,
       "themes": [
         "gcc-state-capacity",
@@ -224,6 +224,20 @@
       "lastSeen": "October 21, 2026"
     },
     {
+      "id": "Saudi Arabia",
+      "type": "place",
+      "count": 8,
+      "score": 704,
+      "layer": 3,
+      "themes": [
+        "gcc-state-capacity",
+        "governed-autonomy",
+        "banking-execution"
+      ],
+      "firstSeen": "August 14, 2026",
+      "lastSeen": "October 17, 2026"
+    },
+    {
       "id": "Amazon",
       "type": "bigtech",
       "count": 8,
@@ -261,20 +275,6 @@
       ],
       "firstSeen": "August 02, 2026",
       "lastSeen": "September 29, 2026"
-    },
-    {
-      "id": "Saudi Arabia",
-      "type": "place",
-      "count": 7,
-      "score": 612,
-      "layer": 3,
-      "themes": [
-        "gcc-state-capacity",
-        "banking-execution",
-        "governed-autonomy"
-      ],
-      "firstSeen": "August 14, 2026",
-      "lastSeen": "October 17, 2026"
     },
     {
       "id": "ADIB",
@@ -1021,6 +1021,11 @@
     {
       "source": "Amazon",
       "target": "Meta",
+      "weight": 1
+    },
+    {
+      "source": "Saudi Arabia",
+      "target": "UAE",
       "weight": 1
     },
     {
