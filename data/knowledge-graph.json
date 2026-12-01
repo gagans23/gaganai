@@ -1,7 +1,7 @@
 {
-  "generated": "2026-11-30",
+  "generated": "2026-12-01",
   "stats": {
-    "articles": 400,
+    "articles": 405,
     "entities": 48,
     "edges": 91
   },
@@ -9,7 +9,7 @@
     {
       "id": 5,
       "label": "Agents & Applications",
-      "count": 320
+      "count": 324
     },
     {
       "id": 4,
@@ -19,7 +19,7 @@
     {
       "id": 3,
       "label": "AI Factories & Cloud",
-      "count": 44
+      "count": 45
     },
     {
       "id": 2,
@@ -35,11 +35,11 @@
   "themes": [
     {
       "id": "workflow-economics",
-      "count": 166
+      "count": 167
     },
     {
       "id": "gcc-state-capacity",
-      "count": 121
+      "count": 125
     },
     {
       "id": "banking-execution",
@@ -62,8 +62,8 @@
     {
       "id": "Agents",
       "type": "concept",
-      "count": 247,
-      "score": 18738,
+      "count": 251,
+      "score": 19046,
       "layer": 5,
       "themes": [
         "workflow-economics",
@@ -94,8 +94,8 @@
     {
       "id": "UAE",
       "type": "place",
-      "count": 32,
-      "score": 2765,
+      "count": 33,
+      "score": 2853,
       "layer": 5,
       "themes": [
         "gcc-state-capacity",
@@ -169,8 +169,8 @@
     {
       "id": "United States",
       "type": "place",
-      "count": 16,
-      "score": 1296,
+      "count": 17,
+      "score": 1374,
       "layer": 5,
       "themes": [
         "gcc-state-capacity",
@@ -179,7 +179,7 @@
         "banking-execution",
         "control-plane"
       ],
-      "firstSeen": "July 31, 2026",
+      "firstSeen": "December 01, 2026",
       "lastSeen": "September 11, 2026"
     },
     {
@@ -521,7 +521,7 @@
         "workflow-economics"
       ],
       "firstSeen": "July 27, 2026",
-      "lastSeen": "November 27, 2026"
+      "lastSeen": "December 01, 2026"
     },
     {
       "id": "Core42",
@@ -715,6 +715,11 @@
     },
     {
       "source": "Agents",
+      "target": "United States",
+      "weight": 11
+    },
+    {
+      "source": "Agents",
       "target": "Microsoft",
       "weight": 11
     },
@@ -731,11 +736,6 @@
     {
       "source": "Agents",
       "target": "UAE",
-      "weight": 10
-    },
-    {
-      "source": "Agents",
-      "target": "United States",
       "weight": 10
     },
     {

@@ -1,17 +1,17 @@
 {
-  "generated": "2026-11-30",
+  "generated": "2026-12-01",
   "month": "2026-06",
   "window": {
     "from": "June 15, 2026",
-    "to": "November 30, 2026"
+    "to": "December 01, 2026"
   },
   "stats": {
-    "stimuli": 400,
-    "signal": 350,
+    "stimuli": 405,
+    "signal": 355,
     "mapped": 19,
     "noise": 50,
     "attractors": 4,
-    "unresolved": 331
+    "unresolved": 336
   },
   "attractors": [
     {
@@ -1717,6 +1717,51 @@
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQMmFHRmY3SHRBT1RBS20xUDFIRExSWHdHSm41dE96NmZ2TjRGZnA2VHFoWG1MZ0pVQ2ZrNGNhV3NDdEhCbEM4dm91b1hpdnVIbXI4NDFhcjR6QUtDQlJNbXp5Z2x6ZDNjLXNjS3lZN3Exa2JxcHBuU05LUm9zNWlzSFE4dTdJc2lUdXJiUg?oc=5",
       "layer": 5,
       "date": "August 30, 2026",
+      "tests": [
+        "Criterion-shift"
+      ]
+    },
+    {
+      "title": "AI shopping agents and the race to zero inflation",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUmJaNWl5ZmJQdDNHU1NKckZaX0tfUVlrNHNzUkgxZ3NxNlVuWHB1OTRuMU5MeHY3Y1h2YXVQVXZhYVhLQVhOdFg3cTVlN3RkbmdQTm5TbUVScmNZMlh2d0R6YWNHZUdDdUNvOUhIaUxudDQ3SldoaDFXLVMzdUgyTk1pcGhEbjc1akZCUUoxUFBtZ0hWVTJHZU1HWWhiRUgwVl9aUHRaTVFlMW9YWHNCMkpYRUJYcnUxdUVzQw?oc=5",
+      "layer": 5,
+      "date": "December 01, 2026",
+      "tests": [
+        "Criterion-shift"
+      ]
+    },
+    {
+      "title": "Agentic AI in Banking 2027: Why AI Agents Will Not Run Your Finances Any Time Soon",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNU5iQTJsMUlHX3hkVE5ELVM0SVhtN1FCSGRCeml6VGpHSXBiSUlvbUgycVBDOW92NkNwcVA2TE43ZmU3eU1obzd4em4zT29EM2tpZXRkMlBqMy1ZYlhHUDZWYWlSZXpGaVJYMXpEcjdFX3V2WGQ5Rmt1a2JtTmh2bXRpTWc4M0J0b2hPaFd2bkpoS0Q0dDA0MUtSRnZrN204dHg5bmRSbTJET0VwRDN4eXk0RmNKWURSbkRWc05mZ20?oc=5",
+      "layer": 5,
+      "date": "December 01, 2026",
+      "tests": [
+        "Criterion-shift"
+      ]
+    },
+    {
+      "title": "Even the best AI agents struggle with everyday life",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPaUpPVFFPTnhESWdjcjQ0NVZaOU9EV2JJaWZjS21OOFBYQUUwZlVNU3FBdXlZZExqb0puYk1ocG9yTEZPZkJXV1NVUm9hYTdJN0MwQktWRE5DZkFzMkp5eG4wdDdoRGp0Q3hqeWhUazRLMVJaTHlaSl9saUJkRDNpLTNRX21wM21ocWJRRVhfWQ?oc=5",
+      "layer": 5,
+      "date": "December 01, 2026",
+      "tests": [
+        "Criterion-shift"
+      ]
+    },
+    {
+      "title": "FCA to Financial Firms: Talk to Us Before Installing AI Agents",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZENnMW9HRjQ4anIyZndQSmhBNE80OTVtOWtIT0NPX3ZfNGl1dWJ4a0lSTVN5NVhPYWY2Q2NkQ0VVYTVxYVVtQzBud1gxcVpzTlZXVW9ZOW8zY0UySDB5cFhFamY2SmVvbjNKWjhGLTdteHR3Y05LSlhFOExkZ2xNOGwwc2M3eHVBNWU3R1JUSWZyUGdwYkpDMnl6bXJDNVVzT19hbGRzRURxNkVPOUk3ZERpZ25Da1k?oc=5",
+      "layer": 5,
+      "date": "December 01, 2026",
+      "tests": [
+        "Criterion-shift"
+      ]
+    },
+    {
+      "title": "Global AI infrastructure boom takes centre stage at Dubai's GITEX",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQMjJYOHR0REtKWHppckJScnFNM2NoVDZZa3ZMci1VaFFCeFhoemp0enhTR191ZDBQWk42QTFrUUY0c0dSd3RJSTFXVmNpcTdhTWFWTHBOTGJaTEg2a3l2QTdEZVoybzZQTUhsang1WW9hc2hrLTR2Mk9LYkNiU0JKMV9WdjBqR05taS1hRDZSY2JIeFlSVFJnRjNyMHAzU05tdnZVeks5UDNNM2FLODVFS1htelBzQUhuWnNhQTlEZi1DUU43bDVvUnlXOVU?oc=5",
+      "layer": 3,
+      "date": "December 01, 2026",
       "tests": [
         "Criterion-shift"
       ]
@@ -3703,12 +3748,14 @@
     }
   ],
   "delta": {
-    "asOf": "2026-11-30",
-    "previous": "2026-11-29",
+    "asOf": "2026-12-01",
+    "previous": "2026-11-30",
     "newSignals": [
-      "Banking's next shift: The rise of Agentic AI",
-      "Rapyder Opens Dubai Office to Expand Cloud and AI Services Across the UAE and Saudi Arabia",
-      "Sovereign, agentic and AI-ready data: the world’s largest tech show maps the biggest infrastructure shifts"
+      "AI shopping agents and the race to zero inflation",
+      "Agentic AI in Banking 2027: Why AI Agents Will Not Run Your Finances Any Time Soon",
+      "Even the best AI agents struggle with everyday life",
+      "FCA to Financial Firms: Talk to Us Before Installing AI Agents",
+      "Global AI infrastructure boom takes centre stage at Dubai's GITEX"
     ],
     "removedSignals": [],
     "changes": []
