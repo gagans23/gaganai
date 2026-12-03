@@ -1,17 +1,17 @@
 {
-  "generated": "2026-12-01",
+  "generated": "2026-12-03",
   "month": "2026-06",
   "window": {
     "from": "June 15, 2026",
-    "to": "December 01, 2026"
+    "to": "December 03, 2026"
   },
   "stats": {
-    "stimuli": 405,
-    "signal": 355,
+    "stimuli": 409,
+    "signal": 358,
     "mapped": 19,
-    "noise": 50,
+    "noise": 51,
     "attractors": 4,
-    "unresolved": 336
+    "unresolved": 339
   },
   "attractors": [
     {
@@ -991,6 +991,26 @@
       ]
     },
     {
+      "title": "OpenAI and AWS expand partnership at re:Invent",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA5MUltdVJJUXpTVGRNalBnY0x4MDcyRlRONVgxY1Y0clZMb0FyZExoOHhlc0pneURkalFuNEZpOGczTkt4c1o4ci11ZVljZ2F0SFlsbEJVOTFDSkJqWkhr?oc=5",
+      "layer": 3,
+      "date": "December 03, 2026",
+      "tests": [
+        "Mandate",
+        "Corroboration"
+      ]
+    },
+    {
+      "title": "What to watch for in production AI at AWS re:Invent 2026",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPcDRHRkRuS29RZGYtUFItUXZlY0JVWGZEUnd5bURqM19ydEZ2eFNqNUFnak12SkxETGdNanhab0wzWU9hWm5pMVU5QVRFN3hILWRGN3JNVEQ3U01xdEt0MDBFM0Z6VDN1WnppMy1IcnZUY1RLQTIyRzFDSV9Jajc2WVBQOGRTbXR5S2JtaV92U3daeHNBSXM2Tm1Md0k?oc=5",
+      "layer": 3,
+      "date": "December 03, 2026",
+      "tests": [
+        "Mandate",
+        "Corroboration"
+      ]
+    },
+    {
       "title": "G42 and Microsoft deepen partnership to keep sensitive AI data inside the UAE",
       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQdUk1MnkySDFNUGVLaFlYY1NtQVRoNHFjMHVtN2xIVlI0OTg2SjQ4dm1mUDdDbklwNFZyS21DZ3pLakxqZFIwVVY5UVpIZEpkQ1A4b3AzMWxhQTJaNlNFUnpXN21VMnA2YzF6dXNGdU44UFJBMVJicnBmT1IycGNhMU9lclgwdnB0amhVcjBDTUY0Sld1cVZTcE5DRkJvR3VRaXVra3NwYndBLTdqM01vVmtZLXloWDNwYWNROUZjcUxJc3FRcy1hWFg2T3BEVFdJYzdhOW5n?oc=5",
       "layer": 3,
@@ -1762,6 +1782,15 @@
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQMjJYOHR0REtKWHppckJScnFNM2NoVDZZa3ZMci1VaFFCeFhoemp0enhTR191ZDBQWk42QTFrUUY0c0dSd3RJSTFXVmNpcTdhTWFWTHBOTGJaTEg2a3l2QTdEZVoybzZQTUhsang1WW9hc2hrLTR2Mk9LYkNiU0JKMV9WdjBqR05taS1hRDZSY2JIeFlSVFJnRjNyMHAzU05tdnZVeks5UDNNM2FLODVFS1htelBzQUhuWnNhQTlEZi1DUU43bDVvUnlXOVU?oc=5",
       "layer": 3,
       "date": "December 01, 2026",
+      "tests": [
+        "Criterion-shift"
+      ]
+    },
+    {
+      "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUmE1b1RJV1g4VmtDUl9uZ2djNGtJR1N0dzNsbGZHb01nZDFIWFF5dFI5T0YzWk9BZktteUxDWGNnU3AwWFpVNlRTaUVVQWVHc1ZxbnVDcVA2NGVseFRxTVMxWW93N3pGelJjME9ZS0V4N0hKb1VfY0U4WmtKRDlkOGFjZTBYM21ZdldFTHhhNW1XNGFzRTVxYWdpRDFQSmRHZG16SUR3SjdESHc?oc=5",
+      "layer": 5,
+      "date": "December 03, 2026",
       "tests": [
         "Criterion-shift"
       ]
@@ -3577,6 +3606,11 @@
       "reason": "Tripped no structural test — capability or commentary. Watch whether it recurs or attaches to a rule, a price, or an institution."
     },
     {
+      "title": "Beyond AI ambition: The Gulf banking imperative",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQWHhEdVdqXzJkRTEtSElpNWpGeFNvdkt0a0ctSVlWMThXQ1JnNVNtTGc1cUNlaWI2NkJsandWWXpZLUp1eEpUcHNPMjktR2pxN2NxQ0ZGdDNQYlJWeWRITldxdHBJZ3NEX29JMjRpRzBZUFByQXRFeEk4WjhJR3ctaHJhUEVuSlF4ZDlSaTFocnhETXR3RGF3?oc=5",
+      "reason": "Tripped no structural test — capability or commentary. Watch whether it recurs or attaches to a rule, a price, or an institution."
+    },
+    {
       "title": "What is Mistral AI? Everything to know about the OpenAI competitor",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOOGFMWVRTUTB1Mm9LMFJBUFQ1RjZ1ckJRSi1JMmtQQWxEVFZNOUlPYW5NYkJmeF9BNU0zaERVdmh1TDVBVGhSZXMwaG5HR0dPeTlmOEt4VE5uNl8weFR4OHlwdlRjNlJBUzd4cWItNGxNWEx5ZHJzc0lUOEcwWmpKbXhpTWlWUENFNVk1akJ1M05hWVhWcUQ2NDZEeXhaaWY5dEE?oc=5",
       "reason": "Tripped no structural test — capability or commentary. Watch whether it recurs or attaches to a rule, a price, or an institution."
@@ -3748,14 +3782,12 @@
     }
   ],
   "delta": {
-    "asOf": "2026-12-01",
-    "previous": "2026-11-30",
+    "asOf": "2026-12-03",
+    "previous": "2026-12-01",
     "newSignals": [
-      "AI shopping agents and the race to zero inflation",
-      "Agentic AI in Banking 2027: Why AI Agents Will Not Run Your Finances Any Time Soon",
-      "Even the best AI agents struggle with everyday life",
-      "FCA to Financial Firms: Talk to Us Before Installing AI Agents",
-      "Global AI infrastructure boom takes centre stage at Dubai's GITEX"
+      "OpenAI and AWS expand partnership at re:Invent",
+      "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
+      "What to watch for in production AI at AWS re:Invent 2026"
     ],
     "removedSignals": [],
     "changes": []
