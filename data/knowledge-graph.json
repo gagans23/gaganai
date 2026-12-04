@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-03",
+  "generated": "2026-12-04",
   "stats": {
-    "articles": 409,
+    "articles": 413,
     "entities": 48,
     "edges": 92
   },
@@ -9,7 +9,7 @@
     {
       "id": 5,
       "label": "Agents & Applications",
-      "count": 326
+      "count": 330
     },
     {
       "id": 4,
@@ -35,7 +35,7 @@
   "themes": [
     {
       "id": "workflow-economics",
-      "count": 168
+      "count": 172
     },
     {
       "id": "gcc-state-capacity",
@@ -62,8 +62,8 @@
     {
       "id": "Agents",
       "type": "concept",
-      "count": 252,
-      "score": 19120,
+      "count": 255,
+      "score": 19342,
       "layer": 5,
       "themes": [
         "workflow-economics",
@@ -139,8 +139,8 @@
     {
       "id": "Governance",
       "type": "concept",
-      "count": 20,
-      "score": 1764,
+      "count": 21,
+      "score": 1838,
       "layer": 5,
       "themes": [
         "responsible-ai",
@@ -212,8 +212,8 @@
     {
       "id": "Amazon",
       "type": "bigtech",
-      "count": 10,
-      "score": 820,
+      "count": 11,
+      "score": 894,
       "layer": 5,
       "themes": [
         "workflow-economics",
@@ -226,8 +226,8 @@
     {
       "id": "United Kingdom",
       "type": "place",
-      "count": 9,
-      "score": 722,
+      "count": 10,
+      "score": 796,
       "layer": 5,
       "themes": [
         "gcc-state-capacity",
@@ -740,23 +740,23 @@
     },
     {
       "source": "Agents",
+      "target": "Governance",
+      "weight": 9
+    },
+    {
+      "source": "Agents",
       "target": "Meta",
       "weight": 8
     },
     {
       "source": "Agents",
-      "target": "Governance",
-      "weight": 8
+      "target": "United Kingdom",
+      "weight": 7
     },
     {
       "source": "GPT",
       "target": "OpenAI",
       "weight": 7
-    },
-    {
-      "source": "Agents",
-      "target": "United Kingdom",
-      "weight": 6
     },
     {
       "source": "Anthropic",
@@ -784,6 +784,11 @@
       "weight": 5
     },
     {
+      "source": "Agents",
+      "target": "Amazon",
+      "weight": 5
+    },
+    {
       "source": "Google",
       "target": "Microsoft",
       "weight": 5
@@ -791,11 +796,6 @@
     {
       "source": "Agents",
       "target": "IBM",
-      "weight": 4
-    },
-    {
-      "source": "Agents",
-      "target": "Amazon",
       "weight": 4
     },
     {

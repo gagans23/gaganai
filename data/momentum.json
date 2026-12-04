@@ -1,18 +1,18 @@
 {
-  "generated": "2026-12-03",
+  "generated": "2026-12-04",
   "windowDays": 14,
-  "ledgerRecords": 409,
+  "ledgerRecords": 413,
   "method": "Trajectory compares the last 14 days against the 14 before it. A cluster is called close only when several independent actors repeat the same structural move. Counts are shown so a thin read stays visibly thin.",
   "trajectory": [
     {
       "id": "governance-as-infrastructure",
       "title": "Governance is being poured as foundation, not bolted on after.",
-      "trend": "steady",
-      "detail": "1 in the last 14 days vs 1 before.",
-      "recent": 1,
+      "trend": "accelerating",
+      "detail": "3 in the last 14 days vs 1 before.",
+      "recent": 3,
       "prior": 1,
-      "distinctActors": 1,
-      "distinctRegions": 1,
+      "distinctActors": 2,
+      "distinctRegions": 2,
       "signalCount": 7,
       "whatFollows": "A rule turned from suggested to required. Expect procurement gates, audit demands, and evidence requirements to reach vendors next."
     },
@@ -23,7 +23,7 @@
       "detail": "31 in the last 14 days vs 38 before.",
       "recent": 31,
       "prior": 38,
-      "distinctActors": 12,
+      "distinctActors": 13,
       "distinctRegions": 2,
       "signalCount": 4,
       "whatFollows": "A one-off has become an institution. Permanence is the tell: expect standing budget, named owners, and reporting lines to follow."
@@ -32,10 +32,10 @@
       "id": "gulf-industrialising",
       "title": "The Gulf is industrialising AI — ambition hardening into capacity.",
       "trend": "steady",
-      "detail": "22 in the last 14 days vs 19 before.",
-      "recent": 22,
-      "prior": 19,
-      "distinctActors": 7,
+      "detail": "19 in the last 14 days vs 22 before.",
+      "recent": 19,
+      "prior": 22,
+      "distinctActors": 6,
       "distinctRegions": 1,
       "signalCount": 6,
       "whatFollows": "Capital commits before capability exists. Expect capacity, hiring, and vendor consolidation next — and procurement criteria to move once it lands."
@@ -44,10 +44,10 @@
       "id": "labor-structural",
       "title": "The labor story turned structural — from 'does AI help' to 'which functions go away.'",
       "trend": "steady",
-      "detail": "13 in the last 14 days vs 22 before.",
-      "recent": 13,
-      "prior": 22,
-      "distinctActors": 9,
+      "detail": "15 in the last 14 days vs 21 before.",
+      "recent": 15,
+      "prior": 21,
+      "distinctActors": 11,
       "distinctRegions": 1,
       "signalCount": 2,
       "whatFollows": "What buyers are judged on is changing. Expect roadmaps and RFP language to be rewritten around it within a cycle or two."
@@ -91,8 +91,8 @@
     {
       "id": "enterprise-adoption",
       "label": "Agents moving into core enterprise workflow",
-      "count": 35,
-      "recent": 0,
+      "count": 36,
+      "recent": 1,
       "distinctActors": 17,
       "distinctRegions": 2,
       "dominantTest": "Criterion-shift",
@@ -100,6 +100,11 @@
       "gap": "Enough independent actors to bind into a direction — needs an editorial read.",
       "whatFollows": "What buyers are judged on is changing. Expect roadmaps and RFP language to be rewritten around it within a cycle or two.",
       "examples": [
+        {
+          "title": "RBI Allows Foreign Banks Group-Wide Risk Management, Updates AI Rules",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPSUlxNnJ3QUhfV3k5U09DRktWVFBaZ0hKeE5BeGQ0M0FjeDdXTjkwRGZON2lvRHVYbXBCbW9qaFRIUmZPUGRYQ2Z3RFZKUUdZRklpMm44bWNFdzZXNXMySWdzbFJiNHY2bG9HUzVQeEJjbHRmRmZzUU91dFV0ODdSV3phMnpkQk1iZElvT2RLNS1SWE52TExXdE1GdHgtNWpRclFYQXFYTU5kZnJmZzNnN1N3aFZqa1JEMXJJb9IBwgFBVV95cUxOY3JlT3E0Ym4waHc3YzFkcWY5bFlZYk5mM3BlTHBvNWpURVdFcS14LVM3MS1jaVFsMFNjdEUtODlpazVRNW03djFqTkZPaHpCc1lwbTNVYjNtMVFTTlZuUlZGblBHQ0FxYXdjcEdPRXZSZHpvRm54SDhHZHAwaHF4ajVCMDZtUFNHc005WFVVQmFNa0VpRm4zeEZvdEpULUZEWWlXMkdFMS1BMFA3WXNKNFkyS1ZTQnM3bkktcHY1ZzdVQQ?oc=5",
+          "date": "December 04, 2026"
+        },
         {
           "title": "Stitch launches Stitch AI with agents for banking operations",
           "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNeEIzX21pTm5VLXBOZkY1UjVhQmRMWnVXYzdGMlE4YVVsZi1XbHJDM240Q0FDUkliS1ljOVBhRFRJNVY2OVdzeEdqVHQtdDBrUGVoYjBpTlFnT2NfeXpsM1ZZSVN2YzF4SkNaVWpjblVRZnEyendGWEhsbXI4b1JLUXpQTi1sSmVvWmM5eXpCMGlrNWk1WFVlTTUwMDc?oc=5",
@@ -114,11 +119,6 @@
           "title": "Stitch Launches Stitch AI, Bringing Agentic AI Directly Into Banking Operations",
           "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQRU1zT1JEZEkxSmgwc2F2c09FZHJ6dGFyaHVNQmFpZW5VQ2lzZGpuNkFHV3VKbHdVWW9rWmNNZXVid2ZqRURBZUFaZUo2RmE1Z043VXgzUEoyYjJkRXVWN3ZkQUVmNWR0dTQzMHIyNFN5OF9pWGhScnFFMUNBdWhnd0dPRzNtdmhvdlVIVF83RzRTRm1KV2NuckotQWpxeWl4bDhFenN3eFh3M1JwbDBpdEhRT3o5SVAyTUlTTU1aQUVkS0h0NDFpOW5vTzR6QmM?oc=5",
           "date": "November 18, 2026"
-        },
-        {
-          "title": "IBM, Microsoft Launch Agentic AI Platform With Over 6,000 AI Agents",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNdFA1RmRsOVFsUURnd2RwN3JRZ2VYYkpSalpiQy0zQ053dmtyemZ4VXN2S2ZKNkxubGg3blFYLUxaSzNBb1dDSjRlakpMRWEwcUxHd01Rc1M0azlZbjB5dXZTeDdkQ1J3S0dQdnBfTjJjQkxlNGxnZUJuTUxiOUZiNXJhb2lhM0pYNUZpRzdxalY1RTRZRXdBRGZKSEY0MHBmaHlwSFNR?oc=5",
-          "date": "November 16, 2026"
         }
       ]
     },
@@ -126,7 +126,7 @@
       "id": "agent-capital",
       "label": "Capital forming around agent infrastructure",
       "count": 25,
-      "recent": 3,
+      "recent": 2,
       "distinctActors": 9,
       "distinctRegions": 2,
       "dominantTest": "Money",
@@ -261,15 +261,20 @@
     {
       "id": "regulatory-tightening",
       "label": "Supervisors moving from guidance to expectation",
-      "count": 1,
-      "recent": 0,
-      "distinctActors": 1,
-      "distinctRegions": 1,
+      "count": 2,
+      "recent": 1,
+      "distinctActors": 2,
+      "distinctRegions": 2,
       "dominantTest": "Mandate",
-      "readiness": "early",
-      "gap": "Single signal — could be noise until something repeats it.",
+      "readiness": "building",
+      "gap": "2 signals from 2 actor(s); one more independent move would harden it.",
       "whatFollows": "A rule turned from suggested to required. Expect procurement gates, audit demands, and evidence requirements to reach vendors next.",
       "examples": [
+        {
+          "title": "RBI eases rules for foreign banks, sharpens oversight of generative and agentic AI models",
+          "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOWmpjblJFQ1pWblJ0azVLMVdtM2ZRNlp2Z2lqY01EaElYS3VjQmY0REZwTnhWOXoxNk5pZU9oUC1pNVZPZ2VXU0lEV0YydDBWQXFlZ1FXUmF3UndRZVZlMmRqeWJwZm8zOXdVWG8za0VXa0dxaDNrajRSeWl3bkk1aUpZQWJ1Z25qLWxtbEhCbWFTSXByVlF2LXRVVi1sM2ZlbFljRFF6VmN5eS1XMDRMLWVsa2JycHdXSy1zckZ5TWlhWkd6WW5WRURBR0hyeHQ3Wl9lbHp2YndqRF9GRHlGRmNhdzVpcjlJMmlfWTJEZFdaZmJ40gH6AUFVX3lxTE5BTThJTVNwRTdfcDlRNGdCWnFpeWlkdDZINENQZm1lQTl3eTZhd2ZMYkh1VFI5WmduTzdaQXNXYXEwbFdaY3hXRlZvSEZWSTBfQVpiV3ROWmhyVWdBTjVTRU5GYkpaWmtSWUw2cmU2MUN5ZlF6LWloa2tFbF9aT2hRUDRfOHozZlgzU0VVSEdQb2M4TFFQeHdNTkl0enhVdllPWDlPaXh2M0Y0bDhPM2FNbklvOGZBNGNhNXYtOTFCRUZZdGhkSUY2U3JIb0ItRkwyQ3NneHVBNkNscVVnUDBZVkx5S0ZicUo0RjBnMk4wc2x1TGhXM2kwLXc?oc=5",
+          "date": "December 04, 2026"
+        },
         {
           "title": "Sedric Joins American Fintech Council to Scale AI-Driven Compliance Governance",
           "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZDl6anlOaC1ETkFPVTQ3ZTV4bmZoS293QXRjTnlSRWd2cHRsTmtuREI1Z01yMmN6YjFubXRmaU1FMHQ4REtWX1lWVWVpMmw3MXB6NjhMQnFWRVM1UnZ5c0xfNGR2YXd0eGpkNEd0ZVN1bDVGVV9LVDF2TjRGMldRQnh6QlEybFllcjdTYzV1MFQ5VkZHX2V5QkRDM08yYXVROVFLdQ?oc=5",
@@ -281,17 +286,17 @@
   "heat": [
     {
       "theme": "gcc-state-capacity",
-      "recent": 21,
-      "prior": 16,
+      "recent": 18,
+      "prior": 19,
       "trend": "steady",
-      "detail": "21 in the last 14 days vs 16 before."
+      "detail": "18 in the last 14 days vs 19 before."
     },
     {
       "theme": "workflow-economics",
-      "recent": 13,
-      "prior": 22,
+      "recent": 15,
+      "prior": 21,
       "trend": "steady",
-      "detail": "13 in the last 14 days vs 22 before."
+      "detail": "15 in the last 14 days vs 21 before."
     },
     {
       "theme": "governed-autonomy",
@@ -332,19 +337,19 @@
       "count": 5
     },
     {
-      "entity": "OpenAI",
-      "count": 4
-    },
-    {
-      "entity": "Anthropic",
-      "count": 4
-    },
-    {
       "entity": "Amazon",
-      "count": 3
+      "count": 4
     },
     {
       "entity": "United Kingdom",
+      "count": 4
+    },
+    {
+      "entity": "OpenAI",
+      "count": 3
+    },
+    {
+      "entity": "Anthropic",
       "count": 3
     },
     {
@@ -352,8 +357,8 @@
       "count": 2
     },
     {
-      "entity": "Sovereign AI",
-      "count": 1
+      "entity": "Governance",
+      "count": 2
     }
   ]
 }

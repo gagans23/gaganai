@@ -1,17 +1,17 @@
 {
-  "generated": "2026-12-03",
+  "generated": "2026-12-04",
   "month": "2026-06",
   "window": {
     "from": "June 15, 2026",
-    "to": "December 03, 2026"
+    "to": "December 04, 2026"
   },
   "stats": {
-    "stimuli": 409,
-    "signal": 358,
+    "stimuli": 413,
+    "signal": 362,
     "mapped": 19,
     "noise": 51,
     "attractors": 4,
-    "unresolved": 339
+    "unresolved": 343
   },
   "attractors": [
     {
@@ -377,6 +377,17 @@
       "date": "August 25, 2026",
       "tests": [
         "Money",
+        "Criterion-shift",
+        "Corroboration"
+      ]
+    },
+    {
+      "title": "RBI eases rules for foreign banks, sharpens oversight of generative and agentic AI models",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOWmpjblJFQ1pWblJ0azVLMVdtM2ZRNlp2Z2lqY01EaElYS3VjQmY0REZwTnhWOXoxNk5pZU9oUC1pNVZPZ2VXU0lEV0YydDBWQXFlZ1FXUmF3UndRZVZlMmRqeWJwZm8zOXdVWG8za0VXa0dxaDNrajRSeWl3bkk1aUpZQWJ1Z25qLWxtbEhCbWFTSXByVlF2LXRVVi1sM2ZlbFljRFF6VmN5eS1XMDRMLWVsa2JycHdXSy1zckZ5TWlhWkd6WW5WRURBR0hyeHQ3Wl9lbHp2YndqRF9GRHlGRmNhdzVpcjlJMmlfWTJEZFdaZmJ40gH6AUFVX3lxTE5BTThJTVNwRTdfcDlRNGdCWnFpeWlkdDZINENQZm1lQTl3eTZhd2ZMYkh1VFI5WmduTzdaQXNXYXEwbFdaY3hXRlZvSEZWSTBfQVpiV3ROWmhyVWdBTjVTRU5GYkpaWmtSWUw2cmU2MUN5ZlF6LWloa2tFbF9aT2hRUDRfOHozZlgzU0VVSEdQb2M4TFFQeHdNTkl0enhVdllPWDlPaXh2M0Y0bDhPM2FNbklvOGZBNGNhNXYtOTFCRUZZdGhkSUY2U3JIb0ItRkwyQ3NneHVBNkNscVVnUDBZVkx5S0ZicUo0RjBnMk4wc2x1TGhXM2kwLXc?oc=5",
+      "layer": 5,
+      "date": "December 04, 2026",
+      "tests": [
+        "Mandate",
         "Criterion-shift",
         "Corroboration"
       ]
@@ -1005,6 +1016,16 @@
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPcDRHRkRuS29RZGYtUFItUXZlY0JVWGZEUnd5bURqM19ydEZ2eFNqNUFnak12SkxETGdNanhab0wzWU9hWm5pMVU5QVRFN3hILWRGN3JNVEQ3U01xdEt0MDBFM0Z6VDN1WnppMy1IcnZUY1RLQTIyRzFDSV9Jajc2WVBQOGRTbXR5S2JtaV92U3daeHNBSXM2Tm1Md0k?oc=5",
       "layer": 3,
       "date": "December 03, 2026",
+      "tests": [
+        "Mandate",
+        "Corroboration"
+      ]
+    },
+    {
+      "title": "RBI Allows Foreign Banks Group-Wide Risk Management, Updates AI Rules",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPSUlxNnJ3QUhfV3k5U09DRktWVFBaZ0hKeE5BeGQ0M0FjeDdXTjkwRGZON2lvRHVYbXBCbW9qaFRIUmZPUGRYQ2Z3RFZKUUdZRklpMm44bWNFdzZXNXMySWdzbFJiNHY2bG9HUzVQeEJjbHRmRmZzUU91dFV0ODdSV3phMnpkQk1iZElvT2RLNS1SWE52TExXdE1GdHgtNWpRclFYQXFYTU5kZnJmZzNnN1N3aFZqa1JEMXJJb9IBwgFBVV95cUxOY3JlT3E0Ym4waHc3YzFkcWY5bFlZYk5mM3BlTHBvNWpURVdFcS14LVM3MS1jaVFsMFNjdEUtODlpazVRNW03djFqTkZPaHpCc1lwbTNVYjNtMVFTTlZuUlZGblBHQ0FxYXdjcEdPRXZSZHpvRm54SDhHZHAwaHF4ajVCMDZtUFNHc005WFVVQmFNa0VpRm4zeEZvdEpULUZEWWlXMkdFMS1BMFA3WXNKNFkyS1ZTQnM3bkktcHY1ZzdVQQ?oc=5",
+      "layer": 5,
+      "date": "December 04, 2026",
       "tests": [
         "Mandate",
         "Corroboration"
@@ -1791,6 +1812,24 @@
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUmE1b1RJV1g4VmtDUl9uZ2djNGtJR1N0dzNsbGZHb01nZDFIWFF5dFI5T0YzWk9BZktteUxDWGNnU3AwWFpVNlRTaUVVQWVHc1ZxbnVDcVA2NGVseFRxTVMxWW93N3pGelJjME9ZS0V4N0hKb1VfY0U4WmtKRDlkOGFjZTBYM21ZdldFTHhhNW1XNGFzRTVxYWdpRDFQSmRHZG16SUR3SjdESHc?oc=5",
       "layer": 5,
       "date": "December 03, 2026",
+      "tests": [
+        "Criterion-shift"
+      ]
+    },
+    {
+      "title": "Agents at the center: AWS unveils technology structure for supporting its growing autonomous customers",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQeE9jX3dXcUwzaVEwZG9IWHA5eC1kWUlCRlhpME9nbEUyR3FLTjJFZU1hTXEzOE8tVllBUUFtSGttTzcxSTRDeXdyZ3I4eGt5QXhrX21VLW5YOXc2TWlQdy1ab05OSXExamV5aWVKTFdYMFRlQ01Oa2Y4STJoaVBzRG5WUHlVZXRoUjNfeEhleVdnMWJuRnJRYUswSzZ6Q0gxYkpIS01iZ0hxRVltd0FPU2ZKWUVhYktXLXlBUjdZM2dQSVlwb2N1c09hZzBWUDdpMW5keQ?oc=5",
+      "layer": 5,
+      "date": "December 04, 2026",
+      "tests": [
+        "Criterion-shift"
+      ]
+    },
+    {
+      "title": "Creatio Showcases Bank.AI and Autonomous AI Agents at FT Global Banking Summit 2026 in London",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPdmJvQ3RMWkczWjVWTkgtOG5YNzNfRGN0LVVtRlB0Tk1tMlhPZWMxTU5DZ3gySG5IU0o4anBxLURBMGdTTWRXX1RZZDY1WXFyTU1yYV9lS3RuYzlGWjdlY092bDJzX0h5am9pdWR3djhjeGl3NEZDNDNleU44MngwYWxndnhhbThkV041MGV6bU9VQlNXOXk2ZEdpMTgteDFYRlBtMDREMk1sbnJ1WVBHRXpVZDJYTnhvTWxtYUxWSnd3SnNzS196ZXNJaXA?oc=5",
+      "layer": 5,
+      "date": "December 04, 2026",
       "tests": [
         "Criterion-shift"
       ]
@@ -3782,12 +3821,13 @@
     }
   ],
   "delta": {
-    "asOf": "2026-12-03",
-    "previous": "2026-12-01",
+    "asOf": "2026-12-04",
+    "previous": "2026-12-03",
     "newSignals": [
-      "OpenAI and AWS expand partnership at re:Invent",
-      "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
-      "What to watch for in production AI at AWS re:Invent 2026"
+      "Agents at the center: AWS unveils technology structure for supporting its growing autonomous customers",
+      "Creatio Showcases Bank.AI and Autonomous AI Agents at FT Global Banking Summit 2026 in London",
+      "RBI Allows Foreign Banks Group-Wide Risk Management, Updates AI Rules",
+      "RBI eases rules for foreign banks, sharpens oversight of generative and agentic AI models"
     ],
     "removedSignals": [],
     "changes": []
