@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-04",
+  "generated": "2026-12-05",
   "stats": {
-    "articles": 413,
+    "articles": 416,
     "entities": 48,
     "edges": 92
   },
@@ -9,7 +9,7 @@
     {
       "id": 5,
       "label": "Agents & Applications",
-      "count": 330
+      "count": 332
     },
     {
       "id": 4,
@@ -19,7 +19,7 @@
     {
       "id": 3,
       "label": "AI Factories & Cloud",
-      "count": 47
+      "count": 48
     },
     {
       "id": 2,
@@ -35,11 +35,11 @@
   "themes": [
     {
       "id": "workflow-economics",
-      "count": 172
+      "count": 173
     },
     {
       "id": "gcc-state-capacity",
-      "count": 126
+      "count": 127
     },
     {
       "id": "banking-execution",
@@ -47,7 +47,7 @@
     },
     {
       "id": "governed-autonomy",
-      "count": 34
+      "count": 35
     },
     {
       "id": "control-plane",
@@ -62,8 +62,8 @@
     {
       "id": "Agents",
       "type": "concept",
-      "count": 255,
-      "score": 19342,
+      "count": 257,
+      "score": 19499,
       "layer": 5,
       "themes": [
         "workflow-economics",
@@ -78,8 +78,8 @@
     {
       "id": "OpenAI",
       "type": "lab",
-      "count": 56,
-      "score": 4323,
+      "count": 57,
+      "score": 4402,
       "layer": 5,
       "themes": [
         "workflow-economics",
@@ -94,8 +94,8 @@
     {
       "id": "UAE",
       "type": "place",
-      "count": 33,
-      "score": 2853,
+      "count": 34,
+      "score": 2945,
       "layer": 5,
       "themes": [
         "gcc-state-capacity",
@@ -240,8 +240,8 @@
     {
       "id": "Saudi Arabia",
       "type": "place",
-      "count": 8,
-      "score": 704,
+      "count": 9,
+      "score": 796,
       "layer": 3,
       "themes": [
         "gcc-state-capacity",
@@ -696,7 +696,7 @@
     {
       "source": "Agents",
       "target": "OpenAI",
-      "weight": 39
+      "weight": 40
     },
     {
       "source": "Agents",
@@ -825,6 +825,11 @@
     },
     {
       "source": "First Abu Dhabi Bank",
+      "target": "UAE",
+      "weight": 2
+    },
+    {
+      "source": "Saudi Arabia",
       "target": "UAE",
       "weight": 2
     },
@@ -1026,11 +1031,6 @@
     {
       "source": "Amazon",
       "target": "Meta",
-      "weight": 1
-    },
-    {
-      "source": "Saudi Arabia",
-      "target": "UAE",
       "weight": 1
     },
     {

@@ -1,17 +1,17 @@
 {
-  "generated": "2026-12-04",
+  "generated": "2026-12-05",
   "month": "2026-06",
   "window": {
     "from": "June 15, 2026",
-    "to": "December 04, 2026"
+    "to": "December 05, 2026"
   },
   "stats": {
-    "stimuli": 413,
-    "signal": 362,
+    "stimuli": 416,
+    "signal": 364,
     "mapped": 19,
-    "noise": 51,
+    "noise": 52,
     "attractors": 4,
-    "unresolved": 343
+    "unresolved": 345
   },
   "attractors": [
     {
@@ -386,6 +386,17 @@
       "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOWmpjblJFQ1pWblJ0azVLMVdtM2ZRNlp2Z2lqY01EaElYS3VjQmY0REZwTnhWOXoxNk5pZU9oUC1pNVZPZ2VXU0lEV0YydDBWQXFlZ1FXUmF3UndRZVZlMmRqeWJwZm8zOXdVWG8za0VXa0dxaDNrajRSeWl3bkk1aUpZQWJ1Z25qLWxtbEhCbWFTSXByVlF2LXRVVi1sM2ZlbFljRFF6VmN5eS1XMDRMLWVsa2JycHdXSy1zckZ5TWlhWkd6WW5WRURBR0hyeHQ3Wl9lbHp2YndqRF9GRHlGRmNhdzVpcjlJMmlfWTJEZFdaZmJ40gH6AUFVX3lxTE5BTThJTVNwRTdfcDlRNGdCWnFpeWlkdDZINENQZm1lQTl3eTZhd2ZMYkh1VFI5WmduTzdaQXNXYXEwbFdaY3hXRlZvSEZWSTBfQVpiV3ROWmhyVWdBTjVTRU5GYkpaWmtSWUw2cmU2MUN5ZlF6LWloa2tFbF9aT2hRUDRfOHozZlgzU0VVSEdQb2M4TFFQeHdNTkl0enhVdllPWDlPaXh2M0Y0bDhPM2FNbklvOGZBNGNhNXYtOTFCRUZZdGhkSUY2U3JIb0ItRkwyQ3NneHVBNkNscVVnUDBZVkx5S0ZicUo0RjBnMk4wc2x1TGhXM2kwLXc?oc=5",
       "layer": 5,
       "date": "December 04, 2026",
+      "tests": [
+        "Mandate",
+        "Criterion-shift",
+        "Corroboration"
+      ]
+    },
+    {
+      "title": "Weekly Recap: European Regulators Want to Oversee AI Agents; Dukascopy Enters Prop Trading",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQZjhIaklDekp4bkE5ZGY5U3FUbHo5MGpWOGpmQWg0V0VCSWZOdHFzVERMMVYxZEV4OUNfY0QxaTh5TURQaWlwcE1GQW01b2g2Q01tMzRzY3puRENxWjZvdTJXTTFIcWhmWUtzOTdUem9vQ1lWVXpjTElFazEyaUVJVjN2OG5ydl9pNE8zUDVadTdiNWxEYldmVWQ5S1BwbXBRb19vU2NrSUM1ZmFtTGp4UkVvbmlDZFlGbjIzdS1NRFp5NzhGdUE?oc=5",
+      "layer": 5,
+      "date": "December 05, 2026",
       "tests": [
         "Mandate",
         "Criterion-shift",
@@ -1026,6 +1037,16 @@
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPSUlxNnJ3QUhfV3k5U09DRktWVFBaZ0hKeE5BeGQ0M0FjeDdXTjkwRGZON2lvRHVYbXBCbW9qaFRIUmZPUGRYQ2Z3RFZKUUdZRklpMm44bWNFdzZXNXMySWdzbFJiNHY2bG9HUzVQeEJjbHRmRmZzUU91dFV0ODdSV3phMnpkQk1iZElvT2RLNS1SWE52TExXdE1GdHgtNWpRclFYQXFYTU5kZnJmZzNnN1N3aFZqa1JEMXJJb9IBwgFBVV95cUxOY3JlT3E0Ym4waHc3YzFkcWY5bFlZYk5mM3BlTHBvNWpURVdFcS14LVM3MS1jaVFsMFNjdEUtODlpazVRNW03djFqTkZPaHpCc1lwbTNVYjNtMVFTTlZuUlZGblBHQ0FxYXdjcEdPRXZSZHpvRm54SDhHZHAwaHF4ajVCMDZtUFNHc005WFVVQmFNa0VpRm4zeEZvdEpULUZEWWlXMkdFMS1BMFA3WXNKNFkyS1ZTQnM3bkktcHY1ZzdVQQ?oc=5",
       "layer": 5,
       "date": "December 04, 2026",
+      "tests": [
+        "Mandate",
+        "Corroboration"
+      ]
+    },
+    {
+      "title": "Rapyder Opens Dubai Office to Expand Cloud and AI Services Across the UAE and Saudi Arabia",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOWk1haUdMLVRYS2RscTltMDFsLUI4QS1oQkI1dkJJZFo3ZnYzcXlCNUVaRnBOMWJ4d1YwVEtDb0RTUnNmSWN3V2tzYmlkZUJZeGE3M0Y1cTZ3ZlR6U19Mb0dSOV9nLWFmSEd4S1hRVUxUZkFjSl9iVmp1bVoyZWtZVWFkXzc3TUhHcUVpZ0FWZzBwM1ZtQTNpRGFxaUZsclIxLUQtWEY2bS1DTVNLcDYwSFBHMkdYTlpYVDctbGNadU1Bbk1ONUFKdHM1ZlpUZ9IBzgFBVV95cUxOWk1haUdMLVRYS2RscTltMDFsLUI4QS1oQkI1dkJJZFo3ZnYzcXlCNUVaRnBOMWJ4d1YwVEtDb0RTUnNmSWN3V2tzYmlkZUJZeGE3M0Y1cTZ3ZlR6U19Mb0dSOV9nLWFmSEd4S1hRVUxUZkFjSl9iVmp1bVoyZWtZVWFkXzc3TUhHcUVpZ0FWZzBwM1ZtQTNpRGFxaUZsclIxLUQtWEY2bS1DTVNLcDYwSFBHMkdYTlpYVDctbGNadU1Bbk1ONUFKdHM1ZlpUZw?oc=5",
+      "layer": 3,
+      "date": "December 05, 2026",
       "tests": [
         "Mandate",
         "Corroboration"
@@ -3650,6 +3671,11 @@
       "reason": "Tripped no structural test — capability or commentary. Watch whether it recurs or attaches to a rule, a price, or an institution."
     },
     {
+      "title": "Dots are going global: Available in Plus, Pro, Business and Enterprise worldwide",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOQWxnWklHTkRDcndFdmFLaTY1MnQwT3dGNldnc0RsbGY5OEQzMGF5SUNHeTdSVVpxd1hqQThJdGk2TmRvdy0tanhfbWRWZlMwaTRvV2lLRFcwcUNyTVBPanF5MlZnQlFOR2xnWk8zTnpmaGVXejdNeDQzS01fUnJjeUljNDZNbUdpY1BLenhZRnVOVzV2clJsSFFXS1Z5eHViWnBzWm4tVDJUS3J2TUhKeTZmMzQzOE0?oc=5",
+      "reason": "Tripped no structural test — capability or commentary. Watch whether it recurs or attaches to a rule, a price, or an institution."
+    },
+    {
       "title": "What is Mistral AI? Everything to know about the OpenAI competitor",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOOGFMWVRTUTB1Mm9LMFJBUFQ1RjZ1ckJRSi1JMmtQQWxEVFZNOUlPYW5NYkJmeF9BNU0zaERVdmh1TDVBVGhSZXMwaG5HR0dPeTlmOEt4VE5uNl8weFR4OHlwdlRjNlJBUzd4cWItNGxNWEx5ZHJzc0lUOEcwWmpKbXhpTWlWUENFNVk1akJ1M05hWVhWcUQ2NDZEeXhaaWY5dEE?oc=5",
       "reason": "Tripped no structural test — capability or commentary. Watch whether it recurs or attaches to a rule, a price, or an institution."
@@ -3821,13 +3847,10 @@
     }
   ],
   "delta": {
-    "asOf": "2026-12-04",
-    "previous": "2026-12-03",
+    "asOf": "2026-12-05",
+    "previous": "2026-12-04",
     "newSignals": [
-      "Agents at the center: AWS unveils technology structure for supporting its growing autonomous customers",
-      "Creatio Showcases Bank.AI and Autonomous AI Agents at FT Global Banking Summit 2026 in London",
-      "RBI Allows Foreign Banks Group-Wide Risk Management, Updates AI Rules",
-      "RBI eases rules for foreign banks, sharpens oversight of generative and agentic AI models"
+      "Weekly Recap: European Regulators Want to Oversee AI Agents; Dukascopy Enters Prop Trading"
     ],
     "removedSignals": [],
     "changes": []

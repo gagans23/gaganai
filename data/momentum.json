@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-04",
+  "generated": "2026-12-05",
   "windowDays": 14,
-  "ledgerRecords": 413,
+  "ledgerRecords": 416,
   "method": "Trajectory compares the last 14 days against the 14 before it. A cluster is called close only when several independent actors repeat the same structural move. Counts are shown so a thin read stays visibly thin.",
   "trajectory": [
     {
@@ -20,9 +20,9 @@
       "id": "governed-autonomy",
       "title": "The product is governed autonomy — capability and its leash shipped together.",
       "trend": "steady",
-      "detail": "31 in the last 14 days vs 38 before.",
-      "recent": 31,
-      "prior": 38,
+      "detail": "32 in the last 14 days vs 36 before.",
+      "recent": 32,
+      "prior": 36,
       "distinctActors": 13,
       "distinctRegions": 2,
       "signalCount": 4,
@@ -32,10 +32,10 @@
       "id": "gulf-industrialising",
       "title": "The Gulf is industrialising AI — ambition hardening into capacity.",
       "trend": "steady",
-      "detail": "19 in the last 14 days vs 22 before.",
+      "detail": "19 in the last 14 days vs 23 before.",
       "recent": 19,
-      "prior": 22,
-      "distinctActors": 6,
+      "prior": 23,
+      "distinctActors": 5,
       "distinctRegions": 1,
       "signalCount": 6,
       "whatFollows": "Capital commits before capability exists. Expect capacity, hiring, and vendor consolidation next — and procurement criteria to move once it lands."
@@ -44,9 +44,9 @@
       "id": "labor-structural",
       "title": "The labor story turned structural — from 'does AI help' to 'which functions go away.'",
       "trend": "steady",
-      "detail": "15 in the last 14 days vs 21 before.",
-      "recent": 15,
-      "prior": 21,
+      "detail": "16 in the last 14 days vs 18 before.",
+      "recent": 16,
+      "prior": 18,
       "distinctActors": 11,
       "distinctRegions": 1,
       "signalCount": 2,
@@ -57,8 +57,8 @@
     {
       "id": "compute-buildout",
       "label": "Compute capacity being committed ahead of demand",
-      "count": 54,
-      "recent": 7,
+      "count": 55,
+      "recent": 8,
       "distinctActors": 17,
       "distinctRegions": 2,
       "dominantTest": "Corroboration",
@@ -66,6 +66,11 @@
       "gap": "Enough independent actors to bind into a direction — needs an editorial read.",
       "whatFollows": "Independent actors are repeating the move. This is the signal hardening from anecdote into pattern.",
       "examples": [
+        {
+          "title": "Rapyder Opens Dubai Office to Expand Cloud and AI Services Across the UAE and Saudi Arabia",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOWk1haUdMLVRYS2RscTltMDFsLUI4QS1oQkI1dkJJZFo3ZnYzcXlCNUVaRnBOMWJ4d1YwVEtDb0RTUnNmSWN3V2tzYmlkZUJZeGE3M0Y1cTZ3ZlR6U19Mb0dSOV9nLWFmSEd4S1hRVUxUZkFjSl9iVmp1bVoyZWtZVWFkXzc3TUhHcUVpZ0FWZzBwM1ZtQTNpRGFxaUZsclIxLUQtWEY2bS1DTVNLcDYwSFBHMkdYTlpYVDctbGNadU1Bbk1ONUFKdHM1ZlpUZ9IBzgFBVV95cUxOWk1haUdMLVRYS2RscTltMDFsLUI4QS1oQkI1dkJJZFo3ZnYzcXlCNUVaRnBOMWJ4d1YwVEtDb0RTUnNmSWN3V2tzYmlkZUJZeGE3M0Y1cTZ3ZlR6U19Mb0dSOV9nLWFmSEd4S1hRVUxUZkFjSl9iVmp1bVoyZWtZVWFkXzc3TUhHcUVpZ0FWZzBwM1ZtQTNpRGFxaUZsclIxLUQtWEY2bS1DTVNLcDYwSFBHMkdYTlpYVDctbGNadU1Bbk1ONUFKdHM1ZlpUZw?oc=5",
+          "date": "December 05, 2026"
+        },
         {
           "title": "OpenAI and AWS expand partnership at re:Invent",
           "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA5MUltdVJJUXpTVGRNalBnY0x4MDcyRlRONVgxY1Y0clZMb0FyZExoOHhlc0pneURkalFuNEZpOGczTkt4c1o4ci11ZVljZ2F0SFlsbEJVOTFDSkJqWkhr?oc=5",
@@ -80,11 +85,6 @@
           "title": "Global AI infrastructure boom takes centre stage at Dubai's GITEX",
           "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQMjJYOHR0REtKWHppckJScnFNM2NoVDZZa3ZMci1VaFFCeFhoemp0enhTR191ZDBQWk42QTFrUUY0c0dSd3RJSTFXVmNpcTdhTWFWTHBOTGJaTEg2a3l2QTdEZVoybzZQTUhsang1WW9hc2hrLTR2Mk9LYkNiU0JKMV9WdjBqR05taS1hRDZSY2JIeFlSVFJnRjNyMHAzU05tdnZVeks5UDNNM2FLODVFS1htelBzQUhuWnNhQTlEZi1DUU43bDVvUnlXOVU?oc=5",
           "date": "December 01, 2026"
-        },
-        {
-          "title": "Sovereign, agentic and AI-ready data: the world’s largest tech show maps the biggest infrastructure shifts",
-          "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQOFc5azU4V0lVMzVGclYwY0U0QWYxeWxqdW5SQjZfMjdHcG5ZTVU0V0o1SU1LRjBkTi1nT1ZNbzI2RXktWW9DV3M1ZUtUMGxoWE9VRFczb2lFUFkzZFJpLUZybzJZSmlfaGZuVElNN2lPQUZtb0ZkUGpYWTY4SGRKWHdxTDJsT2cxTktaVy1CS0s4TVNJeG1QMGNIci1Wd3RPa1RiUkRRVWNKY2p5Q2NpajhHQU04SVVGTjJkWDZ3MlZkWlVhMEJuNGw0TkJxTml2Q1BiYjE0eHAzdVFYS1FFSzE2d0Exd1BhSUptMDY2SjlvcHY0Vi1ISTlUUFNWQQ?oc=5",
-          "date": "November 30, 2026"
         }
       ]
     },
@@ -286,24 +286,24 @@
   "heat": [
     {
       "theme": "gcc-state-capacity",
-      "recent": 18,
-      "prior": 19,
+      "recent": 17,
+      "prior": 20,
       "trend": "steady",
-      "detail": "18 in the last 14 days vs 19 before."
+      "detail": "17 in the last 14 days vs 20 before."
     },
     {
       "theme": "workflow-economics",
-      "recent": 15,
-      "prior": 21,
+      "recent": 16,
+      "prior": 18,
       "trend": "steady",
-      "detail": "15 in the last 14 days vs 21 before."
+      "detail": "16 in the last 14 days vs 18 before."
     },
     {
       "theme": "governed-autonomy",
-      "recent": 4,
+      "recent": 5,
       "prior": 6,
       "trend": "steady",
-      "detail": "4 in the last 14 days vs 6 before."
+      "detail": "5 in the last 14 days vs 6 before."
     },
     {
       "theme": "banking-execution",
@@ -330,11 +330,15 @@
   "movers": [
     {
       "entity": "Agents",
-      "count": 27
+      "count": 28
     },
     {
       "entity": "UAE",
-      "count": 5
+      "count": 6
+    },
+    {
+      "entity": "OpenAI",
+      "count": 4
     },
     {
       "entity": "Amazon",
@@ -343,10 +347,6 @@
     {
       "entity": "United Kingdom",
       "count": 4
-    },
-    {
-      "entity": "OpenAI",
-      "count": 3
     },
     {
       "entity": "Anthropic",
