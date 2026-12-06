@@ -1,17 +1,17 @@
 {
-  "generated": "2026-12-05",
+  "generated": "2026-12-06",
   "month": "2026-06",
   "window": {
     "from": "June 15, 2026",
-    "to": "December 05, 2026"
+    "to": "December 06, 2026"
   },
   "stats": {
-    "stimuli": 416,
-    "signal": 364,
+    "stimuli": 420,
+    "signal": 367,
     "mapped": 19,
-    "noise": 52,
+    "noise": 53,
     "attractors": 4,
-    "unresolved": 345
+    "unresolved": 348
   },
   "attractors": [
     {
@@ -397,6 +397,17 @@
       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQZjhIaklDekp4bkE5ZGY5U3FUbHo5MGpWOGpmQWg0V0VCSWZOdHFzVERMMVYxZEV4OUNfY0QxaTh5TURQaWlwcE1GQW01b2g2Q01tMzRzY3puRENxWjZvdTJXTTFIcWhmWUtzOTdUem9vQ1lWVXpjTElFazEyaUVJVjN2OG5ydl9pNE8zUDVadTdiNWxEYldmVWQ5S1BwbXBRb19vU2NrSUM1ZmFtTGp4UkVvbmlDZFlGbjIzdS1NRFp5NzhGdUE?oc=5",
       "layer": 5,
       "date": "December 05, 2026",
+      "tests": [
+        "Mandate",
+        "Criterion-shift",
+        "Corroboration"
+      ]
+    },
+    {
+      "title": "Weekly Recap: European Regulators Want to Oversee AI Agents; Dukascopy Enters Prop Trading",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQNjV1VFpRVVkzZy0xcE1lcFNwRGtSSDk5SlFyeFNRczk0QzUtcW9RVmJYMTVQTkR3YVlyOGo1a1dvTE5zQVlVd3ZsNW1xakE0d0NmUzhwMmVWbDBDSERONnZZTVEycmRNeFRvMDBRVl9BM2JOZ2s1ZGNNS1hCNk5YamhiZE95dFFYdXN3VHE1ZmgzcHB6RWM5WGhNOWRZT0dTQmJhb3lnTUxUc0J5UVNLNVNCZTZLa1k1THZHaURLbjh2MzgxWmZsX3BFZHBmWW93Y0NwVEQ2emNNc0lLZlp3UGRzLUp0cWw4?oc=5",
+      "layer": 5,
+      "date": "December 06, 2026",
       "tests": [
         "Mandate",
         "Criterion-shift",
@@ -1047,6 +1058,16 @@
       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOWk1haUdMLVRYS2RscTltMDFsLUI4QS1oQkI1dkJJZFo3ZnYzcXlCNUVaRnBOMWJ4d1YwVEtDb0RTUnNmSWN3V2tzYmlkZUJZeGE3M0Y1cTZ3ZlR6U19Mb0dSOV9nLWFmSEd4S1hRVUxUZkFjSl9iVmp1bVoyZWtZVWFkXzc3TUhHcUVpZ0FWZzBwM1ZtQTNpRGFxaUZsclIxLUQtWEY2bS1DTVNLcDYwSFBHMkdYTlpYVDctbGNadU1Bbk1ONUFKdHM1ZlpUZ9IBzgFBVV95cUxOWk1haUdMLVRYS2RscTltMDFsLUI4QS1oQkI1dkJJZFo3ZnYzcXlCNUVaRnBOMWJ4d1YwVEtDb0RTUnNmSWN3V2tzYmlkZUJZeGE3M0Y1cTZ3ZlR6U19Mb0dSOV9nLWFmSEd4S1hRVUxUZkFjSl9iVmp1bVoyZWtZVWFkXzc3TUhHcUVpZ0FWZzBwM1ZtQTNpRGFxaUZsclIxLUQtWEY2bS1DTVNLcDYwSFBHMkdYTlpYVDctbGNadU1Bbk1ONUFKdHM1ZlpUZw?oc=5",
       "layer": 3,
       "date": "December 05, 2026",
+      "tests": [
+        "Mandate",
+        "Corroboration"
+      ]
+    },
+    {
+      "title": "Google launches Pillowfort, a browser-based AI canvas for building 2D and 3D games",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNUEt0OXFXQzFPXzFtX1RVck1kcy1vRWI5R0U2Y0llSXpvT2xrRkV3R3dKeGM2bDM2Q3Z6cDVrVWlsX3hOaHE0LUk1MEpsVEpxd1VTYUMyUWpYUnhiUmZoNXF1cWFQMFJKR1hoeEU0ZDZfcnVYd01rNjZIMDBQVXFRakZvbzE1djhfM2pNVE9SUGxSbk9zVjJyTVRUUGRHQmhhLTItWUxqRUkwMklvMVZJWnpJSllKbWhOWGc?oc=5",
+      "layer": 3,
+      "date": "December 06, 2026",
       "tests": [
         "Mandate",
         "Corroboration"
@@ -1851,6 +1872,15 @@
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPdmJvQ3RMWkczWjVWTkgtOG5YNzNfRGN0LVVtRlB0Tk1tMlhPZWMxTU5DZ3gySG5IU0o4anBxLURBMGdTTWRXX1RZZDY1WXFyTU1yYV9lS3RuYzlGWjdlY092bDJzX0h5am9pdWR3djhjeGl3NEZDNDNleU44MngwYWxndnhhbThkV041MGV6bU9VQlNXOXk2ZEdpMTgteDFYRlBtMDREMk1sbnJ1WVBHRXpVZDJYTnhvTWxtYUxWSnd3SnNzS196ZXNJaXA?oc=5",
       "layer": 5,
       "date": "December 04, 2026",
+      "tests": [
+        "Criterion-shift"
+      ]
+    },
+    {
+      "title": "AI Trading Agents: The Next Battleground For Retail Brokers?",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPQkJnc0NkeUdiSFAwWjZwcmRoWUNJb0VDX2FMaU9BbzNnbkRyTnlJYjBOV0xaVEpPWEVoSTR4TVNBZXFCM0xuQVZyd1d6Sm5idkZ0dVdBdzQ2RGYtWDFVQUlLemNwT19LSWlGZjlNbjg1ZEVmS3RRanRMS3Vya0xiS3FnWHhaQnAzeEoyVE9SZVgtc0toUzQ0MkJCcEpMUQ?oc=5",
+      "layer": 5,
+      "date": "December 06, 2026",
       "tests": [
         "Criterion-shift"
       ]
@@ -3676,6 +3706,11 @@
       "reason": "Tripped no structural test — capability or commentary. Watch whether it recurs or attaches to a rule, a price, or an institution."
     },
     {
+      "title": "LTM Opens Gemini Experience Centre in Bengaluru",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNYkdvN3ZCdng0MDZZU196aEFvRThJRGN4WElZUWVFQU1TS3llX3RNQVFldGtYbVlaUzh1bHZ0Rjl5d3lLRi1vLThoeEVOdzFGLWZkM0tLVlFDRVhBMWZuSGpXdEdUMjJFUENJMzJ0M25lSUtiR0tJVkNybDN6OTlNWkd2WG0yOHNCNkpDTXF3?oc=5",
+      "reason": "Tripped no structural test — capability or commentary. Watch whether it recurs or attaches to a rule, a price, or an institution."
+    },
+    {
       "title": "What is Mistral AI? Everything to know about the OpenAI competitor",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOOGFMWVRTUTB1Mm9LMFJBUFQ1RjZ1ckJRSi1JMmtQQWxEVFZNOUlPYW5NYkJmeF9BNU0zaERVdmh1TDVBVGhSZXMwaG5HR0dPeTlmOEt4VE5uNl8weFR4OHlwdlRjNlJBUzd4cWItNGxNWEx5ZHJzc0lUOEcwWmpKbXhpTWlWUENFNVk1akJ1M05hWVhWcUQ2NDZEeXhaaWY5dEE?oc=5",
       "reason": "Tripped no structural test — capability or commentary. Watch whether it recurs or attaches to a rule, a price, or an institution."
@@ -3847,10 +3882,11 @@
     }
   ],
   "delta": {
-    "asOf": "2026-12-05",
-    "previous": "2026-12-04",
+    "asOf": "2026-12-06",
+    "previous": "2026-12-05",
     "newSignals": [
-      "Weekly Recap: European Regulators Want to Oversee AI Agents; Dukascopy Enters Prop Trading"
+      "AI Trading Agents: The Next Battleground For Retail Brokers?",
+      "Google launches Pillowfort, a browser-based AI canvas for building 2D and 3D games"
     ],
     "removedSignals": [],
     "changes": []

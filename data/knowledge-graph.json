@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-05",
+  "generated": "2026-12-06",
   "stats": {
-    "articles": 416,
+    "articles": 420,
     "entities": 48,
     "edges": 92
   },
@@ -9,17 +9,17 @@
     {
       "id": 5,
       "label": "Agents & Applications",
-      "count": 332
+      "count": 334
     },
     {
       "id": 4,
       "label": "Models & Intelligence",
-      "count": 28
+      "count": 29
     },
     {
       "id": 3,
       "label": "AI Factories & Cloud",
-      "count": 48
+      "count": 49
     },
     {
       "id": 2,
@@ -39,7 +39,7 @@
     },
     {
       "id": "gcc-state-capacity",
-      "count": 127
+      "count": 129
     },
     {
       "id": "banking-execution",
@@ -47,11 +47,11 @@
     },
     {
       "id": "governed-autonomy",
-      "count": 35
+      "count": 36
     },
     {
       "id": "control-plane",
-      "count": 28
+      "count": 29
     },
     {
       "id": "responsible-ai",
@@ -62,8 +62,8 @@
     {
       "id": "Agents",
       "type": "concept",
-      "count": 257,
-      "score": 19499,
+      "count": 259,
+      "score": 19655,
       "layer": 5,
       "themes": [
         "workflow-economics",
@@ -106,6 +106,21 @@
       "lastSeen": "September 29, 2026"
     },
     {
+      "id": "Google",
+      "type": "bigtech",
+      "count": 32,
+      "score": 2550,
+      "layer": 4,
+      "themes": [
+        "governed-autonomy",
+        "workflow-economics",
+        "control-plane",
+        "gcc-state-capacity"
+      ],
+      "firstSeen": "August 10, 2026",
+      "lastSeen": "September 22, 2026"
+    },
+    {
       "id": "Anthropic",
       "type": "lab",
       "count": 32,
@@ -119,21 +134,6 @@
         "responsible-ai"
       ],
       "firstSeen": "August 01, 2026",
-      "lastSeen": "September 22, 2026"
-    },
-    {
-      "id": "Google",
-      "type": "bigtech",
-      "count": 31,
-      "score": 2462,
-      "layer": 4,
-      "themes": [
-        "governed-autonomy",
-        "workflow-economics",
-        "control-plane",
-        "gcc-state-capacity"
-      ],
-      "firstSeen": "August 10, 2026",
       "lastSeen": "September 22, 2026"
     },
     {
@@ -199,8 +199,8 @@
     {
       "id": "Gemini",
       "type": "model",
-      "count": 12,
-      "score": 878,
+      "count": 13,
+      "score": 954,
       "layer": 4,
       "themes": [
         "control-plane",

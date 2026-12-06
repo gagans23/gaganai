@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-05",
+  "generated": "2026-12-06",
   "windowDays": 14,
-  "ledgerRecords": 416,
+  "ledgerRecords": 420,
   "method": "Trajectory compares the last 14 days against the 14 before it. A cluster is called close only when several independent actors repeat the same structural move. Counts are shown so a thin read stays visibly thin.",
   "trajectory": [
     {
@@ -20,10 +20,10 @@
       "id": "governed-autonomy",
       "title": "The product is governed autonomy — capability and its leash shipped together.",
       "trend": "steady",
-      "detail": "32 in the last 14 days vs 36 before.",
-      "recent": 32,
-      "prior": 36,
-      "distinctActors": 13,
+      "detail": "34 in the last 14 days vs 38 before.",
+      "recent": 34,
+      "prior": 38,
+      "distinctActors": 14,
       "distinctRegions": 2,
       "signalCount": 4,
       "whatFollows": "A one-off has become an institution. Permanence is the tell: expect standing budget, named owners, and reporting lines to follow."
@@ -32,9 +32,9 @@
       "id": "gulf-industrialising",
       "title": "The Gulf is industrialising AI — ambition hardening into capacity.",
       "trend": "steady",
-      "detail": "19 in the last 14 days vs 23 before.",
-      "recent": 19,
-      "prior": 23,
+      "detail": "20 in the last 14 days vs 24 before.",
+      "recent": 20,
+      "prior": 24,
       "distinctActors": 5,
       "distinctRegions": 1,
       "signalCount": 6,
@@ -44,9 +44,9 @@
       "id": "labor-structural",
       "title": "The labor story turned structural — from 'does AI help' to 'which functions go away.'",
       "trend": "steady",
-      "detail": "16 in the last 14 days vs 18 before.",
-      "recent": 16,
-      "prior": 18,
+      "detail": "15 in the last 14 days vs 19 before.",
+      "recent": 15,
+      "prior": 19,
       "distinctActors": 11,
       "distinctRegions": 1,
       "signalCount": 2,
@@ -57,8 +57,8 @@
     {
       "id": "compute-buildout",
       "label": "Compute capacity being committed ahead of demand",
-      "count": 55,
-      "recent": 8,
+      "count": 56,
+      "recent": 9,
       "distinctActors": 17,
       "distinctRegions": 2,
       "dominantTest": "Corroboration",
@@ -66,6 +66,11 @@
       "gap": "Enough independent actors to bind into a direction — needs an editorial read.",
       "whatFollows": "Independent actors are repeating the move. This is the signal hardening from anecdote into pattern.",
       "examples": [
+        {
+          "title": "Google launches Pillowfort, a browser-based AI canvas for building 2D and 3D games",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNUEt0OXFXQzFPXzFtX1RVck1kcy1vRWI5R0U2Y0llSXpvT2xrRkV3R3dKeGM2bDM2Q3Z6cDVrVWlsX3hOaHE0LUk1MEpsVEpxd1VTYUMyUWpYUnhiUmZoNXF1cWFQMFJKR1hoeEU0ZDZfcnVYd01rNjZIMDBQVXFRakZvbzE1djhfM2pNVE9SUGxSbk9zVjJyTVRUUGRHQmhhLTItWUxqRUkwMklvMVZJWnpJSllKbWhOWGc?oc=5",
+          "date": "December 06, 2026"
+        },
         {
           "title": "Rapyder Opens Dubai Office to Expand Cloud and AI Services Across the UAE and Saudi Arabia",
           "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOWk1haUdMLVRYS2RscTltMDFsLUI4QS1oQkI1dkJJZFo3ZnYzcXlCNUVaRnBOMWJ4d1YwVEtDb0RTUnNmSWN3V2tzYmlkZUJZeGE3M0Y1cTZ3ZlR6U19Mb0dSOV9nLWFmSEd4S1hRVUxUZkFjSl9iVmp1bVoyZWtZVWFkXzc3TUhHcUVpZ0FWZzBwM1ZtQTNpRGFxaUZsclIxLUQtWEY2bS1DTVNLcDYwSFBHMkdYTlpYVDctbGNadU1Bbk1ONUFKdHM1ZlpUZ9IBzgFBVV95cUxOWk1haUdMLVRYS2RscTltMDFsLUI4QS1oQkI1dkJJZFo3ZnYzcXlCNUVaRnBOMWJ4d1YwVEtDb0RTUnNmSWN3V2tzYmlkZUJZeGE3M0Y1cTZ3ZlR6U19Mb0dSOV9nLWFmSEd4S1hRVUxUZkFjSl9iVmp1bVoyZWtZVWFkXzc3TUhHcUVpZ0FWZzBwM1ZtQTNpRGFxaUZsclIxLUQtWEY2bS1DTVNLcDYwSFBHMkdYTlpYVDctbGNadU1Bbk1ONUFKdHM1ZlpUZw?oc=5",
@@ -80,11 +85,6 @@
           "title": "What to watch for in production AI at AWS re:Invent 2026",
           "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPcDRHRkRuS29RZGYtUFItUXZlY0JVWGZEUnd5bURqM19ydEZ2eFNqNUFnak12SkxETGdNanhab0wzWU9hWm5pMVU5QVRFN3hILWRGN3JNVEQ3U01xdEt0MDBFM0Z6VDN1WnppMy1IcnZUY1RLQTIyRzFDSV9Jajc2WVBQOGRTbXR5S2JtaV92U3daeHNBSXM2Tm1Md0k?oc=5",
           "date": "December 03, 2026"
-        },
-        {
-          "title": "Global AI infrastructure boom takes centre stage at Dubai's GITEX",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQMjJYOHR0REtKWHppckJScnFNM2NoVDZZa3ZMci1VaFFCeFhoemp0enhTR191ZDBQWk42QTFrUUY0c0dSd3RJSTFXVmNpcTdhTWFWTHBOTGJaTEg2a3l2QTdEZVoybzZQTUhsang1WW9hc2hrLTR2Mk9LYkNiU0JKMV9WdjBqR05taS1hRDZSY2JIeFlSVFJnRjNyMHAzU05tdnZVeks5UDNNM2FLODVFS1htelBzQUhuWnNhQTlEZi1DUU43bDVvUnlXOVU?oc=5",
-          "date": "December 01, 2026"
         }
       ]
     },
@@ -286,27 +286,34 @@
   "heat": [
     {
       "theme": "gcc-state-capacity",
-      "recent": 17,
-      "prior": 20,
+      "recent": 18,
+      "prior": 21,
       "trend": "steady",
-      "detail": "17 in the last 14 days vs 20 before."
+      "detail": "18 in the last 14 days vs 21 before."
     },
     {
       "theme": "workflow-economics",
-      "recent": 16,
-      "prior": 18,
+      "recent": 15,
+      "prior": 19,
       "trend": "steady",
-      "detail": "16 in the last 14 days vs 18 before."
+      "detail": "15 in the last 14 days vs 19 before."
     },
     {
       "theme": "governed-autonomy",
-      "recent": 5,
+      "recent": 6,
       "prior": 6,
       "trend": "steady",
-      "detail": "5 in the last 14 days vs 6 before."
+      "detail": "6 in the last 14 days vs 6 before."
     },
     {
       "theme": "banking-execution",
+      "recent": 1,
+      "prior": 2,
+      "trend": "cooling",
+      "detail": "1 in the last 14 days vs 2 before."
+    },
+    {
+      "theme": "control-plane",
       "recent": 1,
       "prior": 2,
       "trend": "cooling",
@@ -318,13 +325,6 @@
       "prior": 0,
       "trend": "emerging",
       "detail": "1 in the last 14 days, nothing before it."
-    },
-    {
-      "theme": "control-plane",
-      "recent": 0,
-      "prior": 2,
-      "trend": "cooling",
-      "detail": "0 in the last 14 days vs 2 before."
     }
   ],
   "movers": [
