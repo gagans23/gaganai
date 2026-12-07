@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-06",
+  "generated": "2026-12-07",
   "stats": {
-    "articles": 420,
+    "articles": 421,
     "entities": 48,
     "edges": 92
   },
@@ -9,7 +9,7 @@
     {
       "id": 5,
       "label": "Agents & Applications",
-      "count": 334
+      "count": 335
     },
     {
       "id": 4,
@@ -39,7 +39,7 @@
     },
     {
       "id": "gcc-state-capacity",
-      "count": 129
+      "count": 130
     },
     {
       "id": "banking-execution",
@@ -62,8 +62,8 @@
     {
       "id": "Agents",
       "type": "concept",
-      "count": 259,
-      "score": 19655,
+      "count": 260,
+      "score": 19733,
       "layer": 5,
       "themes": [
         "workflow-economics",

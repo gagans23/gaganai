@@ -1,5 +1,5 @@
 window.GAGANAI_RADAR = {
-  "reviewed": "December 06, 2026",
+  "reviewed": "December 07, 2026",
   "filters": [
     "All",
     "GCC",
@@ -189,45 +189,34 @@ window.GAGANAI_RADAR = {
   "marketChatter": [
     {
       "platform": "Hacker News",
-      "name": "Mistral Vibe: The coding agent for chonky codebases",
-      "handle": "420 points / 145 comments",
+      "name": "Apple could build an App Store for AI agents",
+      "handle": "7 points / 2 comments",
       "role": "Builder discussion",
       "signal": "Early technical reaction from operators and builders.",
       "text": "Use this as sentiment and technical challenge data, then verify against primary sources before promoting it as news.",
-      "url": "https://news.ycombinator.com/item?id=50774578",
-      "published": "2026-12-05",
-      "score": 99
+      "url": "https://news.ycombinator.com/item?id=50793031",
+      "published": "2026-12-07",
+      "score": 9
     },
     {
       "platform": "Hacker News",
-      "name": "Gaia unveils two-billion-star map of our galaxy and beyond",
-      "handle": "167 points / 67 comments",
+      "name": "\"I Know Better Than You\": Evaluating Silent Instruction Overrides Across 15 LLMs",
+      "handle": "7 points / 0 comments",
       "role": "Builder discussion",
       "signal": "Early technical reaction from operators and builders.",
       "text": "Use this as sentiment and technical challenge data, then verify against primary sources before promoting it as news.",
-      "url": "https://news.ycombinator.com/item?id=50780204",
+      "url": "https://news.ycombinator.com/item?id=50787183",
       "published": "2026-12-06",
-      "score": 99
+      "score": 7
     },
     {
       "platform": "Hacker News",
-      "name": "Show HN: A2a-gateway – Rust A2A v1.0 and MCP 2.0 gateway (973 RPS, 13.5 MB RAM)",
-      "handle": "10 points / 1 comments",
+      "name": "My home server setup: coding agents, dev servers, and more",
+      "handle": "5 points / 0 comments",
       "role": "Builder discussion",
       "signal": "Early technical reaction from operators and builders.",
       "text": "Use this as sentiment and technical challenge data, then verify against primary sources before promoting it as news.",
-      "url": "https://news.ycombinator.com/item?id=50781207",
-      "published": "2026-12-06",
-      "score": 11
-    },
-    {
-      "platform": "Hacker News",
-      "name": "I let an AI agent organise my life and it became weirdly protective of me",
-      "handle": "4 points / 1 comments",
-      "role": "Builder discussion",
-      "signal": "Early technical reaction from operators and builders.",
-      "text": "Use this as sentiment and technical challenge data, then verify against primary sources before promoting it as news.",
-      "url": "https://news.ycombinator.com/item?id=50780961",
+      "url": "https://news.ycombinator.com/item?id=50785820",
       "published": "2026-12-06",
       "score": 5
     },
@@ -239,7 +228,7 @@ window.GAGANAI_RADAR = {
       "signal": "Useful for demos, founder claims, sudden objections, and sentiment shifts.",
       "text": "X is monitored as a live chatter surface. Claims from this stream need confirmation before becoming front-page news.",
       "url": "https://x.com/search?q=AI+agents+enterprise+governance+banking&src=typed_query&f=live",
-      "published": "2026-12-06",
+      "published": "2026-12-07",
       "score": 1
     },
     {
@@ -250,7 +239,7 @@ window.GAGANAI_RADAR = {
       "signal": "Useful for demos, founder claims, sudden objections, and sentiment shifts.",
       "text": "X is monitored as a live chatter surface. Claims from this stream need confirmation before becoming front-page news.",
       "url": "https://x.com/search?q=agentic+AI+deployment+failure+security&src=typed_query&f=live",
-      "published": "2026-12-06",
+      "published": "2026-12-07",
       "score": 1
     },
     {
@@ -261,7 +250,7 @@ window.GAGANAI_RADAR = {
       "signal": "Useful for demos, founder claims, sudden objections, and sentiment shifts.",
       "text": "X is monitored as a live chatter surface. Claims from this stream need confirmation before becoming front-page news.",
       "url": "https://x.com/search?q=GCC+AI+UAE+Saudi+agents+banking&src=typed_query&f=live",
-      "published": "2026-12-06",
+      "published": "2026-12-07",
       "score": 1
     },
     {
@@ -290,6 +279,15 @@ window.GAGANAI_RADAR = {
       "signal": "Useful for seeing what researchers and practitioners think is real versus overclaimed.",
       "text": "Good for checking whether a claimed advance is technically meaningful or just launch language.",
       "url": "https://www.reddit.com/r/MachineLearning/"
+    },
+    {
+      "platform": "GitHub",
+      "name": "GitHub Trending",
+      "handle": "github.com/trending",
+      "role": "Breakout repos, tooling velocity, and infrastructure momentum",
+      "signal": "Useful when a repo starts changing builder behavior before it generates enterprise headlines.",
+      "text": "Watch repos that cluster around agents, MCP, evals, observability, local inference, and deployment control.",
+      "url": "https://github.com/trending"
     }
   ],
   "workforceTracker": {
@@ -406,8 +404,8 @@ window.GAGANAI_RADAR = {
       "signals": [
         {
           "id": "signal-001",
-          "date": "Thu, 03 Dec 2026 23:08:00 GMT",
-          "title": "Google launches Pillowfort, a browser-based AI canvas for building 2D and 3D games",
+          "date": "Wed, 02 Dec 2026 02:52:05 GMT",
+          "title": "OpenAI and AWS expand partnership at re:Invent",
           "region": "Global",
           "category": "Compute & Chips",
           "tags": [
@@ -417,15 +415,15 @@ window.GAGANAI_RADAR = {
           ],
           "theme": "governed-autonomy",
           "score": 88,
-          "source": "siliconangle.com",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNUEt0OXFXQzFPXzFtX1RVck1kcy1vRWI5R0U2Y0llSXpvT2xrRkV3R3dKeGM2bDM2Q3Z6cDVrVWlsX3hOaHE0LUk1MEpsVEpxd1VTYUMyUWpYUnhiUmZoNXF1cWFQMFJKR1hoeEU0ZDZfcnVYd01rNjZIMDBQVXFRakZvbzE1djhfM2pNVE9SUGxSbk9zVjJyTVRUUGRHQmhhLTItWUxqRUkwMklvMVZJWnpJSllKbWhOWGc?oc=5",
-          "whatChanged": "Google launches Pillowfort, a browser-based AI canvas for building 2D and 3D games SiliconANGLE",
+          "source": "openai.com",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA5MUltdVJJUXpTVGRNalBnY0x4MDcyRlRONVgxY1Y0clZMb0FyZExoOHhlc0pneURkalFuNEZpOGczTkt4c1o4ci11ZVljZ2F0SFlsbEJVOTFDSkJqWkhr?oc=5",
+          "whatChanged": "OpenAI and AWS expand partnership at re:Invent OpenAI",
           "whyItMatters": "Infrastructure choices are becoming strategy choices: they decide which regulated AI workloads can actually run.",
           "readThrough": "Review which AI workloads are blocked by residency, latency, procurement, or third-party-risk constraints.",
           "freshness": "fresh",
           "source_type": "company",
           "sourceGrade": "B",
-          "newsQuality": 92,
+          "newsQuality": 100,
           "desk": "Compute & Infrastructure",
           "evidenceStrength": "High",
           "gccRelevance": "High read-through",
@@ -433,35 +431,8 @@ window.GAGANAI_RADAR = {
         },
         {
           "id": "signal-002",
-          "date": "Thu, 03 Dec 2026 15:56:07 GMT",
-          "title": "RBI Allows Foreign Banks Group-Wide Risk Management, Updates AI Rules",
-          "region": "Global",
-          "category": "Enterprise Memory",
-          "tags": [
-            "Global",
-            "Consulting",
-            "Enterprise Platforms"
-          ],
-          "theme": "workflow-economics",
-          "score": 82,
-          "source": "money.rediff.com",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPSUlxNnJ3QUhfV3k5U09DRktWVFBaZ0hKeE5BeGQ0M0FjeDdXTjkwRGZON2lvRHVYbXBCbW9qaFRIUmZPUGRYQ2Z3RFZKUUdZRklpMm44bWNFdzZXNXMySWdzbFJiNHY2bG9HUzVQeEJjbHRmRmZzUU91dFV0ODdSV3phMnpkQk1iZElvT2RLNS1SWE52TExXdE1GdHgtNWpRclFYQXFYTU5kZnJmZzNnN1N3aFZqa1JEMXJJb9IBwgFBVV95cUxOY3JlT3E0Ym4waHc3YzFkcWY5bFlZYk5mM3BlTHBvNWpURVdFcS14LVM3MS1jaVFsMFNjdEUtODlpazVRNW03djFqTkZPaHpCc1lwbTNVYjNtMVFTTlZuUlZGblBHQ0FxYXdjcEdPRXZSZHpvRm54SDhHZHAwaHF4ajVCMDZtUFNHc005WFVVQmFNa0VpRm4zeEZvdEpULUZEWWlXMkdFMS1BMFA3WXNKNFkyS1ZTQnM3bkktcHY1ZzdVQQ?oc=5",
-          "whatChanged": "RBI Allows Foreign Banks Group-Wide Risk Management, Updates AI Rules Rediff MoneyWiz",
-          "whyItMatters": "Consulting signals matter when they show how large enterprises are packaging AI into operating-model change, controls, and sector-specific transformation programs.",
-          "readThrough": "Separate generic AI messaging from repeatable delivery patterns that regulated institutions could actually adopt this year.",
-          "freshness": "fresh",
-          "source_type": "company",
-          "sourceGrade": "B",
-          "newsQuality": 89,
-          "desk": "Enterprise Strategy",
-          "evidenceStrength": "High",
-          "gccRelevance": "Context",
-          "actionability": "Immediate"
-        },
-        {
-          "id": "signal-003",
-          "date": "Sat, 05 Dec 2026 07:00:00 GMT",
-          "title": "Weekly Recap: European Regulators Want to Oversee AI Agents; Dukascopy Enters Prop Trading",
+          "date": "Wed, 02 Dec 2026 13:09:46 GMT",
+          "title": "Tech stocks lag as traders weigh AI trade, Fed path",
           "region": "GCC",
           "category": "Agent Execution",
           "tags": [
@@ -471,45 +442,72 @@ window.GAGANAI_RADAR = {
           ],
           "theme": "gcc-state-capacity",
           "score": 78,
-          "source": "fr.tradingview.com",
-          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQNjV1VFpRVVkzZy0xcE1lcFNwRGtSSDk5SlFyeFNRczk0QzUtcW9RVmJYMTVQTkR3YVlyOGo1a1dvTE5zQVlVd3ZsNW1xakE0d0NmUzhwMmVWbDBDSERONnZZTVEycmRNeFRvMDBRVl9BM2JOZ2s1ZGNNS1hCNk5YamhiZE95dFFYdXN3VHE1ZmgzcHB6RWM5WGhNOWRZT0dTQmJhb3lnTUxUc0J5UVNLNVNCZTZLa1k1THZHaURLbjh2MzgxWmZsX3BFZHBmWW93Y0NwVEQ2emNNc0lLZlp3UGRzLUp0cWw4?oc=5",
-          "whatChanged": "Weekly Recap: European Regulators Want to Oversee AI Agents; Dukascopy Enters Prop Trading TradingView",
+          "source": "reuters.com",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPbHdBNXBMNnlvcl9RYTJlQVpnZ3c5QjVDb3dySU9Jb0tUNU1HbnlFbmRmTDRtcnZsdzRUU200Uzl3c0FvRVgyUUNTdlFYMEpCUnpKZGk1TkR3UVF6VHRDOU9tcFhCNEM5QkYzU1NneVYtVUNhcV92RGV5WERTQy1WYmxsNA?oc=5",
+          "whatChanged": "Tech stocks lag as traders weigh AI trade, Fed path Reuters",
           "whyItMatters": "The model layer is only one part of the story; advantage is moving toward context, control, evaluation, and distribution.",
           "readThrough": "Test the signal against your own workflows: does it change cost, control, speed, or decision quality?",
           "freshness": "fresh",
           "source_type": "company",
           "sourceGrade": "B",
-          "newsQuality": 82,
+          "newsQuality": 90,
           "desk": "Agentic Systems",
+          "evidenceStrength": "High",
+          "gccRelevance": "Direct",
+          "actionability": "Immediate"
+        },
+        {
+          "id": "signal-003",
+          "date": "Fri, 04 Dec 2026 08:55:06 GMT",
+          "title": "LTM Opens Gemini Experience Centre in Bengaluru",
+          "region": "GCC",
+          "category": "Model Intelligence",
+          "tags": [
+            "GCC",
+            "Models",
+            "Enterprise Platforms"
+          ],
+          "theme": "control-plane",
+          "score": 76,
+          "source": "analyticsindiamag.com",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNYkdvN3ZCdng0MDZZU196aEFvRThJRGN4WElZUWVFQU1TS3llX3RNQVFldGtYbVlaUzh1bHZ0Rjl5d3lLRi1vLThoeEVOdzFGLWZkM0tLVlFDRVhBMWZuSGpXdEdUMjJFUENJMzJ0M25lSUtiR0tJVkNybDN6OTlNWkd2WG0yOHNCNkpDTXF3?oc=5",
+          "whatChanged": "LTM Opens Gemini Experience Centre in Bengaluru Analytics India Magazine",
+          "whyItMatters": "Model velocity matters most when it changes cost, capability, deployment architecture, or vendor leverage.",
+          "readThrough": "Evaluate whether the update changes a real workflow, not only benchmark posture.",
+          "freshness": "fresh",
+          "source_type": "company",
+          "sourceGrade": "B",
+          "newsQuality": 82,
+          "desk": "Frontier Models",
           "evidenceStrength": "High",
           "gccRelevance": "Direct",
           "actionability": "Immediate"
         },
         {
           "id": "signal-004",
-          "date": "Fri, 04 Dec 2026 08:02:30 GMT",
-          "title": "AI Trading Agents: The Next Battleground For Retail Brokers?",
-          "region": "GCC",
+          "date": "Thu, 03 Dec 2026 19:35:56 GMT",
+          "title": "Creatio Showcases Bank.AI and Autonomous AI Agents at FT Global Banking Summit 2026 in London",
+          "region": "Global",
           "category": "Agent Execution",
           "tags": [
-            "GCC",
+            "Global",
             "Agents",
             "Enterprise Platforms"
           ],
-          "theme": "gcc-state-capacity",
-          "score": 78,
-          "source": "financemagnates.com",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPQkJnc0NkeUdiSFAwWjZwcmRoWUNJb0VDX2FMaU9BbzNnbkRyTnlJYjBOV0xaVEpPWEVoSTR4TVNBZXFCM0xuQVZyd1d6Sm5idkZ0dVdBdzQ2RGYtWDFVQUlLemNwT19LSWlGZjlNbjg1ZEVmS3RRanRMS3Vya0xiS3FnWHhaQnAzeEoyVE9SZVgtc0toUzQ0MkJCcEpMUQ?oc=5",
-          "whatChanged": "AI Trading Agents: The Next Battleground For Retail Brokers? Finance Magnates",
+          "theme": "workflow-economics",
+          "score": 74,
+          "source": "citybiz.co",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPdmJvQ3RMWkczWjVWTkgtOG5YNzNfRGN0LVVtRlB0Tk1tMlhPZWMxTU5DZ3gySG5IU0o4anBxLURBMGdTTWRXX1RZZDY1WXFyTU1yYV9lS3RuYzlGWjdlY092bDJzX0h5am9pdWR3djhjeGl3NEZDNDNleU44MngwYWxndnhhbThkV041MGV6bU9VQlNXOXk2ZEdpMTgteDFYRlBtMDREMk1sbnJ1WVBHRXpVZDJYTnhvTWxtYUxWSnd3SnNzS196ZXNJaXA?oc=5",
+          "whatChanged": "Creatio Showcases Bank.AI and Autonomous AI Agents at FT Global Banking Summit 2026 in London citybiz",
           "whyItMatters": "The model layer is only one part of the story; advantage is moving toward context, control, evaluation, and distribution.",
           "readThrough": "Test the signal against your own workflows: does it change cost, control, speed, or decision quality?",
           "freshness": "fresh",
           "source_type": "company",
           "sourceGrade": "B",
-          "newsQuality": 82,
+          "newsQuality": 86,
           "desk": "Agentic Systems",
-          "evidenceStrength": "High",
-          "gccRelevance": "Direct",
+          "evidenceStrength": "Medium",
+          "gccRelevance": "Context",
           "actionability": "Immediate"
         }
       ]
@@ -520,8 +518,8 @@ window.GAGANAI_RADAR = {
       "signals": [
         {
           "id": "signal-001",
-          "date": "Thu, 03 Dec 2026 23:08:00 GMT",
-          "title": "Google launches Pillowfort, a browser-based AI canvas for building 2D and 3D games",
+          "date": "Wed, 02 Dec 2026 02:52:05 GMT",
+          "title": "OpenAI and AWS expand partnership at re:Invent",
           "region": "Global",
           "category": "Compute & Chips",
           "tags": [
@@ -531,22 +529,22 @@ window.GAGANAI_RADAR = {
           ],
           "theme": "governed-autonomy",
           "score": 88,
-          "source": "siliconangle.com",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNUEt0OXFXQzFPXzFtX1RVck1kcy1vRWI5R0U2Y0llSXpvT2xrRkV3R3dKeGM2bDM2Q3Z6cDVrVWlsX3hOaHE0LUk1MEpsVEpxd1VTYUMyUWpYUnhiUmZoNXF1cWFQMFJKR1hoeEU0ZDZfcnVYd01rNjZIMDBQVXFRakZvbzE1djhfM2pNVE9SUGxSbk9zVjJyTVRUUGRHQmhhLTItWUxqRUkwMklvMVZJWnpJSllKbWhOWGc?oc=5",
-          "whatChanged": "Google launches Pillowfort, a browser-based AI canvas for building 2D and 3D games SiliconANGLE",
+          "source": "openai.com",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA5MUltdVJJUXpTVGRNalBnY0x4MDcyRlRONVgxY1Y0clZMb0FyZExoOHhlc0pneURkalFuNEZpOGczTkt4c1o4ci11ZVljZ2F0SFlsbEJVOTFDSkJqWkhr?oc=5",
+          "whatChanged": "OpenAI and AWS expand partnership at re:Invent OpenAI",
           "whyItMatters": "Infrastructure choices are becoming strategy choices: they decide which regulated AI workloads can actually run.",
           "readThrough": "Review which AI workloads are blocked by residency, latency, procurement, or third-party-risk constraints.",
           "freshness": "fresh",
           "source_type": "company",
           "sourceGrade": "B",
-          "newsQuality": 92,
+          "newsQuality": 100,
           "desk": "Compute & Infrastructure",
           "evidenceStrength": "High",
           "gccRelevance": "High read-through",
           "actionability": "Immediate"
         },
         {
-          "id": "signal-007",
+          "id": "signal-005",
           "date": "Fri, 24 Jul 2026 03:29:27 GMT",
           "title": "No, AI does not have 'free will'",
           "region": "GCC",
@@ -572,7 +570,7 @@ window.GAGANAI_RADAR = {
           "actionability": "Near-term"
         },
         {
-          "id": "signal-008",
+          "id": "signal-006",
           "date": "Fri, 24 Jul 2026 15:27:05 GMT",
           "title": "The Quiet Transformation of Risk Management Through AI",
           "region": "Global",
@@ -600,7 +598,7 @@ window.GAGANAI_RADAR = {
           "actionability": "Near-term"
         },
         {
-          "id": "signal-012",
+          "id": "signal-010",
           "date": "Wed, 22 Jul 2026 08:00:00 GMT",
           "title": "Synthesia’s AI training platform is moving beyond videos into live coaching",
           "region": "Global",
@@ -627,9 +625,9 @@ window.GAGANAI_RADAR = {
           "actionability": "Watchlist"
         },
         {
-          "id": "signal-002",
-          "date": "Thu, 03 Dec 2026 15:56:07 GMT",
-          "title": "RBI Allows Foreign Banks Group-Wide Risk Management, Updates AI Rules",
+          "id": "signal-011",
+          "date": "Tue, 21 Jul 2026 12:38:22 GMT",
+          "title": "Microsoft and Mistral expand strategic partnership to give enterprises and regulated industries frontier AI they can control",
           "region": "Global",
           "category": "Enterprise Memory",
           "tags": [
@@ -639,24 +637,24 @@ window.GAGANAI_RADAR = {
           ],
           "theme": "workflow-economics",
           "score": 82,
-          "source": "money.rediff.com",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPSUlxNnJ3QUhfV3k5U09DRktWVFBaZ0hKeE5BeGQ0M0FjeDdXTjkwRGZON2lvRHVYbXBCbW9qaFRIUmZPUGRYQ2Z3RFZKUUdZRklpMm44bWNFdzZXNXMySWdzbFJiNHY2bG9HUzVQeEJjbHRmRmZzUU91dFV0ODdSV3phMnpkQk1iZElvT2RLNS1SWE52TExXdE1GdHgtNWpRclFYQXFYTU5kZnJmZzNnN1N3aFZqa1JEMXJJb9IBwgFBVV95cUxOY3JlT3E0Ym4waHc3YzFkcWY5bFlZYk5mM3BlTHBvNWpURVdFcS14LVM3MS1jaVFsMFNjdEUtODlpazVRNW03djFqTkZPaHpCc1lwbTNVYjNtMVFTTlZuUlZGblBHQ0FxYXdjcEdPRXZSZHpvRm54SDhHZHAwaHF4ajVCMDZtUFNHc005WFVVQmFNa0VpRm4zeEZvdEpULUZEWWlXMkdFMS1BMFA3WXNKNFkyS1ZTQnM3bkktcHY1ZzdVQQ?oc=5",
-          "whatChanged": "RBI Allows Foreign Banks Group-Wide Risk Management, Updates AI Rules Rediff MoneyWiz",
+          "source": "news.microsoft.com",
+          "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOYXY2QVMzcXpqZGY5T3NmRl9BX3FQdWkybktodjNVQWxxTTFFSjhfcHFWdUVNRVlRUkNlWFNFT1hUa2pIQks0ek9DNGp5WFJ3VXROeVZDS1BMU3JGd0JNc3U3LTBJcUNIRHBELUM1UFBGcHdRWGNxdkJJbnU2bk5ZUFlLODFaY2xNaDhrMDFxUy02S3dCWFhtb2VxazZVdERlN3lDX1l6ZjdfVkwtUXM2N0JaaWQ4cGRtbkNWRXVqUEJEdS1WbVRBalZVeWZLLUVMZms2am5mdDBDYnJoNThMUTZwbWUyUUdMRUhMM0tPNUIzN3pXc2s2eTNZWWtjeDA?oc=5",
+          "whatChanged": "Microsoft and Mistral expand strategic partnership to give enterprises and regulated industries frontier AI they can control Microsoft Source",
           "whyItMatters": "Consulting signals matter when they show how large enterprises are packaging AI into operating-model change, controls, and sector-specific transformation programs.",
           "readThrough": "Separate generic AI messaging from repeatable delivery patterns that regulated institutions could actually adopt this year.",
-          "freshness": "fresh",
+          "freshness": "carry-forward",
           "source_type": "company",
           "sourceGrade": "B",
-          "newsQuality": 89,
+          "newsQuality": 100,
           "desk": "Enterprise Strategy",
           "evidenceStrength": "High",
           "gccRelevance": "Context",
-          "actionability": "Immediate"
+          "actionability": "Watchlist"
         },
         {
-          "id": "signal-003",
-          "date": "Sat, 05 Dec 2026 07:00:00 GMT",
-          "title": "Weekly Recap: European Regulators Want to Oversee AI Agents; Dukascopy Enters Prop Trading",
+          "id": "signal-012",
+          "date": "Wed, 22 Jul 2026 15:09:25 GMT",
+          "title": "How Can Enterprises Implement Agentic Control Towers? | AIM",
           "region": "GCC",
           "category": "Agent Execution",
           "tags": [
@@ -666,19 +664,19 @@ window.GAGANAI_RADAR = {
           ],
           "theme": "gcc-state-capacity",
           "score": 78,
-          "source": "fr.tradingview.com",
-          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQNjV1VFpRVVkzZy0xcE1lcFNwRGtSSDk5SlFyeFNRczk0QzUtcW9RVmJYMTVQTkR3YVlyOGo1a1dvTE5zQVlVd3ZsNW1xakE0d0NmUzhwMmVWbDBDSERONnZZTVEycmRNeFRvMDBRVl9BM2JOZ2s1ZGNNS1hCNk5YamhiZE95dFFYdXN3VHE1ZmgzcHB6RWM5WGhNOWRZT0dTQmJhb3lnTUxUc0J5UVNLNVNCZTZLa1k1THZHaURLbjh2MzgxWmZsX3BFZHBmWW93Y0NwVEQ2emNNc0lLZlp3UGRzLUp0cWw4?oc=5",
-          "whatChanged": "Weekly Recap: European Regulators Want to Oversee AI Agents; Dukascopy Enters Prop Trading TradingView",
+          "source": "analyticsindiamag.com",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRHNjb1JYNE1MS0FnMnFmclNqc0RScHg2M1RJWVhfWDZOY1c3Z0dIb093dkFVNUw2ZkJJTnUtaFMteXFSMERWSld1VlFwY2xNa3JlN0F1R3lXdVlJOGlieC1jSmhoNmR1b0lHUGljV2dZZ003ejh0ZjdZOEZfeW8xS1NpMHBjWGx0REZKU2ppdmE1Y2UwTG5UOUxQc1NZOWx2WjE5a3FycDQ?oc=5",
+          "whatChanged": "How Can Enterprises Implement Agentic Control Towers? | AIM analyticsindiamag.com",
           "whyItMatters": "The model layer is only one part of the story; advantage is moving toward context, control, evaluation, and distribution.",
           "readThrough": "Test the signal against your own workflows: does it change cost, control, speed, or decision quality?",
-          "freshness": "fresh",
+          "freshness": "carry-forward",
           "source_type": "company",
           "sourceGrade": "B",
           "newsQuality": 82,
           "desk": "Agentic Systems",
           "evidenceStrength": "High",
           "gccRelevance": "Direct",
-          "actionability": "Immediate"
+          "actionability": "Watchlist"
         }
       ]
     },
@@ -687,7 +685,7 @@ window.GAGANAI_RADAR = {
       "description": "Still-important signals worth carrying until something stronger displaces them. This keeps the radar honest on thin-news days.",
       "signals": [
         {
-          "id": "signal-007",
+          "id": "signal-005",
           "date": "Fri, 24 Jul 2026 03:29:27 GMT",
           "title": "No, AI does not have 'free will'",
           "region": "GCC",
@@ -713,7 +711,7 @@ window.GAGANAI_RADAR = {
           "actionability": "Near-term"
         },
         {
-          "id": "signal-008",
+          "id": "signal-006",
           "date": "Fri, 24 Jul 2026 15:27:05 GMT",
           "title": "The Quiet Transformation of Risk Management Through AI",
           "region": "Global",
@@ -741,7 +739,7 @@ window.GAGANAI_RADAR = {
           "actionability": "Near-term"
         },
         {
-          "id": "signal-009",
+          "id": "signal-007",
           "date": "Thu, 23 Jul 2026 10:48:59 GMT",
           "title": "Amazon Cuts AGI Jobs While Pouring $200 Billion Into AI Infrastructure",
           "region": "Global",
@@ -767,7 +765,7 @@ window.GAGANAI_RADAR = {
           "actionability": "Near-term"
         },
         {
-          "id": "signal-010",
+          "id": "signal-008",
           "date": "Sun, 26 Jul 2026 18:00:00 GMT",
           "title": "Remote AI Deployment Strategist Roles: Skills and Hiring Guide",
           "region": "Global",
@@ -798,8 +796,8 @@ window.GAGANAI_RADAR = {
   "signals": [
     {
       "id": "signal-001",
-      "date": "Thu, 03 Dec 2026 23:08:00 GMT",
-      "title": "Google launches Pillowfort, a browser-based AI canvas for building 2D and 3D games",
+      "date": "Wed, 02 Dec 2026 02:52:05 GMT",
+      "title": "OpenAI and AWS expand partnership at re:Invent",
       "region": "Global",
       "category": "Compute & Chips",
       "tags": [
@@ -809,15 +807,15 @@ window.GAGANAI_RADAR = {
       ],
       "theme": "governed-autonomy",
       "score": 88,
-      "source": "siliconangle.com",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNUEt0OXFXQzFPXzFtX1RVck1kcy1vRWI5R0U2Y0llSXpvT2xrRkV3R3dKeGM2bDM2Q3Z6cDVrVWlsX3hOaHE0LUk1MEpsVEpxd1VTYUMyUWpYUnhiUmZoNXF1cWFQMFJKR1hoeEU0ZDZfcnVYd01rNjZIMDBQVXFRakZvbzE1djhfM2pNVE9SUGxSbk9zVjJyTVRUUGRHQmhhLTItWUxqRUkwMklvMVZJWnpJSllKbWhOWGc?oc=5",
-      "whatChanged": "Google launches Pillowfort, a browser-based AI canvas for building 2D and 3D games SiliconANGLE",
+      "source": "openai.com",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA5MUltdVJJUXpTVGRNalBnY0x4MDcyRlRONVgxY1Y0clZMb0FyZExoOHhlc0pneURkalFuNEZpOGczTkt4c1o4ci11ZVljZ2F0SFlsbEJVOTFDSkJqWkhr?oc=5",
+      "whatChanged": "OpenAI and AWS expand partnership at re:Invent OpenAI",
       "whyItMatters": "Infrastructure choices are becoming strategy choices: they decide which regulated AI workloads can actually run.",
       "readThrough": "Review which AI workloads are blocked by residency, latency, procurement, or third-party-risk constraints.",
       "freshness": "fresh",
       "source_type": "company",
       "sourceGrade": "B",
-      "newsQuality": 92,
+      "newsQuality": 100,
       "desk": "Compute & Infrastructure",
       "evidenceStrength": "High",
       "gccRelevance": "High read-through",
@@ -825,87 +823,33 @@ window.GAGANAI_RADAR = {
     },
     {
       "id": "signal-002",
-      "date": "Thu, 03 Dec 2026 15:56:07 GMT",
-      "title": "RBI Allows Foreign Banks Group-Wide Risk Management, Updates AI Rules",
-      "region": "Global",
-      "category": "Enterprise Memory",
+      "date": "Wed, 02 Dec 2026 13:09:46 GMT",
+      "title": "Tech stocks lag as traders weigh AI trade, Fed path",
+      "region": "GCC",
+      "category": "Agent Execution",
       "tags": [
-        "Global",
-        "Consulting",
+        "GCC",
+        "Agents",
         "Enterprise Platforms"
       ],
-      "theme": "workflow-economics",
-      "score": 82,
-      "source": "money.rediff.com",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPSUlxNnJ3QUhfV3k5U09DRktWVFBaZ0hKeE5BeGQ0M0FjeDdXTjkwRGZON2lvRHVYbXBCbW9qaFRIUmZPUGRYQ2Z3RFZKUUdZRklpMm44bWNFdzZXNXMySWdzbFJiNHY2bG9HUzVQeEJjbHRmRmZzUU91dFV0ODdSV3phMnpkQk1iZElvT2RLNS1SWE52TExXdE1GdHgtNWpRclFYQXFYTU5kZnJmZzNnN1N3aFZqa1JEMXJJb9IBwgFBVV95cUxOY3JlT3E0Ym4waHc3YzFkcWY5bFlZYk5mM3BlTHBvNWpURVdFcS14LVM3MS1jaVFsMFNjdEUtODlpazVRNW03djFqTkZPaHpCc1lwbTNVYjNtMVFTTlZuUlZGblBHQ0FxYXdjcEdPRXZSZHpvRm54SDhHZHAwaHF4ajVCMDZtUFNHc005WFVVQmFNa0VpRm4zeEZvdEpULUZEWWlXMkdFMS1BMFA3WXNKNFkyS1ZTQnM3bkktcHY1ZzdVQQ?oc=5",
-      "whatChanged": "RBI Allows Foreign Banks Group-Wide Risk Management, Updates AI Rules Rediff MoneyWiz",
-      "whyItMatters": "Consulting signals matter when they show how large enterprises are packaging AI into operating-model change, controls, and sector-specific transformation programs.",
-      "readThrough": "Separate generic AI messaging from repeatable delivery patterns that regulated institutions could actually adopt this year.",
+      "theme": "gcc-state-capacity",
+      "score": 78,
+      "source": "reuters.com",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPbHdBNXBMNnlvcl9RYTJlQVpnZ3c5QjVDb3dySU9Jb0tUNU1HbnlFbmRmTDRtcnZsdzRUU200Uzl3c0FvRVgyUUNTdlFYMEpCUnpKZGk1TkR3UVF6VHRDOU9tcFhCNEM5QkYzU1NneVYtVUNhcV92RGV5WERTQy1WYmxsNA?oc=5",
+      "whatChanged": "Tech stocks lag as traders weigh AI trade, Fed path Reuters",
+      "whyItMatters": "The model layer is only one part of the story; advantage is moving toward context, control, evaluation, and distribution.",
+      "readThrough": "Test the signal against your own workflows: does it change cost, control, speed, or decision quality?",
       "freshness": "fresh",
       "source_type": "company",
       "sourceGrade": "B",
-      "newsQuality": 89,
-      "desk": "Enterprise Strategy",
+      "newsQuality": 90,
+      "desk": "Agentic Systems",
       "evidenceStrength": "High",
-      "gccRelevance": "Context",
+      "gccRelevance": "Direct",
       "actionability": "Immediate"
     },
     {
       "id": "signal-003",
-      "date": "Sat, 05 Dec 2026 07:00:00 GMT",
-      "title": "Weekly Recap: European Regulators Want to Oversee AI Agents; Dukascopy Enters Prop Trading",
-      "region": "GCC",
-      "category": "Agent Execution",
-      "tags": [
-        "GCC",
-        "Agents",
-        "Enterprise Platforms"
-      ],
-      "theme": "gcc-state-capacity",
-      "score": 78,
-      "source": "fr.tradingview.com",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQNjV1VFpRVVkzZy0xcE1lcFNwRGtSSDk5SlFyeFNRczk0QzUtcW9RVmJYMTVQTkR3YVlyOGo1a1dvTE5zQVlVd3ZsNW1xakE0d0NmUzhwMmVWbDBDSERONnZZTVEycmRNeFRvMDBRVl9BM2JOZ2s1ZGNNS1hCNk5YamhiZE95dFFYdXN3VHE1ZmgzcHB6RWM5WGhNOWRZT0dTQmJhb3lnTUxUc0J5UVNLNVNCZTZLa1k1THZHaURLbjh2MzgxWmZsX3BFZHBmWW93Y0NwVEQ2emNNc0lLZlp3UGRzLUp0cWw4?oc=5",
-      "whatChanged": "Weekly Recap: European Regulators Want to Oversee AI Agents; Dukascopy Enters Prop Trading TradingView",
-      "whyItMatters": "The model layer is only one part of the story; advantage is moving toward context, control, evaluation, and distribution.",
-      "readThrough": "Test the signal against your own workflows: does it change cost, control, speed, or decision quality?",
-      "freshness": "fresh",
-      "source_type": "company",
-      "sourceGrade": "B",
-      "newsQuality": 82,
-      "desk": "Agentic Systems",
-      "evidenceStrength": "High",
-      "gccRelevance": "Direct",
-      "actionability": "Immediate"
-    },
-    {
-      "id": "signal-004",
-      "date": "Fri, 04 Dec 2026 08:02:30 GMT",
-      "title": "AI Trading Agents: The Next Battleground For Retail Brokers?",
-      "region": "GCC",
-      "category": "Agent Execution",
-      "tags": [
-        "GCC",
-        "Agents",
-        "Enterprise Platforms"
-      ],
-      "theme": "gcc-state-capacity",
-      "score": 78,
-      "source": "financemagnates.com",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPQkJnc0NkeUdiSFAwWjZwcmRoWUNJb0VDX2FMaU9BbzNnbkRyTnlJYjBOV0xaVEpPWEVoSTR4TVNBZXFCM0xuQVZyd1d6Sm5idkZ0dVdBdzQ2RGYtWDFVQUlLemNwT19LSWlGZjlNbjg1ZEVmS3RRanRMS3Vya0xiS3FnWHhaQnAzeEoyVE9SZVgtc0toUzQ0MkJCcEpMUQ?oc=5",
-      "whatChanged": "AI Trading Agents: The Next Battleground For Retail Brokers? Finance Magnates",
-      "whyItMatters": "The model layer is only one part of the story; advantage is moving toward context, control, evaluation, and distribution.",
-      "readThrough": "Test the signal against your own workflows: does it change cost, control, speed, or decision quality?",
-      "freshness": "fresh",
-      "source_type": "company",
-      "sourceGrade": "B",
-      "newsQuality": 82,
-      "desk": "Agentic Systems",
-      "evidenceStrength": "High",
-      "gccRelevance": "Direct",
-      "actionability": "Immediate"
-    },
-    {
-      "id": "signal-005",
       "date": "Fri, 04 Dec 2026 08:55:06 GMT",
       "title": "LTM Opens Gemini Experience Centre in Bengaluru",
       "region": "GCC",
@@ -932,7 +876,7 @@ window.GAGANAI_RADAR = {
       "actionability": "Immediate"
     },
     {
-      "id": "signal-006",
+      "id": "signal-004",
       "date": "Thu, 03 Dec 2026 19:35:56 GMT",
       "title": "Creatio Showcases Bank.AI and Autonomous AI Agents at FT Global Banking Summit 2026 in London",
       "region": "Global",
@@ -959,7 +903,7 @@ window.GAGANAI_RADAR = {
       "actionability": "Immediate"
     },
     {
-      "id": "signal-007",
+      "id": "signal-005",
       "date": "Fri, 24 Jul 2026 03:29:27 GMT",
       "title": "No, AI does not have 'free will'",
       "region": "GCC",
@@ -985,7 +929,7 @@ window.GAGANAI_RADAR = {
       "actionability": "Near-term"
     },
     {
-      "id": "signal-008",
+      "id": "signal-006",
       "date": "Fri, 24 Jul 2026 15:27:05 GMT",
       "title": "The Quiet Transformation of Risk Management Through AI",
       "region": "Global",
@@ -1013,7 +957,7 @@ window.GAGANAI_RADAR = {
       "actionability": "Near-term"
     },
     {
-      "id": "signal-009",
+      "id": "signal-007",
       "date": "Thu, 23 Jul 2026 10:48:59 GMT",
       "title": "Amazon Cuts AGI Jobs While Pouring $200 Billion Into AI Infrastructure",
       "region": "Global",
@@ -1039,7 +983,7 @@ window.GAGANAI_RADAR = {
       "actionability": "Near-term"
     },
     {
-      "id": "signal-010",
+      "id": "signal-008",
       "date": "Sun, 26 Jul 2026 18:00:00 GMT",
       "title": "Remote AI Deployment Strategist Roles: Skills and Hiring Guide",
       "region": "Global",
@@ -1065,7 +1009,7 @@ window.GAGANAI_RADAR = {
       "actionability": "Near-term"
     },
     {
-      "id": "signal-011",
+      "id": "signal-009",
       "date": "Fri, 24 Jul 2026 07:00:00 GMT",
       "title": "Top 20+ Predictions from Experts on AI Job Loss",
       "region": "Global",
@@ -1091,7 +1035,7 @@ window.GAGANAI_RADAR = {
       "actionability": "Near-term"
     },
     {
-      "id": "signal-012",
+      "id": "signal-010",
       "date": "Wed, 22 Jul 2026 08:00:00 GMT",
       "title": "Synthesia’s AI training platform is moving beyond videos into live coaching",
       "region": "Global",
@@ -1115,6 +1059,60 @@ window.GAGANAI_RADAR = {
       "desk": "Enterprise Strategy",
       "evidenceStrength": "High",
       "gccRelevance": "Context",
+      "actionability": "Watchlist"
+    },
+    {
+      "id": "signal-011",
+      "date": "Tue, 21 Jul 2026 12:38:22 GMT",
+      "title": "Microsoft and Mistral expand strategic partnership to give enterprises and regulated industries frontier AI they can control",
+      "region": "Global",
+      "category": "Enterprise Memory",
+      "tags": [
+        "Global",
+        "Consulting",
+        "Enterprise Platforms"
+      ],
+      "theme": "workflow-economics",
+      "score": 82,
+      "source": "news.microsoft.com",
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOYXY2QVMzcXpqZGY5T3NmRl9BX3FQdWkybktodjNVQWxxTTFFSjhfcHFWdUVNRVlRUkNlWFNFT1hUa2pIQks0ek9DNGp5WFJ3VXROeVZDS1BMU3JGd0JNc3U3LTBJcUNIRHBELUM1UFBGcHdRWGNxdkJJbnU2bk5ZUFlLODFaY2xNaDhrMDFxUy02S3dCWFhtb2VxazZVdERlN3lDX1l6ZjdfVkwtUXM2N0JaaWQ4cGRtbkNWRXVqUEJEdS1WbVRBalZVeWZLLUVMZms2am5mdDBDYnJoNThMUTZwbWUyUUdMRUhMM0tPNUIzN3pXc2s2eTNZWWtjeDA?oc=5",
+      "whatChanged": "Microsoft and Mistral expand strategic partnership to give enterprises and regulated industries frontier AI they can control Microsoft Source",
+      "whyItMatters": "Consulting signals matter when they show how large enterprises are packaging AI into operating-model change, controls, and sector-specific transformation programs.",
+      "readThrough": "Separate generic AI messaging from repeatable delivery patterns that regulated institutions could actually adopt this year.",
+      "freshness": "carry-forward",
+      "source_type": "company",
+      "sourceGrade": "B",
+      "newsQuality": 100,
+      "desk": "Enterprise Strategy",
+      "evidenceStrength": "High",
+      "gccRelevance": "Context",
+      "actionability": "Watchlist"
+    },
+    {
+      "id": "signal-012",
+      "date": "Wed, 22 Jul 2026 15:09:25 GMT",
+      "title": "How Can Enterprises Implement Agentic Control Towers? | AIM",
+      "region": "GCC",
+      "category": "Agent Execution",
+      "tags": [
+        "GCC",
+        "Agents",
+        "Enterprise Platforms"
+      ],
+      "theme": "gcc-state-capacity",
+      "score": 78,
+      "source": "analyticsindiamag.com",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRHNjb1JYNE1MS0FnMnFmclNqc0RScHg2M1RJWVhfWDZOY1c3Z0dIb093dkFVNUw2ZkJJTnUtaFMteXFSMERWSld1VlFwY2xNa3JlN0F1R3lXdVlJOGlieC1jSmhoNmR1b0lHUGljV2dZZ003ejh0ZjdZOEZfeW8xS1NpMHBjWGx0REZKU2ppdmE1Y2UwTG5UOUxQc1NZOWx2WjE5a3FycDQ?oc=5",
+      "whatChanged": "How Can Enterprises Implement Agentic Control Towers? | AIM analyticsindiamag.com",
+      "whyItMatters": "The model layer is only one part of the story; advantage is moving toward context, control, evaluation, and distribution.",
+      "readThrough": "Test the signal against your own workflows: does it change cost, control, speed, or decision quality?",
+      "freshness": "carry-forward",
+      "source_type": "company",
+      "sourceGrade": "B",
+      "newsQuality": 82,
+      "desk": "Agentic Systems",
+      "evidenceStrength": "High",
+      "gccRelevance": "Direct",
       "actionability": "Watchlist"
     }
   ]

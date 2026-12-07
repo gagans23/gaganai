@@ -1,17 +1,17 @@
 {
-  "generated": "2026-12-06",
+  "generated": "2026-12-07",
   "month": "2026-06",
   "window": {
     "from": "June 15, 2026",
-    "to": "December 06, 2026"
+    "to": "December 07, 2026"
   },
   "stats": {
-    "stimuli": 420,
-    "signal": 367,
+    "stimuli": 421,
+    "signal": 368,
     "mapped": 19,
     "noise": 53,
     "attractors": 4,
-    "unresolved": 348
+    "unresolved": 349
   },
   "attractors": [
     {
@@ -1881,6 +1881,15 @@
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPQkJnc0NkeUdiSFAwWjZwcmRoWUNJb0VDX2FMaU9BbzNnbkRyTnlJYjBOV0xaVEpPWEVoSTR4TVNBZXFCM0xuQVZyd1d6Sm5idkZ0dVdBdzQ2RGYtWDFVQUlLemNwT19LSWlGZjlNbjg1ZEVmS3RRanRMS3Vya0xiS3FnWHhaQnAzeEoyVE9SZVgtc0toUzQ0MkJCcEpMUQ?oc=5",
       "layer": 5,
       "date": "December 06, 2026",
+      "tests": [
+        "Criterion-shift"
+      ]
+    },
+    {
+      "title": "Tech stocks lag as traders weigh AI trade, Fed path",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPbHdBNXBMNnlvcl9RYTJlQVpnZ3c5QjVDb3dySU9Jb0tUNU1HbnlFbmRmTDRtcnZsdzRUU200Uzl3c0FvRVgyUUNTdlFYMEpCUnpKZGk1TkR3UVF6VHRDOU9tcFhCNEM5QkYzU1NneVYtVUNhcV92RGV5WERTQy1WYmxsNA?oc=5",
+      "layer": 5,
+      "date": "December 07, 2026",
       "tests": [
         "Criterion-shift"
       ]
@@ -3882,11 +3891,10 @@
     }
   ],
   "delta": {
-    "asOf": "2026-12-06",
-    "previous": "2026-12-05",
+    "asOf": "2026-12-07",
+    "previous": "2026-12-06",
     "newSignals": [
-      "AI Trading Agents: The Next Battleground For Retail Brokers?",
-      "Google launches Pillowfort, a browser-based AI canvas for building 2D and 3D games"
+      "Tech stocks lag as traders weigh AI trade, Fed path"
     ],
     "removedSignals": [],
     "changes": []
