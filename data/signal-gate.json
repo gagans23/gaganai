@@ -1,17 +1,17 @@
 {
-  "generated": "2026-12-07",
+  "generated": "2026-12-08",
   "month": "2026-06",
   "window": {
     "from": "June 15, 2026",
-    "to": "December 07, 2026"
+    "to": "December 08, 2026"
   },
   "stats": {
-    "stimuli": 421,
-    "signal": 368,
+    "stimuli": 425,
+    "signal": 372,
     "mapped": 19,
     "noise": 53,
     "attractors": 4,
-    "unresolved": 349
+    "unresolved": 353
   },
   "attractors": [
     {
@@ -408,6 +408,17 @@
       "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQNjV1VFpRVVkzZy0xcE1lcFNwRGtSSDk5SlFyeFNRczk0QzUtcW9RVmJYMTVQTkR3YVlyOGo1a1dvTE5zQVlVd3ZsNW1xakE0d0NmUzhwMmVWbDBDSERONnZZTVEycmRNeFRvMDBRVl9BM2JOZ2s1ZGNNS1hCNk5YamhiZE95dFFYdXN3VHE1ZmgzcHB6RWM5WGhNOWRZT0dTQmJhb3lnTUxUc0J5UVNLNVNCZTZLa1k1THZHaURLbjh2MzgxWmZsX3BFZHBmWW93Y0NwVEQ2emNNc0lLZlp3UGRzLUp0cWw4?oc=5",
       "layer": 5,
       "date": "December 06, 2026",
+      "tests": [
+        "Mandate",
+        "Criterion-shift",
+        "Corroboration"
+      ]
+    },
+    {
+      "title": "Regulators Take Closer Look at Banks’ Agentic AI Policies",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNeW0xMVc2ZGxuSmVnUEItUVNnY0NpSWpwNURDbE5zb1FqdlRERmFyWlExTTIxeXcyejlUVU0tWTJxaldaUFpTSDZrZkh0aHBHOEE0c3hQbDAxTTR4N2k5UVFRejM5WllaVGFrV0JtSjQxQlljcGJFWGVoZ1oyV3ZvekZHcVhpNmZ5X1JLLWtHUGwyVHh5a3E3bVBOYXFBLXhvX05qVVFGZW1MVWc?oc=5",
+      "layer": 5,
+      "date": "December 08, 2026",
       "tests": [
         "Mandate",
         "Criterion-shift",
@@ -1068,6 +1079,16 @@
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNUEt0OXFXQzFPXzFtX1RVck1kcy1vRWI5R0U2Y0llSXpvT2xrRkV3R3dKeGM2bDM2Q3Z6cDVrVWlsX3hOaHE0LUk1MEpsVEpxd1VTYUMyUWpYUnhiUmZoNXF1cWFQMFJKR1hoeEU0ZDZfcnVYd01rNjZIMDBQVXFRakZvbzE1djhfM2pNVE9SUGxSbk9zVjJyTVRUUGRHQmhhLTItWUxqRUkwMklvMVZJWnpJSllKbWhOWGc?oc=5",
       "layer": 3,
       "date": "December 06, 2026",
+      "tests": [
+        "Mandate",
+        "Corroboration"
+      ]
+    },
+    {
+      "title": "Rapyder Opens Dubai Office to Expand Cloud and AI Services Across the UAE and Saudi Arabia",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQVHlUWWtPdXFYU2t1WWotYjQ5VlA3amlaUVE0bHBNUy0xZzBXSXA0Y21DT1pibnB3UVNtMnRJQnZoWTBlcWI2Wm5felF3RnRqWldMQmRXQkxpUzliTmd1WlZORlVCNlVHQzF3dmFxM3ZuVzhCeVpHbEhuN0ptMWtmQ2pRcGN6TWNtNG12RnYwRHhOMjJHVTY3TXhOX1NXb2tNQ0o5V3ZZTXpjS1BlVm1DTGpRemp0QndBNzN1R2o3d0xtOUJxS29KTktmTTZIZUNLdFBKRURKbFlkX3BMWlU5VWNCTGoyNmtId1lsSFJR?oc=5",
+      "layer": 3,
+      "date": "December 08, 2026",
       "tests": [
         "Mandate",
         "Corroboration"
@@ -1890,6 +1911,24 @@
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPbHdBNXBMNnlvcl9RYTJlQVpnZ3c5QjVDb3dySU9Jb0tUNU1HbnlFbmRmTDRtcnZsdzRUU200Uzl3c0FvRVgyUUNTdlFYMEpCUnpKZGk1TkR3UVF6VHRDOU9tcFhCNEM5QkYzU1NneVYtVUNhcV92RGV5WERTQy1WYmxsNA?oc=5",
       "layer": 5,
       "date": "December 07, 2026",
+      "tests": [
+        "Criterion-shift"
+      ]
+    },
+    {
+      "title": "Gitex 2026: Governments, not Sam Altman, are in charge of AI ambitions, George Osborne says",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNaHJTVVhDc29hTzVkZGdoYy1JaEp1Vk1nazliNU44amI5THktblZCSHhseWxBTk9QYm9oeWF6bV9wODhYVTY0R1lRblhId2R0UG5WVzNHQzlLaDlXNnFaSXpFcUNHdk9xak0zZVpYSTBlZVNWU0t2WWlUQklVX3M4MTdzSnNtNmpmSEswUUZHbXo3c19waXBrWXFIMDNDc1lZUnlCUXRaX3FCNHhqNzByZGlnTENjM3BwSWE1SjNwV25LQV9tSDBxWGU3bi1LSEdPSE5HMlJJTldKVkxSVll5Q0lMQQ?oc=5",
+      "layer": 5,
+      "date": "December 08, 2026",
+      "tests": [
+        "Criterion-shift"
+      ]
+    },
+    {
+      "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPeVFmZ01hb1RfdXJ5bHZxMVBNV0pPaHJlbnlTSVh6R2xJVFp1RFQxQlVEZVV4TExSZEpQU1k3QklLM1hKWFhMcF9pQldTTWtLS1dzdzJLWU11c1JDbk1pMmJ5UXpsMGw4LTlBVWl4OWhiSnh5S2RMTVdjYThXMkhRdkVuVVpVME1Mbnd2cmJESHZfSF96dk1vTE1qUjh3aGtrNEwzVG9hVQ?oc=5",
+      "layer": 5,
+      "date": "December 08, 2026",
       "tests": [
         "Criterion-shift"
       ]
@@ -3891,10 +3930,12 @@
     }
   ],
   "delta": {
-    "asOf": "2026-12-07",
-    "previous": "2026-12-06",
+    "asOf": "2026-12-08",
+    "previous": "2026-12-07",
     "newSignals": [
-      "Tech stocks lag as traders weigh AI trade, Fed path"
+      "Gitex 2026: Governments, not Sam Altman, are in charge of AI ambitions, George Osborne says",
+      "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
+      "Regulators Take Closer Look at Banks’ Agentic AI Policies"
     ],
     "removedSignals": [],
     "changes": []

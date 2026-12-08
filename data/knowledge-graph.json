@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-07",
+  "generated": "2026-12-08",
   "stats": {
-    "articles": 421,
+    "articles": 425,
     "entities": 48,
     "edges": 92
   },
@@ -9,7 +9,7 @@
     {
       "id": 5,
       "label": "Agents & Applications",
-      "count": 335
+      "count": 338
     },
     {
       "id": 4,
@@ -19,7 +19,7 @@
     {
       "id": 3,
       "label": "AI Factories & Cloud",
-      "count": 49
+      "count": 50
     },
     {
       "id": 2,
@@ -35,11 +35,11 @@
   "themes": [
     {
       "id": "workflow-economics",
-      "count": 173
+      "count": 175
     },
     {
       "id": "gcc-state-capacity",
-      "count": 130
+      "count": 131
     },
     {
       "id": "banking-execution",
@@ -47,7 +47,7 @@
     },
     {
       "id": "governed-autonomy",
-      "count": 36
+      "count": 37
     },
     {
       "id": "control-plane",
@@ -62,8 +62,8 @@
     {
       "id": "Agents",
       "type": "concept",
-      "count": 260,
-      "score": 19733,
+      "count": 262,
+      "score": 19881,
       "layer": 5,
       "themes": [
         "workflow-economics",
@@ -94,8 +94,8 @@
     {
       "id": "UAE",
       "type": "place",
-      "count": 34,
-      "score": 2945,
+      "count": 35,
+      "score": 3037,
       "layer": 5,
       "themes": [
         "gcc-state-capacity",
@@ -224,6 +224,20 @@
       "lastSeen": "September 29, 2026"
     },
     {
+      "id": "Saudi Arabia",
+      "type": "place",
+      "count": 10,
+      "score": 888,
+      "layer": 3,
+      "themes": [
+        "gcc-state-capacity",
+        "governed-autonomy",
+        "banking-execution"
+      ],
+      "firstSeen": "August 14, 2026",
+      "lastSeen": "October 17, 2026"
+    },
+    {
       "id": "United Kingdom",
       "type": "place",
       "count": 10,
@@ -236,20 +250,6 @@
       ],
       "firstSeen": "August 02, 2026",
       "lastSeen": "October 21, 2026"
-    },
-    {
-      "id": "Saudi Arabia",
-      "type": "place",
-      "count": 9,
-      "score": 796,
-      "layer": 3,
-      "themes": [
-        "gcc-state-capacity",
-        "governed-autonomy",
-        "banking-execution"
-      ],
-      "firstSeen": "August 14, 2026",
-      "lastSeen": "October 17, 2026"
     },
     {
       "id": "Meta",
@@ -814,6 +814,11 @@
       "weight": 3
     },
     {
+      "source": "Saudi Arabia",
+      "target": "UAE",
+      "weight": 3
+    },
+    {
       "source": "Agents",
       "target": "ServiceNow",
       "weight": 3
@@ -825,11 +830,6 @@
     },
     {
       "source": "First Abu Dhabi Bank",
-      "target": "UAE",
-      "weight": 2
-    },
-    {
-      "source": "Saudi Arabia",
       "target": "UAE",
       "weight": 2
     },

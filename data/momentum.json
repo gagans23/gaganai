@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-07",
+  "generated": "2026-12-08",
   "windowDays": 14,
-  "ledgerRecords": 421,
+  "ledgerRecords": 425,
   "method": "Trajectory compares the last 14 days against the 14 before it. A cluster is called close only when several independent actors repeat the same structural move. Counts are shown so a thin read stays visibly thin.",
   "trajectory": [
     {
@@ -20,9 +20,9 @@
       "id": "governed-autonomy",
       "title": "The product is governed autonomy — capability and its leash shipped together.",
       "trend": "steady",
-      "detail": "34 in the last 14 days vs 36 before.",
-      "recent": 34,
-      "prior": 36,
+      "detail": "33 in the last 14 days vs 37 before.",
+      "recent": 33,
+      "prior": 37,
       "distinctActors": 14,
       "distinctRegions": 2,
       "signalCount": 4,
@@ -32,9 +32,9 @@
       "id": "gulf-industrialising",
       "title": "The Gulf is industrialising AI — ambition hardening into capacity.",
       "trend": "steady",
-      "detail": "18 in the last 14 days vs 24 before.",
+      "detail": "18 in the last 14 days vs 25 before.",
       "recent": 18,
-      "prior": 24,
+      "prior": 25,
       "distinctActors": 5,
       "distinctRegions": 1,
       "signalCount": 6,
@@ -47,7 +47,7 @@
       "detail": "15 in the last 14 days vs 17 before.",
       "recent": 15,
       "prior": 17,
-      "distinctActors": 11,
+      "distinctActors": 10,
       "distinctRegions": 1,
       "signalCount": 2,
       "whatFollows": "What buyers are judged on is changing. Expect roadmaps and RFP language to be rewritten around it within a cycle or two."
@@ -57,8 +57,8 @@
     {
       "id": "compute-buildout",
       "label": "Compute capacity being committed ahead of demand",
-      "count": 56,
-      "recent": 9,
+      "count": 57,
+      "recent": 10,
       "distinctActors": 17,
       "distinctRegions": 2,
       "dominantTest": "Corroboration",
@@ -66,6 +66,11 @@
       "gap": "Enough independent actors to bind into a direction — needs an editorial read.",
       "whatFollows": "Independent actors are repeating the move. This is the signal hardening from anecdote into pattern.",
       "examples": [
+        {
+          "title": "Rapyder Opens Dubai Office to Expand Cloud and AI Services Across the UAE and Saudi Arabia",
+          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQVHlUWWtPdXFYU2t1WWotYjQ5VlA3amlaUVE0bHBNUy0xZzBXSXA0Y21DT1pibnB3UVNtMnRJQnZoWTBlcWI2Wm5felF3RnRqWldMQmRXQkxpUzliTmd1WlZORlVCNlVHQzF3dmFxM3ZuVzhCeVpHbEhuN0ptMWtmQ2pRcGN6TWNtNG12RnYwRHhOMjJHVTY3TXhOX1NXb2tNQ0o5V3ZZTXpjS1BlVm1DTGpRemp0QndBNzN1R2o3d0xtOUJxS29KTktmTTZIZUNLdFBKRURKbFlkX3BMWlU5VWNCTGoyNmtId1lsSFJR?oc=5",
+          "date": "December 08, 2026"
+        },
         {
           "title": "Google launches Pillowfort, a browser-based AI canvas for building 2D and 3D games",
           "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNUEt0OXFXQzFPXzFtX1RVck1kcy1vRWI5R0U2Y0llSXpvT2xrRkV3R3dKeGM2bDM2Q3Z6cDVrVWlsX3hOaHE0LUk1MEpsVEpxd1VTYUMyUWpYUnhiUmZoNXF1cWFQMFJKR1hoeEU0ZDZfcnVYd01rNjZIMDBQVXFRakZvbzE1djhfM2pNVE9SUGxSbk9zVjJyTVRUUGRHQmhhLTItWUxqRUkwMklvMVZJWnpJSllKbWhOWGc?oc=5",
@@ -79,11 +84,6 @@
         {
           "title": "OpenAI and AWS expand partnership at re:Invent",
           "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA5MUltdVJJUXpTVGRNalBnY0x4MDcyRlRONVgxY1Y0clZMb0FyZExoOHhlc0pneURkalFuNEZpOGczTkt4c1o4ci11ZVljZ2F0SFlsbEJVOTFDSkJqWkhr?oc=5",
-          "date": "December 03, 2026"
-        },
-        {
-          "title": "What to watch for in production AI at AWS re:Invent 2026",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPcDRHRkRuS29RZGYtUFItUXZlY0JVWGZEUnd5bURqM19ydEZ2eFNqNUFnak12SkxETGdNanhab0wzWU9hWm5pMVU5QVRFN3hILWRGN3JNVEQ3U01xdEt0MDBFM0Z6VDN1WnppMy1IcnZUY1RLQTIyRzFDSV9Jajc2WVBQOGRTbXR5S2JtaV92U3daeHNBSXM2Tm1Md0k?oc=5",
           "date": "December 03, 2026"
         }
       ]
@@ -126,7 +126,7 @@
       "id": "agent-capital",
       "label": "Capital forming around agent infrastructure",
       "count": 25,
-      "recent": 1,
+      "recent": 0,
       "distinctActors": 9,
       "distinctRegions": 2,
       "dominantTest": "Money",
@@ -194,7 +194,7 @@
       "id": "agent-payments",
       "label": "Payment rails being rebuilt for machine actors",
       "count": 8,
-      "recent": 2,
+      "recent": 1,
       "distinctActors": 5,
       "distinctRegions": 2,
       "dominantTest": "Criterion-shift",
@@ -286,10 +286,10 @@
   "heat": [
     {
       "theme": "gcc-state-capacity",
-      "recent": 16,
-      "prior": 21,
+      "recent": 15,
+      "prior": 22,
       "trend": "steady",
-      "detail": "16 in the last 14 days vs 21 before."
+      "detail": "15 in the last 14 days vs 22 before."
     },
     {
       "theme": "workflow-economics",
@@ -300,10 +300,10 @@
     },
     {
       "theme": "governed-autonomy",
-      "recent": 6,
+      "recent": 7,
       "prior": 6,
       "trend": "steady",
-      "detail": "6 in the last 14 days vs 6 before."
+      "detail": "7 in the last 14 days vs 6 before."
     },
     {
       "theme": "banking-execution",
@@ -330,11 +330,11 @@
   "movers": [
     {
       "entity": "Agents",
-      "count": 28
+      "count": 26
     },
     {
       "entity": "UAE",
-      "count": 4
+      "count": 5
     },
     {
       "entity": "OpenAI",
@@ -345,16 +345,16 @@
       "count": 4
     },
     {
-      "entity": "United Kingdom",
-      "count": 4
-    },
-    {
       "entity": "Anthropic",
       "count": 3
     },
     {
-      "entity": "United States",
-      "count": 2
+      "entity": "United Kingdom",
+      "count": 3
+    },
+    {
+      "entity": "Saudi Arabia",
+      "count": 3
     },
     {
       "entity": "Governance",
