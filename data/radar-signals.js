@@ -1,5 +1,5 @@
 window.GAGANAI_RADAR = {
-  "reviewed": "December 08, 2026",
+  "reviewed": "December 09, 2026",
   "filters": [
     "All",
     "GCC",
@@ -189,47 +189,36 @@ window.GAGANAI_RADAR = {
   "marketChatter": [
     {
       "platform": "Hacker News",
-      "name": "Local LLM Development is here?",
-      "handle": "50 points / 51 comments",
+      "name": "Show HN: A LinkedIn MCP server that puts 190 actions behind three tools",
+      "handle": "5 points / 1 comments",
       "role": "Builder discussion",
       "signal": "Early technical reaction from operators and builders.",
       "text": "Use this as sentiment and technical challenge data, then verify against primary sources before promoting it as news.",
-      "url": "https://news.ycombinator.com/item?id=50806994",
-      "published": "2026-12-08",
-      "score": 99
+      "url": "https://news.ycombinator.com/item?id=50822345",
+      "published": "2026-12-09",
+      "score": 6
     },
     {
       "platform": "Hacker News",
-      "name": "Asked coding agents to record the problems while working, they recorded nothing",
-      "handle": "22 points / 6 comments",
+      "name": "Show HN: openapi-mcp-gateway – OpenAPI to MCP with per-client OAuth scopes",
+      "handle": "2 points / 0 comments",
       "role": "Builder discussion",
       "signal": "Early technical reaction from operators and builders.",
       "text": "Use this as sentiment and technical challenge data, then verify against primary sources before promoting it as news.",
-      "url": "https://news.ycombinator.com/item?id=50805448",
-      "published": "2026-12-08",
-      "score": 28
+      "url": "https://news.ycombinator.com/item?id=50822436",
+      "published": "2026-12-09",
+      "score": 2
     },
     {
       "platform": "Hacker News",
-      "name": "Show HN: Verre, a 14MB Rust UI for Claude Code, Codex, and ACP CLIs",
-      "handle": "6 points / 2 comments",
+      "name": "Coding-agent runs: Haiku and Luna beat Opus and Astra on a literal spec",
+      "handle": "2 points / 0 comments",
       "role": "Builder discussion",
       "signal": "Early technical reaction from operators and builders.",
       "text": "Use this as sentiment and technical challenge data, then verify against primary sources before promoting it as news.",
-      "url": "https://news.ycombinator.com/item?id=50801595",
-      "published": "2026-12-07",
-      "score": 8
-    },
-    {
-      "platform": "Hacker News",
-      "name": "Deep Research Agents to Try in 2027",
-      "handle": "6 points / 1 comments",
-      "role": "Builder discussion",
-      "signal": "Early technical reaction from operators and builders.",
-      "text": "Use this as sentiment and technical challenge data, then verify against primary sources before promoting it as news.",
-      "url": "https://news.ycombinator.com/item?id=50807101",
-      "published": "2026-12-08",
-      "score": 7
+      "url": "https://news.ycombinator.com/item?id=50821859",
+      "published": "2026-12-09",
+      "score": 2
     },
     {
       "platform": "X",
@@ -239,7 +228,7 @@ window.GAGANAI_RADAR = {
       "signal": "Useful for demos, founder claims, sudden objections, and sentiment shifts.",
       "text": "X is monitored as a live chatter surface. Claims from this stream need confirmation before becoming front-page news.",
       "url": "https://x.com/search?q=AI+agents+enterprise+governance+banking&src=typed_query&f=live",
-      "published": "2026-12-08",
+      "published": "2026-12-09",
       "score": 1
     },
     {
@@ -250,7 +239,7 @@ window.GAGANAI_RADAR = {
       "signal": "Useful for demos, founder claims, sudden objections, and sentiment shifts.",
       "text": "X is monitored as a live chatter surface. Claims from this stream need confirmation before becoming front-page news.",
       "url": "https://x.com/search?q=agentic+AI+deployment+failure+security&src=typed_query&f=live",
-      "published": "2026-12-08",
+      "published": "2026-12-09",
       "score": 1
     },
     {
@@ -261,7 +250,7 @@ window.GAGANAI_RADAR = {
       "signal": "Useful for demos, founder claims, sudden objections, and sentiment shifts.",
       "text": "X is monitored as a live chatter surface. Claims from this stream need confirmation before becoming front-page news.",
       "url": "https://x.com/search?q=GCC+AI+UAE+Saudi+agents+banking&src=typed_query&f=live",
-      "published": "2026-12-08",
+      "published": "2026-12-09",
       "score": 1
     },
     {
@@ -290,6 +279,15 @@ window.GAGANAI_RADAR = {
       "signal": "Useful for seeing what researchers and practitioners think is real versus overclaimed.",
       "text": "Good for checking whether a claimed advance is technically meaningful or just launch language.",
       "url": "https://www.reddit.com/r/MachineLearning/"
+    },
+    {
+      "platform": "GitHub",
+      "name": "GitHub Trending",
+      "handle": "github.com/trending",
+      "role": "Breakout repos, tooling velocity, and infrastructure momentum",
+      "signal": "Useful when a repo starts changing builder behavior before it generates enterprise headlines.",
+      "text": "Watch repos that cluster around agents, MCP, evals, observability, local inference, and deployment control.",
+      "url": "https://github.com/trending"
     }
   ],
   "workforceTracker": {
@@ -371,12 +369,16 @@ window.GAGANAI_RADAR = {
   },
   "deskSummary": [
     {
-      "desk": "Agentic Systems",
+      "desk": "Workforce Faultline",
       "count": 3
     },
     {
-      "desk": "Workforce Faultline",
-      "count": 3
+      "desk": "Agentic Systems",
+      "count": 2
+    },
+    {
+      "desk": "Banking AI",
+      "count": 2
     },
     {
       "desk": "Enterprise Strategy",
@@ -385,10 +387,6 @@ window.GAGANAI_RADAR = {
     {
       "desk": "GCC Institutions",
       "count": 2
-    },
-    {
-      "desk": "Banking AI",
-      "count": 1
     },
     {
       "desk": "Compute & Infrastructure",
@@ -429,6 +427,34 @@ window.GAGANAI_RADAR = {
         },
         {
           "id": "signal-002",
+          "date": "Tue, 08 Dec 2026 13:22:22 GMT",
+          "title": "AI in Finance – News on AI in Banking & Payments",
+          "region": "GCC",
+          "category": "Financial Services AI",
+          "tags": [
+            "GCC",
+            "Financial Services",
+            "Banks",
+            "Enterprise Platforms"
+          ],
+          "theme": "banking-execution",
+          "score": 90,
+          "source": "ffnews.com",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFA0TGZZMDFwNXpwanlCbURRX2tKNG02bU5uSWdVZTctTThyYU9hMEVzZnNtV2d6V29NRzhaZUF5OXR1SWdvRFhr?oc=5",
+          "whatChanged": "AI in Finance – News on AI in Banking & Payments FF News",
+          "whyItMatters": "The financial-sector AI race is shifting from assistant adoption to governed workflow execution.",
+          "readThrough": "Pick one high-value workflow and move it from copilot assistance to measured, governed action.",
+          "freshness": "fresh",
+          "source_type": "company",
+          "sourceGrade": "B",
+          "newsQuality": 82,
+          "desk": "Banking AI",
+          "evidenceStrength": "High",
+          "gccRelevance": "Direct",
+          "actionability": "Immediate"
+        },
+        {
+          "id": "signal-003",
           "date": "Mon, 07 Dec 2026 11:33:05 GMT",
           "title": "Gitex 2026: Governments, not Sam Altman, are in charge of AI ambitions, George Osborne says",
           "region": "GCC",
@@ -454,57 +480,30 @@ window.GAGANAI_RADAR = {
           "actionability": "Immediate"
         },
         {
-          "id": "signal-003",
-          "date": "Tue, 08 Dec 2026 11:00:00 GMT",
-          "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
-          "region": "Global",
-          "category": "Agent Execution",
-          "tags": [
-            "Global",
-            "Agents",
-            "Enterprise Platforms"
-          ],
-          "theme": "workflow-economics",
-          "score": 74,
-          "source": "techcrunch.com",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPeVFmZ01hb1RfdXJ5bHZxMVBNV0pPaHJlbnlTSVh6R2xJVFp1RFQxQlVEZVV4TExSZEpQU1k3QklLM1hKWFhMcF9pQldTTWtLS1dzdzJLWU11c1JDbk1pMmJ5UXpsMGw4LTlBVWl4OWhiSnh5S2RMTVdjYThXMkhRdkVuVVpVME1Mbnd2cmJESHZfSF96dk1vTE1qUjh3aGtrNEwzVG9hVQ?oc=5",
-          "whatChanged": "Inco AI wants to speed up AI inference using, you guessed it, AI agents TechCrunch",
-          "whyItMatters": "The model layer is only one part of the story; advantage is moving toward context, control, evaluation, and distribution.",
-          "readThrough": "Test the signal against your own workflows: does it change cost, control, speed, or decision quality?",
-          "freshness": "fresh",
-          "source_type": "company",
-          "sourceGrade": "B",
-          "newsQuality": 82,
-          "desk": "Agentic Systems",
-          "evidenceStrength": "Medium",
-          "gccRelevance": "Context",
-          "actionability": "Immediate"
-        },
-        {
           "id": "signal-004",
-          "date": "Mon, 07 Dec 2026 13:29:27 GMT",
-          "title": "Regulators Take Closer Look at Banks’ Agentic AI Policies",
-          "region": "Global",
-          "category": "Agent Execution",
+          "date": "Tue, 08 Dec 2026 14:16:06 GMT",
+          "title": "Microsoft’s Brad Smith Warns AI Is ‘Slipping Beyond Our Control’ - أراجيك",
+          "region": "GCC",
+          "category": "Enterprise Memory",
           "tags": [
-            "Global",
-            "Agents",
+            "GCC",
+            "Consulting",
             "Enterprise Platforms"
           ],
-          "theme": "workflow-economics",
-          "score": 74,
-          "source": "pymnts.com",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNeW0xMVc2ZGxuSmVnUEItUVNnY0NpSWpwNURDbE5zb1FqdlRERmFyWlExTTIxeXcyejlUVU0tWTJxaldaUFpTSDZrZkh0aHBHOEE0c3hQbDAxTTR4N2k5UVFRejM5WllaVGFrV0JtSjQxQlljcGJFWGVoZ1oyV3ZvekZHcVhpNmZ5X1JLLWtHUGwyVHh5a3E3bVBOYXFBLXhvX05qVVFGZW1MVWc?oc=5",
-          "whatChanged": "Regulators Take Closer Look at Banks’ Agentic AI Policies PYMNTS.com",
-          "whyItMatters": "The model layer is only one part of the story; advantage is moving toward context, control, evaluation, and distribution.",
-          "readThrough": "Test the signal against your own workflows: does it change cost, control, speed, or decision quality?",
+          "theme": "gcc-state-capacity",
+          "score": 86,
+          "source": "arageek.com",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOTkxoQ3Q2TUoyaVIwR3EtdTFKd0ZEQnhVOWNiUmx2LVdlejlPM0toZzJ4VXRVVzVsMnpIMElNbnlvdXRRdERuYTdxN04yYUtXbVFZa2JaS1o4MFR2eGZ3ZmpsSDdrQjB3MnNRMlUtLVYxS2hWUXJuYjdzZXJ1WGREQ2dNM2prak52RjItWENnU1BjUQ?oc=5",
+          "whatChanged": "Microsoft’s Brad Smith Warns AI Is ‘Slipping Beyond Our Control’ أراجيك - Arageek",
+          "whyItMatters": "Consulting signals matter when they show how large enterprises are packaging AI into operating-model change, controls, and sector-specific transformation programs.",
+          "readThrough": "Separate generic AI messaging from repeatable delivery patterns that regulated institutions could actually adopt this year.",
           "freshness": "fresh",
           "source_type": "company",
           "sourceGrade": "B",
-          "newsQuality": 82,
-          "desk": "Agentic Systems",
-          "evidenceStrength": "Medium",
-          "gccRelevance": "Context",
+          "newsQuality": 90,
+          "desk": "Enterprise Strategy",
+          "evidenceStrength": "High",
+          "gccRelevance": "Direct",
           "actionability": "Immediate"
         }
       ]
@@ -542,6 +541,34 @@ window.GAGANAI_RADAR = {
         },
         {
           "id": "signal-002",
+          "date": "Tue, 08 Dec 2026 13:22:22 GMT",
+          "title": "AI in Finance – News on AI in Banking & Payments",
+          "region": "GCC",
+          "category": "Financial Services AI",
+          "tags": [
+            "GCC",
+            "Financial Services",
+            "Banks",
+            "Enterprise Platforms"
+          ],
+          "theme": "banking-execution",
+          "score": 90,
+          "source": "ffnews.com",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFA0TGZZMDFwNXpwanlCbURRX2tKNG02bU5uSWdVZTctTThyYU9hMEVzZnNtV2d6V29NRzhaZUF5OXR1SWdvRFhr?oc=5",
+          "whatChanged": "AI in Finance – News on AI in Banking & Payments FF News",
+          "whyItMatters": "The financial-sector AI race is shifting from assistant adoption to governed workflow execution.",
+          "readThrough": "Pick one high-value workflow and move it from copilot assistance to measured, governed action.",
+          "freshness": "fresh",
+          "source_type": "company",
+          "sourceGrade": "B",
+          "newsQuality": 82,
+          "desk": "Banking AI",
+          "evidenceStrength": "High",
+          "gccRelevance": "Direct",
+          "actionability": "Immediate"
+        },
+        {
+          "id": "signal-003",
           "date": "Mon, 07 Dec 2026 11:33:05 GMT",
           "title": "Gitex 2026: Governments, not Sam Altman, are in charge of AI ambitions, George Osborne says",
           "region": "GCC",
@@ -567,7 +594,7 @@ window.GAGANAI_RADAR = {
           "actionability": "Immediate"
         },
         {
-          "id": "signal-005",
+          "id": "signal-007",
           "date": "Fri, 24 Jul 2026 03:29:27 GMT",
           "title": "No, AI does not have 'free will'",
           "region": "GCC",
@@ -593,7 +620,34 @@ window.GAGANAI_RADAR = {
           "actionability": "Near-term"
         },
         {
-          "id": "signal-006",
+          "id": "signal-004",
+          "date": "Tue, 08 Dec 2026 14:16:06 GMT",
+          "title": "Microsoft’s Brad Smith Warns AI Is ‘Slipping Beyond Our Control’ - أراجيك",
+          "region": "GCC",
+          "category": "Enterprise Memory",
+          "tags": [
+            "GCC",
+            "Consulting",
+            "Enterprise Platforms"
+          ],
+          "theme": "gcc-state-capacity",
+          "score": 86,
+          "source": "arageek.com",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOTkxoQ3Q2TUoyaVIwR3EtdTFKd0ZEQnhVOWNiUmx2LVdlejlPM0toZzJ4VXRVVzVsMnpIMElNbnlvdXRRdERuYTdxN04yYUtXbVFZa2JaS1o4MFR2eGZ3ZmpsSDdrQjB3MnNRMlUtLVYxS2hWUXJuYjdzZXJ1WGREQ2dNM2prak52RjItWENnU1BjUQ?oc=5",
+          "whatChanged": "Microsoft’s Brad Smith Warns AI Is ‘Slipping Beyond Our Control’ أراجيك - Arageek",
+          "whyItMatters": "Consulting signals matter when they show how large enterprises are packaging AI into operating-model change, controls, and sector-specific transformation programs.",
+          "readThrough": "Separate generic AI messaging from repeatable delivery patterns that regulated institutions could actually adopt this year.",
+          "freshness": "fresh",
+          "source_type": "company",
+          "sourceGrade": "B",
+          "newsQuality": 90,
+          "desk": "Enterprise Strategy",
+          "evidenceStrength": "High",
+          "gccRelevance": "Direct",
+          "actionability": "Immediate"
+        },
+        {
+          "id": "signal-008",
           "date": "Fri, 24 Jul 2026 15:27:05 GMT",
           "title": "The Quiet Transformation of Risk Management Through AI",
           "region": "Global",
@@ -619,60 +673,6 @@ window.GAGANAI_RADAR = {
           "evidenceStrength": "Medium",
           "gccRelevance": "High read-through",
           "actionability": "Near-term"
-        },
-        {
-          "id": "signal-010",
-          "date": "Wed, 22 Jul 2026 08:00:00 GMT",
-          "title": "Synthesia’s AI training platform is moving beyond videos into live coaching",
-          "region": "Global",
-          "category": "Enterprise Memory",
-          "tags": [
-            "Global",
-            "Consulting",
-            "Enterprise Platforms"
-          ],
-          "theme": "workflow-economics",
-          "score": 82,
-          "source": "techcrunch.com",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOd1A0bFYxenc3QmNyQUpaYWU0YXdRMDRpbERmWThqN1U0Q2libHd5ZU1nUDhOX01kWWFpS0VTRndudmRnRUk3T3lya1g2YTZxXzhEVlhtby1jUUtvaUFUMUVwMmhpS2huZWp1NmxQdUI4THZFby1EWDRoUi1NOUU2R3RWdzRPNTY0UVFTWmIweW1hX2JQR0tfRlYxalNDUXhYUU15bHVfYnQxcGJ0YlE?oc=5",
-          "whatChanged": "Synthesia’s AI training platform is moving beyond videos into live coaching TechCrunch",
-          "whyItMatters": "Consulting signals matter when they show how large enterprises are packaging AI into operating-model change, controls, and sector-specific transformation programs.",
-          "readThrough": "Separate generic AI messaging from repeatable delivery patterns that regulated institutions could actually adopt this year.",
-          "freshness": "carry-forward",
-          "source_type": "company",
-          "sourceGrade": "B",
-          "newsQuality": 89,
-          "desk": "Enterprise Strategy",
-          "evidenceStrength": "High",
-          "gccRelevance": "Context",
-          "actionability": "Watchlist"
-        },
-        {
-          "id": "signal-011",
-          "date": "Tue, 21 Jul 2026 12:38:22 GMT",
-          "title": "Microsoft and Mistral expand strategic partnership to give enterprises and regulated industries frontier AI they can control",
-          "region": "Global",
-          "category": "Enterprise Memory",
-          "tags": [
-            "Global",
-            "Consulting",
-            "Enterprise Platforms"
-          ],
-          "theme": "workflow-economics",
-          "score": 82,
-          "source": "news.microsoft.com",
-          "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOYXY2QVMzcXpqZGY5T3NmRl9BX3FQdWkybktodjNVQWxxTTFFSjhfcHFWdUVNRVlRUkNlWFNFT1hUa2pIQks0ek9DNGp5WFJ3VXROeVZDS1BMU3JGd0JNc3U3LTBJcUNIRHBELUM1UFBGcHdRWGNxdkJJbnU2bk5ZUFlLODFaY2xNaDhrMDFxUy02S3dCWFhtb2VxazZVdERlN3lDX1l6ZjdfVkwtUXM2N0JaaWQ4cGRtbkNWRXVqUEJEdS1WbVRBalZVeWZLLUVMZms2am5mdDBDYnJoNThMUTZwbWUyUUdMRUhMM0tPNUIzN3pXc2s2eTNZWWtjeDA?oc=5",
-          "whatChanged": "Microsoft and Mistral expand strategic partnership to give enterprises and regulated industries frontier AI they can control Microsoft Source",
-          "whyItMatters": "Consulting signals matter when they show how large enterprises are packaging AI into operating-model change, controls, and sector-specific transformation programs.",
-          "readThrough": "Separate generic AI messaging from repeatable delivery patterns that regulated institutions could actually adopt this year.",
-          "freshness": "carry-forward",
-          "source_type": "company",
-          "sourceGrade": "B",
-          "newsQuality": 100,
-          "desk": "Enterprise Strategy",
-          "evidenceStrength": "High",
-          "gccRelevance": "Context",
-          "actionability": "Watchlist"
         }
       ]
     },
@@ -681,7 +681,7 @@ window.GAGANAI_RADAR = {
       "description": "Still-important signals worth carrying until something stronger displaces them. This keeps the radar honest on thin-news days.",
       "signals": [
         {
-          "id": "signal-005",
+          "id": "signal-007",
           "date": "Fri, 24 Jul 2026 03:29:27 GMT",
           "title": "No, AI does not have 'free will'",
           "region": "GCC",
@@ -707,7 +707,7 @@ window.GAGANAI_RADAR = {
           "actionability": "Near-term"
         },
         {
-          "id": "signal-006",
+          "id": "signal-008",
           "date": "Fri, 24 Jul 2026 15:27:05 GMT",
           "title": "The Quiet Transformation of Risk Management Through AI",
           "region": "Global",
@@ -735,7 +735,7 @@ window.GAGANAI_RADAR = {
           "actionability": "Near-term"
         },
         {
-          "id": "signal-007",
+          "id": "signal-009",
           "date": "Thu, 23 Jul 2026 10:48:59 GMT",
           "title": "Amazon Cuts AGI Jobs While Pouring $200 Billion Into AI Infrastructure",
           "region": "Global",
@@ -761,7 +761,7 @@ window.GAGANAI_RADAR = {
           "actionability": "Near-term"
         },
         {
-          "id": "signal-008",
+          "id": "signal-010",
           "date": "Sun, 26 Jul 2026 18:00:00 GMT",
           "title": "Remote AI Deployment Strategist Roles: Skills and Hiring Guide",
           "region": "Global",
@@ -819,6 +819,34 @@ window.GAGANAI_RADAR = {
     },
     {
       "id": "signal-002",
+      "date": "Tue, 08 Dec 2026 13:22:22 GMT",
+      "title": "AI in Finance – News on AI in Banking & Payments",
+      "region": "GCC",
+      "category": "Financial Services AI",
+      "tags": [
+        "GCC",
+        "Financial Services",
+        "Banks",
+        "Enterprise Platforms"
+      ],
+      "theme": "banking-execution",
+      "score": 90,
+      "source": "ffnews.com",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFA0TGZZMDFwNXpwanlCbURRX2tKNG02bU5uSWdVZTctTThyYU9hMEVzZnNtV2d6V29NRzhaZUF5OXR1SWdvRFhr?oc=5",
+      "whatChanged": "AI in Finance – News on AI in Banking & Payments FF News",
+      "whyItMatters": "The financial-sector AI race is shifting from assistant adoption to governed workflow execution.",
+      "readThrough": "Pick one high-value workflow and move it from copilot assistance to measured, governed action.",
+      "freshness": "fresh",
+      "source_type": "company",
+      "sourceGrade": "B",
+      "newsQuality": 82,
+      "desk": "Banking AI",
+      "evidenceStrength": "High",
+      "gccRelevance": "Direct",
+      "actionability": "Immediate"
+    },
+    {
+      "id": "signal-003",
       "date": "Mon, 07 Dec 2026 11:33:05 GMT",
       "title": "Gitex 2026: Governments, not Sam Altman, are in charge of AI ambitions, George Osborne says",
       "region": "GCC",
@@ -844,9 +872,36 @@ window.GAGANAI_RADAR = {
       "actionability": "Immediate"
     },
     {
-      "id": "signal-003",
-      "date": "Tue, 08 Dec 2026 11:00:00 GMT",
-      "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
+      "id": "signal-004",
+      "date": "Tue, 08 Dec 2026 14:16:06 GMT",
+      "title": "Microsoft’s Brad Smith Warns AI Is ‘Slipping Beyond Our Control’ - أراجيك",
+      "region": "GCC",
+      "category": "Enterprise Memory",
+      "tags": [
+        "GCC",
+        "Consulting",
+        "Enterprise Platforms"
+      ],
+      "theme": "gcc-state-capacity",
+      "score": 86,
+      "source": "arageek.com",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOTkxoQ3Q2TUoyaVIwR3EtdTFKd0ZEQnhVOWNiUmx2LVdlejlPM0toZzJ4VXRVVzVsMnpIMElNbnlvdXRRdERuYTdxN04yYUtXbVFZa2JaS1o4MFR2eGZ3ZmpsSDdrQjB3MnNRMlUtLVYxS2hWUXJuYjdzZXJ1WGREQ2dNM2prak52RjItWENnU1BjUQ?oc=5",
+      "whatChanged": "Microsoft’s Brad Smith Warns AI Is ‘Slipping Beyond Our Control’ أراجيك - Arageek",
+      "whyItMatters": "Consulting signals matter when they show how large enterprises are packaging AI into operating-model change, controls, and sector-specific transformation programs.",
+      "readThrough": "Separate generic AI messaging from repeatable delivery patterns that regulated institutions could actually adopt this year.",
+      "freshness": "fresh",
+      "source_type": "company",
+      "sourceGrade": "B",
+      "newsQuality": 90,
+      "desk": "Enterprise Strategy",
+      "evidenceStrength": "High",
+      "gccRelevance": "Direct",
+      "actionability": "Immediate"
+    },
+    {
+      "id": "signal-005",
+      "date": "Tue, 08 Dec 2026 23:06:51 GMT",
+      "title": "Microsoft calls for AI laws, warning that agents are slipping out of human control",
       "region": "Global",
       "category": "Agent Execution",
       "tags": [
@@ -857,21 +912,21 @@ window.GAGANAI_RADAR = {
       "theme": "workflow-economics",
       "score": 74,
       "source": "techcrunch.com",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPeVFmZ01hb1RfdXJ5bHZxMVBNV0pPaHJlbnlTSVh6R2xJVFp1RFQxQlVEZVV4TExSZEpQU1k3QklLM1hKWFhMcF9pQldTTWtLS1dzdzJLWU11c1JDbk1pMmJ5UXpsMGw4LTlBVWl4OWhiSnh5S2RMTVdjYThXMkhRdkVuVVpVME1Mbnd2cmJESHZfSF96dk1vTE1qUjh3aGtrNEwzVG9hVQ?oc=5",
-      "whatChanged": "Inco AI wants to speed up AI inference using, you guessed it, AI agents TechCrunch",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQUkpqTGpBY21tNlFDaHYxeDc4djczUkNIZFZBZTE5dGtnLWRiSkVoNjVhZENmRVJvejhoTk55bGxMOW54U2NVNFBUakhtS1J6bnJGMzlHdnBhZnBSUVh4Q3lCdnRyRy05cXRIVWRDMGVYZVpTX2xtMU1SeUo4U2dhSzFnZkpfVnRfRDVyeWVhd1JJbDc3OC16NTJnRWxYUFV6ak93YVZtNHhJR3Y3RU92N1hBX1N6Q2ljMjB0X2pYX2wwNUp1NWxjMFdB?oc=5",
+      "whatChanged": "Microsoft calls for AI laws, warning that agents are slipping out of human control TechCrunch",
       "whyItMatters": "The model layer is only one part of the story; advantage is moving toward context, control, evaluation, and distribution.",
       "readThrough": "Test the signal against your own workflows: does it change cost, control, speed, or decision quality?",
       "freshness": "fresh",
       "source_type": "company",
       "sourceGrade": "B",
-      "newsQuality": 82,
+      "newsQuality": 90,
       "desk": "Agentic Systems",
-      "evidenceStrength": "Medium",
+      "evidenceStrength": "High",
       "gccRelevance": "Context",
       "actionability": "Immediate"
     },
     {
-      "id": "signal-004",
+      "id": "signal-006",
       "date": "Mon, 07 Dec 2026 13:29:27 GMT",
       "title": "Regulators Take Closer Look at Banks’ Agentic AI Policies",
       "region": "Global",
@@ -898,7 +953,7 @@ window.GAGANAI_RADAR = {
       "actionability": "Immediate"
     },
     {
-      "id": "signal-005",
+      "id": "signal-007",
       "date": "Fri, 24 Jul 2026 03:29:27 GMT",
       "title": "No, AI does not have 'free will'",
       "region": "GCC",
@@ -924,7 +979,7 @@ window.GAGANAI_RADAR = {
       "actionability": "Near-term"
     },
     {
-      "id": "signal-006",
+      "id": "signal-008",
       "date": "Fri, 24 Jul 2026 15:27:05 GMT",
       "title": "The Quiet Transformation of Risk Management Through AI",
       "region": "Global",
@@ -952,7 +1007,7 @@ window.GAGANAI_RADAR = {
       "actionability": "Near-term"
     },
     {
-      "id": "signal-007",
+      "id": "signal-009",
       "date": "Thu, 23 Jul 2026 10:48:59 GMT",
       "title": "Amazon Cuts AGI Jobs While Pouring $200 Billion Into AI Infrastructure",
       "region": "Global",
@@ -978,7 +1033,7 @@ window.GAGANAI_RADAR = {
       "actionability": "Near-term"
     },
     {
-      "id": "signal-008",
+      "id": "signal-010",
       "date": "Sun, 26 Jul 2026 18:00:00 GMT",
       "title": "Remote AI Deployment Strategist Roles: Skills and Hiring Guide",
       "region": "Global",
@@ -1004,7 +1059,7 @@ window.GAGANAI_RADAR = {
       "actionability": "Near-term"
     },
     {
-      "id": "signal-009",
+      "id": "signal-011",
       "date": "Fri, 24 Jul 2026 07:00:00 GMT",
       "title": "Top 20+ Predictions from Experts on AI Job Loss",
       "region": "Global",
@@ -1030,7 +1085,7 @@ window.GAGANAI_RADAR = {
       "actionability": "Near-term"
     },
     {
-      "id": "signal-010",
+      "id": "signal-012",
       "date": "Wed, 22 Jul 2026 08:00:00 GMT",
       "title": "Synthesia’s AI training platform is moving beyond videos into live coaching",
       "region": "Global",
@@ -1054,60 +1109,6 @@ window.GAGANAI_RADAR = {
       "desk": "Enterprise Strategy",
       "evidenceStrength": "High",
       "gccRelevance": "Context",
-      "actionability": "Watchlist"
-    },
-    {
-      "id": "signal-011",
-      "date": "Tue, 21 Jul 2026 12:38:22 GMT",
-      "title": "Microsoft and Mistral expand strategic partnership to give enterprises and regulated industries frontier AI they can control",
-      "region": "Global",
-      "category": "Enterprise Memory",
-      "tags": [
-        "Global",
-        "Consulting",
-        "Enterprise Platforms"
-      ],
-      "theme": "workflow-economics",
-      "score": 82,
-      "source": "news.microsoft.com",
-      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOYXY2QVMzcXpqZGY5T3NmRl9BX3FQdWkybktodjNVQWxxTTFFSjhfcHFWdUVNRVlRUkNlWFNFT1hUa2pIQks0ek9DNGp5WFJ3VXROeVZDS1BMU3JGd0JNc3U3LTBJcUNIRHBELUM1UFBGcHdRWGNxdkJJbnU2bk5ZUFlLODFaY2xNaDhrMDFxUy02S3dCWFhtb2VxazZVdERlN3lDX1l6ZjdfVkwtUXM2N0JaaWQ4cGRtbkNWRXVqUEJEdS1WbVRBalZVeWZLLUVMZms2am5mdDBDYnJoNThMUTZwbWUyUUdMRUhMM0tPNUIzN3pXc2s2eTNZWWtjeDA?oc=5",
-      "whatChanged": "Microsoft and Mistral expand strategic partnership to give enterprises and regulated industries frontier AI they can control Microsoft Source",
-      "whyItMatters": "Consulting signals matter when they show how large enterprises are packaging AI into operating-model change, controls, and sector-specific transformation programs.",
-      "readThrough": "Separate generic AI messaging from repeatable delivery patterns that regulated institutions could actually adopt this year.",
-      "freshness": "carry-forward",
-      "source_type": "company",
-      "sourceGrade": "B",
-      "newsQuality": 100,
-      "desk": "Enterprise Strategy",
-      "evidenceStrength": "High",
-      "gccRelevance": "Context",
-      "actionability": "Watchlist"
-    },
-    {
-      "id": "signal-012",
-      "date": "Wed, 22 Jul 2026 15:09:25 GMT",
-      "title": "How Can Enterprises Implement Agentic Control Towers? | AIM",
-      "region": "GCC",
-      "category": "Agent Execution",
-      "tags": [
-        "GCC",
-        "Agents",
-        "Enterprise Platforms"
-      ],
-      "theme": "gcc-state-capacity",
-      "score": 78,
-      "source": "analyticsindiamag.com",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRHNjb1JYNE1MS0FnMnFmclNqc0RScHg2M1RJWVhfWDZOY1c3Z0dIb093dkFVNUw2ZkJJTnUtaFMteXFSMERWSld1VlFwY2xNa3JlN0F1R3lXdVlJOGlieC1jSmhoNmR1b0lHUGljV2dZZ003ejh0ZjdZOEZfeW8xS1NpMHBjWGx0REZKU2ppdmE1Y2UwTG5UOUxQc1NZOWx2WjE5a3FycDQ?oc=5",
-      "whatChanged": "How Can Enterprises Implement Agentic Control Towers? | AIM analyticsindiamag.com",
-      "whyItMatters": "The model layer is only one part of the story; advantage is moving toward context, control, evaluation, and distribution.",
-      "readThrough": "Test the signal against your own workflows: does it change cost, control, speed, or decision quality?",
-      "freshness": "carry-forward",
-      "source_type": "company",
-      "sourceGrade": "B",
-      "newsQuality": 82,
-      "desk": "Agentic Systems",
-      "evidenceStrength": "High",
-      "gccRelevance": "Direct",
       "actionability": "Watchlist"
     }
   ]

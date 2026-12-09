@@ -1,17 +1,17 @@
 {
-  "generated": "2026-12-08",
+  "generated": "2026-12-09",
   "month": "2026-06",
   "window": {
     "from": "June 15, 2026",
-    "to": "December 08, 2026"
+    "to": "December 09, 2026"
   },
   "stats": {
-    "stimuli": 425,
-    "signal": 372,
+    "stimuli": 427,
+    "signal": 373,
     "mapped": 19,
-    "noise": 53,
+    "noise": 54,
     "attractors": 4,
-    "unresolved": 353
+    "unresolved": 354
   },
   "attractors": [
     {
@@ -1934,6 +1934,15 @@
       ]
     },
     {
+      "title": "Microsoft calls for AI laws, warning that agents are slipping out of human control",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQUkpqTGpBY21tNlFDaHYxeDc4djczUkNIZFZBZTE5dGtnLWRiSkVoNjVhZENmRVJvejhoTk55bGxMOW54U2NVNFBUakhtS1J6bnJGMzlHdnBhZnBSUVh4Q3lCdnRyRy05cXRIVWRDMGVYZVpTX2xtMU1SeUo4U2dhSzFnZkpfVnRfRDVyeWVhd1JJbDc3OC16NTJnRWxYUFV6ak93YVZtNHhJR3Y3RU92N1hBX1N6Q2ljMjB0X2pYX2wwNUp1NWxjMFdB?oc=5",
+      "layer": 5,
+      "date": "December 09, 2026",
+      "tests": [
+        "Criterion-shift"
+      ]
+    },
+    {
       "title": "An AI-Powered Flash Crash Is Coming. The Market Isn’t Ready.",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNczF3THF1TU0wTHZoTXNHVkFkajhnZEg1bWgwOUt3d3dzVWVBeXQtZXE4QVlWSE91SWlnTkRaWXdyYXhETXhwa0hpdEhwZk9QV0JuZlQyblR2ZGY0bHlfTnBtV0tiRDB0V3hnVk9BRkVFQzBROFl3M240TThGQnUtaF9BNmxlVWdtLUdOSzBoQjNua3I5U3hUaWRFaENpcW9lWWsw?oc=5",
       "layer": 5,
@@ -3759,6 +3768,11 @@
       "reason": "Tripped no structural test — capability or commentary. Watch whether it recurs or attaches to a rule, a price, or an institution."
     },
     {
+      "title": "Microsoft’s Brad Smith Warns AI Is ‘Slipping Beyond Our Control’ - أراجيك",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOTkxoQ3Q2TUoyaVIwR3EtdTFKd0ZEQnhVOWNiUmx2LVdlejlPM0toZzJ4VXRVVzVsMnpIMElNbnlvdXRRdERuYTdxN04yYUtXbVFZa2JaS1o4MFR2eGZ3ZmpsSDdrQjB3MnNRMlUtLVYxS2hWUXJuYjdzZXJ1WGREQ2dNM2prak52RjItWENnU1BjUQ?oc=5",
+      "reason": "Tripped no structural test — capability or commentary. Watch whether it recurs or attaches to a rule, a price, or an institution."
+    },
+    {
       "title": "What is Mistral AI? Everything to know about the OpenAI competitor",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOOGFMWVRTUTB1Mm9LMFJBUFQ1RjZ1ckJRSi1JMmtQQWxEVFZNOUlPYW5NYkJmeF9BNU0zaERVdmh1TDVBVGhSZXMwaG5HR0dPeTlmOEt4VE5uNl8weFR4OHlwdlRjNlJBUzd4cWItNGxNWEx5ZHJzc0lUOEcwWmpKbXhpTWlWUENFNVk1akJ1M05hWVhWcUQ2NDZEeXhaaWY5dEE?oc=5",
       "reason": "Tripped no structural test — capability or commentary. Watch whether it recurs or attaches to a rule, a price, or an institution."
@@ -3930,12 +3944,10 @@
     }
   ],
   "delta": {
-    "asOf": "2026-12-08",
-    "previous": "2026-12-07",
+    "asOf": "2026-12-09",
+    "previous": "2026-12-08",
     "newSignals": [
-      "Gitex 2026: Governments, not Sam Altman, are in charge of AI ambitions, George Osborne says",
-      "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
-      "Regulators Take Closer Look at Banks’ Agentic AI Policies"
+      "Microsoft calls for AI laws, warning that agents are slipping out of human control"
     ],
     "removedSignals": [],
     "changes": []

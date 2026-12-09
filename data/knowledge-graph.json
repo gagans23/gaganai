@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-08",
+  "generated": "2026-12-09",
   "stats": {
-    "articles": 425,
+    "articles": 427,
     "entities": 48,
     "edges": 92
   },
@@ -9,7 +9,7 @@
     {
       "id": 5,
       "label": "Agents & Applications",
-      "count": 338
+      "count": 340
     },
     {
       "id": 4,
@@ -35,11 +35,11 @@
   "themes": [
     {
       "id": "workflow-economics",
-      "count": 175
+      "count": 176
     },
     {
       "id": "gcc-state-capacity",
-      "count": 131
+      "count": 132
     },
     {
       "id": "banking-execution",
@@ -62,8 +62,8 @@
     {
       "id": "Agents",
       "type": "concept",
-      "count": 262,
-      "score": 19881,
+      "count": 263,
+      "score": 19955,
       "layer": 5,
       "themes": [
         "workflow-economics",
@@ -153,8 +153,8 @@
     {
       "id": "Microsoft",
       "type": "bigtech",
-      "count": 19,
-      "score": 1566,
+      "count": 21,
+      "score": 1726,
       "layer": 5,
       "themes": [
         "workflow-economics",
@@ -715,12 +715,12 @@
     },
     {
       "source": "Agents",
-      "target": "United States",
-      "weight": 11
+      "target": "Microsoft",
+      "weight": 12
     },
     {
       "source": "Agents",
-      "target": "Microsoft",
+      "target": "United States",
       "weight": 11
     },
     {
