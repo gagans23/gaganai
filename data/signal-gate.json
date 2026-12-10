@@ -1,17 +1,17 @@
 {
-  "generated": "2026-12-09",
+  "generated": "2026-12-10",
   "month": "2026-06",
   "window": {
     "from": "June 15, 2026",
-    "to": "December 09, 2026"
+    "to": "December 10, 2026"
   },
   "stats": {
-    "stimuli": 427,
-    "signal": 373,
+    "stimuli": 433,
+    "signal": 379,
     "mapped": 19,
     "noise": 54,
     "attractors": 4,
-    "unresolved": 354
+    "unresolved": 360
   },
   "attractors": [
     {
@@ -1095,6 +1095,16 @@
       ]
     },
     {
+      "title": "Nvidia, Microsoft, OpenAI and Notion form AI data interoperability consortium",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdWp5djk5MFQwREJlaHBTUkJnZnlmRXRnZXdBSk00SHY0RExsTnA3SFNPSDBnS3U1NWhqWFJGOTZ0Y2czX0ExelcwTnBna2JvenhGbVVHWVprVU01eERqeHdpUU9ucXJsRXlYamNBNVRzczZjd1MxanlNSXc2YnJJODlLOXdpZURYdjNiWWJ6WHBYOUlmc2lNY0VUZlEzTUNCZ3hKZ25ZUkdadXdBc3NtbXpn?oc=5",
+      "layer": 3,
+      "date": "December 10, 2026",
+      "tests": [
+        "Mandate",
+        "Corroboration"
+      ]
+    },
+    {
       "title": "G42 and Microsoft deepen partnership to keep sensitive AI data inside the UAE",
       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQdUk1MnkySDFNUGVLaFlYY1NtQVRoNHFjMHVtN2xIVlI0OTg2SjQ4dm1mUDdDbklwNFZyS21DZ3pLakxqZFIwVVY5UVpIZEpkQ1A4b3AzMWxhQTJaNlNFUnpXN21VMnA2YzF6dXNGdU44UFJBMVJicnBmT1IycGNhMU9lclgwdnB0amhVcjBDTUY0Sld1cVZTcE5DRkJvR3VRaXVra3NwYndBLTdqM01vVmtZLXloWDNwYWNROUZjcUxJc3FRcy1hWFg2T3BEVFdJYzdhOW5n?oc=5",
       "layer": 3,
@@ -1938,6 +1948,51 @@
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQUkpqTGpBY21tNlFDaHYxeDc4djczUkNIZFZBZTE5dGtnLWRiSkVoNjVhZENmRVJvejhoTk55bGxMOW54U2NVNFBUakhtS1J6bnJGMzlHdnBhZnBSUVh4Q3lCdnRyRy05cXRIVWRDMGVYZVpTX2xtMU1SeUo4U2dhSzFnZkpfVnRfRDVyeWVhd1JJbDc3OC16NTJnRWxYUFV6ak93YVZtNHhJR3Y3RU92N1hBX1N6Q2ljMjB0X2pYX2wwNUp1NWxjMFdB?oc=5",
       "layer": 5,
       "date": "December 09, 2026",
+      "tests": [
+        "Criterion-shift"
+      ]
+    },
+    {
+      "title": "Abu Dhabi's Mubadala develops AI 'Super Brain' to boost decision making",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQTTVuVTgtOTR5d1BBX3Uwa25hakVUcGlUZmtEYzR5UFBKWHQ2eDg1UGt0SzFGX3d2TFJ4b09HSnAwV1Y5YVAtbEhoS0FXMTVsWFFUMXR3MGw4REtydmI0a2g3bk9QZS02VG1rSlVFU293VUxub2UyMEZ1X2NlTEhyeXZvRGJ2dUh4OTNzVmxZcHNNNkR4R2N6MVhfVGd4NERDSjVodndDd0UzeVlGbUdkOHY5VWp0dElJa213dl83RG9ZM2ZMX1hvT0t0bEU?oc=5",
+      "layer": 5,
+      "date": "December 10, 2026",
+      "tests": [
+        "Criterion-shift"
+      ]
+    },
+    {
+      "title": "GITEX 2026: du unveils \"du Data Centres\" as a trusted sub-brand supporting the foundation for UAE’s AI ambitions",
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxONktkbjRpNktvVGJqUXpSUnNDWWFJSDhMRHhVLTAtaEl2ZHN3YU9CNWsyRjFob2huWHZzN1hoSGtaZXM0WWZlWlJHQ1VmckVSRTFXdGMwa3NOZFJlRHJteDRUY0llSF9rV2FycXoxb3p5Tmo1OF9jRU9IQXVQMmE5aDlvemJ6aUlweHRxa0ptV3J6d0k0WkpkUUhJSGUxSHBPVjlSZWhwbDVscHlfNGRoZ1VaMzhhajVsbUh3cng3bkJ0UVFpTUFLTk5zMjZmUXExZ29RV2NvRXJ3SmxSVXNKazRkUjFZMHZ6dWh2bVR4RUg5TlVGRWhYcmdaaUdrRmM?oc=5",
+      "layer": 3,
+      "date": "December 10, 2026",
+      "tests": [
+        "Criterion-shift"
+      ]
+    },
+    {
+      "title": "Google Cloud expands Gemini AI agent for businesses, adds OpenAI and Anthropic models",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOb1kxdXhGTUlPZ2prSjJxZEh0UkNsbklTZThrWmJROXAxSzZQWkFvN1BCOHIwN0RMdWttaVBIdXNVdjJxeFlDVVpYNTFOUWpPa0UyZmFsWDV1VS12RGphV2Z5SnZ4WkZBbnllT2lkeEFzeVB0Qkw4Und1WTBrZ2ZwSW9yWjFsbkFJdXg3eGEtSkJCVmRyNmZEeUlZeVhYd3BSSFFDOWZHakEtaEI2WUJwajk5UHVPR2JNUUZlR1ZpTnMxbEdpbldXbWF5LUw1VHZaYmc?oc=5",
+      "layer": 4,
+      "date": "December 10, 2026",
+      "tests": [
+        "Criterion-shift"
+      ]
+    },
+    {
+      "title": "Google launches Gemini minis AI agents that work across Microsoft 365 and Slack",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1qajBSRnBkVTN6ZGlvZ3FoRnNfbVRSY2hhUlhvdnVscTlBWThGWU40MHdiVFVSYVZKM1k4?oc=5",
+      "layer": 4,
+      "date": "December 10, 2026",
+      "tests": [
+        "Criterion-shift"
+      ]
+    },
+    {
+      "title": "Google looks to close AI agent gap with Gemini ‘minis’ virtual co-workers",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB4dFAzRFhpVy0zLWVkTzhSTTZmQTlGMzNva196elhSRFdPX3piYjUxeGlLVDFkSkFhX0F4cFJvZno3YmczazgzWVMtWlN2dGpIM1pNVnI0djBZcTVrUFYzRVBRZWkxbXpmdTlRS2VPZ2lSVnBX0gF6QVVfeXFMTjRUS3FBNUFEbjdxUlNPLVFFeFltNk1fTXg3SFFDUkt3cDZ6XzVqTERFenJfMmhuVFRnNWR0YkVueExuenVrZzRwRlRNRVhJQTB3ODMwRmdUVU5sNUxLMEpkOGMtTFRXTHVCZHhQaHBTMUF5LXpWSHE2Nnc?oc=5",
+      "layer": 4,
+      "date": "December 10, 2026",
       "tests": [
         "Criterion-shift"
       ]
@@ -3944,10 +3999,15 @@
     }
   ],
   "delta": {
-    "asOf": "2026-12-09",
-    "previous": "2026-12-08",
+    "asOf": "2026-12-10",
+    "previous": "2026-12-09",
     "newSignals": [
-      "Microsoft calls for AI laws, warning that agents are slipping out of human control"
+      "Abu Dhabi's Mubadala develops AI 'Super Brain' to boost decision making",
+      "GITEX 2026: du unveils \"du Data Centres\" as a trusted sub-brand supporting the foundation for UAE’s AI ambitions",
+      "Google Cloud expands Gemini AI agent for businesses, adds OpenAI and Anthropic models",
+      "Google launches Gemini minis AI agents that work across Microsoft 365 and Slack",
+      "Google looks to close AI agent gap with Gemini ‘minis’ virtual co-workers",
+      "Nvidia, Microsoft, OpenAI and Notion form AI data interoperability consortium"
     ],
     "removedSignals": [],
     "changes": []

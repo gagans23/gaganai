@@ -1,25 +1,25 @@
 {
-  "generated": "2026-12-09",
+  "generated": "2026-12-10",
   "stats": {
-    "articles": 427,
-    "entities": 48,
-    "edges": 92
+    "articles": 433,
+    "entities": 49,
+    "edges": 95
   },
   "layers": [
     {
       "id": 5,
       "label": "Agents & Applications",
-      "count": 340
+      "count": 341
     },
     {
       "id": 4,
       "label": "Models & Intelligence",
-      "count": 29
+      "count": 32
     },
     {
       "id": 3,
       "label": "AI Factories & Cloud",
-      "count": 50
+      "count": 52
     },
     {
       "id": 2,
@@ -35,11 +35,11 @@
   "themes": [
     {
       "id": "workflow-economics",
-      "count": 176
+      "count": 179
     },
     {
       "id": "gcc-state-capacity",
-      "count": 132
+      "count": 134
     },
     {
       "id": "banking-execution",
@@ -47,7 +47,7 @@
     },
     {
       "id": "governed-autonomy",
-      "count": 37
+      "count": 38
     },
     {
       "id": "control-plane",
@@ -62,8 +62,8 @@
     {
       "id": "Agents",
       "type": "concept",
-      "count": 263,
-      "score": 19955,
+      "count": 266,
+      "score": 20177,
       "layer": 5,
       "themes": [
         "workflow-economics",
@@ -78,14 +78,14 @@
     {
       "id": "OpenAI",
       "type": "lab",
-      "count": 57,
-      "score": 4402,
+      "count": 59,
+      "score": 4564,
       "layer": 5,
       "themes": [
         "workflow-economics",
         "control-plane",
-        "gcc-state-capacity",
         "governed-autonomy",
+        "gcc-state-capacity",
         "responsible-ai"
       ],
       "firstSeen": "August 02, 2026",
@@ -94,8 +94,8 @@
     {
       "id": "UAE",
       "type": "place",
-      "count": 35,
-      "score": 3037,
+      "count": 37,
+      "score": 3213,
       "layer": 5,
       "themes": [
         "gcc-state-capacity",
@@ -108,12 +108,12 @@
     {
       "id": "Google",
       "type": "bigtech",
-      "count": 32,
-      "score": 2550,
+      "count": 35,
+      "score": 2772,
       "layer": 4,
       "themes": [
-        "governed-autonomy",
         "workflow-economics",
+        "governed-autonomy",
         "control-plane",
         "gcc-state-capacity"
       ],
@@ -123,8 +123,8 @@
     {
       "id": "Anthropic",
       "type": "lab",
-      "count": 32,
-      "score": 2501,
+      "count": 33,
+      "score": 2575,
       "layer": 5,
       "themes": [
         "workflow-economics",
@@ -135,6 +135,22 @@
       ],
       "firstSeen": "August 01, 2026",
       "lastSeen": "September 22, 2026"
+    },
+    {
+      "id": "Microsoft",
+      "type": "bigtech",
+      "count": 23,
+      "score": 1888,
+      "layer": 5,
+      "themes": [
+        "workflow-economics",
+        "governed-autonomy",
+        "gcc-state-capacity",
+        "banking-execution",
+        "responsible-ai"
+      ],
+      "firstSeen": "August 03, 2026",
+      "lastSeen": "September 29, 2026"
     },
     {
       "id": "Governance",
@@ -149,22 +165,6 @@
       ],
       "firstSeen": "August 07, 2026",
       "lastSeen": "September 07, 2026"
-    },
-    {
-      "id": "Microsoft",
-      "type": "bigtech",
-      "count": 21,
-      "score": 1726,
-      "layer": 5,
-      "themes": [
-        "workflow-economics",
-        "governed-autonomy",
-        "gcc-state-capacity",
-        "banking-execution",
-        "responsible-ai"
-      ],
-      "firstSeen": "August 03, 2026",
-      "lastSeen": "September 29, 2026"
     },
     {
       "id": "United States",
@@ -183,10 +183,23 @@
       "lastSeen": "September 11, 2026"
     },
     {
+      "id": "Gemini",
+      "type": "model",
+      "count": 16,
+      "score": 1176,
+      "layer": 4,
+      "themes": [
+        "control-plane",
+        "workflow-economics"
+      ],
+      "firstSeen": "August 10, 2026",
+      "lastSeen": "September 22, 2026"
+    },
+    {
       "id": "Nvidia",
       "type": "chip",
-      "count": 14,
-      "score": 1100,
+      "count": 15,
+      "score": 1188,
       "layer": 5,
       "themes": [
         "workflow-economics",
@@ -195,19 +208,6 @@
       ],
       "firstSeen": "August 08, 2026",
       "lastSeen": "September 30, 2026"
-    },
-    {
-      "id": "Gemini",
-      "type": "model",
-      "count": 13,
-      "score": 954,
-      "layer": 4,
-      "themes": [
-        "control-plane",
-        "workflow-economics"
-      ],
-      "firstSeen": "August 10, 2026",
-      "lastSeen": "September 22, 2026"
     },
     {
       "id": "Amazon",
@@ -584,6 +584,18 @@
       "lastSeen": "November 01, 2026"
     },
     {
+      "id": "Mubadala",
+      "type": "gcc",
+      "count": 1,
+      "score": 88,
+      "layer": 5,
+      "themes": [
+        "gcc-state-capacity"
+      ],
+      "firstSeen": "December 10, 2026",
+      "lastSeen": "December 10, 2026"
+    },
+    {
       "id": "Standard Chartered",
       "type": "bank",
       "count": 1,
@@ -696,27 +708,32 @@
     {
       "source": "Agents",
       "target": "OpenAI",
-      "weight": 40
+      "weight": 41
     },
     {
       "source": "Agents",
       "target": "Anthropic",
-      "weight": 24
+      "weight": 25
+    },
+    {
+      "source": "Agents",
+      "target": "Google",
+      "weight": 16
     },
     {
       "source": "Anthropic",
       "target": "OpenAI",
-      "weight": 14
+      "weight": 15
     },
     {
-      "source": "Agents",
+      "source": "Gemini",
       "target": "Google",
       "weight": 13
     },
     {
       "source": "Agents",
       "target": "Microsoft",
-      "weight": 12
+      "weight": 13
     },
     {
       "source": "Agents",
@@ -726,11 +743,6 @@
     {
       "source": "Agents",
       "target": "Nvidia",
-      "weight": 10
-    },
-    {
-      "source": "Gemini",
-      "target": "Google",
       "weight": 10
     },
     {
@@ -750,6 +762,11 @@
     },
     {
       "source": "Agents",
+      "target": "Gemini",
+      "weight": 8
+    },
+    {
+      "source": "Agents",
       "target": "United Kingdom",
       "weight": 7
     },
@@ -761,11 +778,21 @@
     {
       "source": "Anthropic",
       "target": "Google",
-      "weight": 6
+      "weight": 7
     },
     {
       "source": "Google",
       "target": "OpenAI",
+      "weight": 7
+    },
+    {
+      "source": "Microsoft",
+      "target": "OpenAI",
+      "weight": 6
+    },
+    {
+      "source": "Google",
+      "target": "Microsoft",
       "weight": 6
     },
     {
@@ -774,23 +801,8 @@
       "weight": 5
     },
     {
-      "source": "Microsoft",
-      "target": "OpenAI",
-      "weight": 5
-    },
-    {
-      "source": "Agents",
-      "target": "Gemini",
-      "weight": 5
-    },
-    {
       "source": "Agents",
       "target": "Amazon",
-      "weight": 5
-    },
-    {
-      "source": "Google",
-      "target": "Microsoft",
       "weight": 5
     },
     {
@@ -831,6 +843,21 @@
     {
       "source": "First Abu Dhabi Bank",
       "target": "UAE",
+      "weight": 2
+    },
+    {
+      "source": "Gemini",
+      "target": "OpenAI",
+      "weight": 2
+    },
+    {
+      "source": "Microsoft",
+      "target": "Nvidia",
+      "weight": 2
+    },
+    {
+      "source": "Nvidia",
+      "target": "OpenAI",
       "weight": 2
     },
     {
@@ -904,6 +931,21 @@
       "weight": 1
     },
     {
+      "source": "Mubadala",
+      "target": "UAE",
+      "weight": 1
+    },
+    {
+      "source": "Anthropic",
+      "target": "Gemini",
+      "weight": 1
+    },
+    {
+      "source": "Gemini",
+      "target": "Microsoft",
+      "weight": 1
+    },
+    {
       "source": "Mistral",
       "target": "OpenAI",
       "weight": 1
@@ -926,11 +968,6 @@
     {
       "source": "Gemini",
       "target": "Governance",
-      "weight": 1
-    },
-    {
-      "source": "Gemini",
-      "target": "OpenAI",
       "weight": 1
     },
     {
@@ -1019,11 +1056,6 @@
       "weight": 1
     },
     {
-      "source": "Microsoft",
-      "target": "Nvidia",
-      "weight": 1
-    },
-    {
       "source": "Humain",
       "target": "Saudi Arabia",
       "weight": 1
@@ -1085,11 +1117,6 @@
     },
     {
       "source": "European Union",
-      "target": "OpenAI",
-      "weight": 1
-    },
-    {
-      "source": "Nvidia",
       "target": "OpenAI",
       "weight": 1
     },
