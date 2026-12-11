@@ -1,17 +1,17 @@
 {
-  "generated": "2026-12-10",
+  "generated": "2026-12-11",
   "month": "2026-06",
   "window": {
     "from": "June 15, 2026",
-    "to": "December 10, 2026"
+    "to": "December 11, 2026"
   },
   "stats": {
-    "stimuli": 433,
-    "signal": 379,
+    "stimuli": 436,
+    "signal": 382,
     "mapped": 19,
     "noise": 54,
     "attractors": 4,
-    "unresolved": 360
+    "unresolved": 363
   },
   "attractors": [
     {
@@ -1105,6 +1105,16 @@
       ]
     },
     {
+      "title": "DIB partners Microsoft, HCLTech to accelerate banking AI",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPV0xVOTJnbklBVU9kRFpVS201UHRaZk95QzFNM3Jwbm5vY1h0ZG4xTW5rSDM0bDBRTEt5TEhCOVBQdEx5Sks4aVRlQnhJeklpYnNHSlUxZUFfSzhscWx0dlk1bVRrVFIzaDVGREZSZFhFZkJwcm5ZRDdZY05kSjg4TkpLMUxtNzdZWmt3VC1IaEZITWhINnRNcnF5emRwdlFqRG5hTXoyRmQ?oc=5",
+      "layer": 3,
+      "date": "December 11, 2026",
+      "tests": [
+        "Mandate",
+        "Corroboration"
+      ]
+    },
+    {
       "title": "G42 and Microsoft deepen partnership to keep sensitive AI data inside the UAE",
       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQdUk1MnkySDFNUGVLaFlYY1NtQVRoNHFjMHVtN2xIVlI0OTg2SjQ4dm1mUDdDbklwNFZyS21DZ3pLakxqZFIwVVY5UVpIZEpkQ1A4b3AzMWxhQTJaNlNFUnpXN21VMnA2YzF6dXNGdU44UFJBMVJicnBmT1IycGNhMU9lclgwdnB0amhVcjBDTUY0Sld1cVZTcE5DRkJvR3VRaXVra3NwYndBLTdqM01vVmtZLXloWDNwYWNROUZjcUxJc3FRcy1hWFg2T3BEVFdJYzdhOW5n?oc=5",
       "layer": 3,
@@ -1993,6 +2003,24 @@
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB4dFAzRFhpVy0zLWVkTzhSTTZmQTlGMzNva196elhSRFdPX3piYjUxeGlLVDFkSkFhX0F4cFJvZno3YmczazgzWVMtWlN2dGpIM1pNVnI0djBZcTVrUFYzRVBRZWkxbXpmdTlRS2VPZ2lSVnBX0gF6QVVfeXFMTjRUS3FBNUFEbjdxUlNPLVFFeFltNk1fTXg3SFFDUkt3cDZ6XzVqTERFenJfMmhuVFRnNWR0YkVueExuenVrZzRwRlRNRVhJQTB3ODMwRmdUVU5sNUxLMEpkOGMtTFRXTHVCZHhQaHBTMUF5LXpWSHE2Nnc?oc=5",
       "layer": 4,
       "date": "December 10, 2026",
+      "tests": [
+        "Criterion-shift"
+      ]
+    },
+    {
+      "title": "Anthropic’s Anthropic Duet AI agent for work leaves research preview and drops its waitlist",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNRUpicm45Qkg3cnFhWmViU0lGMUg3THhhY1lQY20zUVBjRUNuc0wyTTJEX2ZtQkJraFJfU1ltZy1CU3RZZm1wMjR0X0dndWF4UEw0X0hmOHMwYWtGRVZKNmdYSmdsUmI5X3pRMmpqdXhnSEMzUk5LVFBfSjl1WjBSTzF1angySFBSMms4UER4V2xTeTZ0ZzVvU1BaUEl2cnpkS3ZweXZqQ0p3M2k3Qk5QdzJWS2tIUUdRejhZM05DS2pvZw?oc=5",
+      "layer": 5,
+      "date": "December 11, 2026",
+      "tests": [
+        "Criterion-shift"
+      ]
+    },
+    {
+      "title": "Meta launches Muse personal AI agent in the UAE",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMEk5VDh5aF9SVlBuWjVaSXF5am4tbGdINEQ1MEdVNjd4WWpMNW1KZW55VU1CWm9IU0NBdVpKb3BnZjNGZGlVcGhZc0dCd0hqUlBZd1ZuMnVPYWo2RXFCWXBiRm1lbW9ab25oS0pCOGNMV0V2T1pUWVBINVFVc2dXZU82YjUxRU91T1hadmplYU14d0Fuc1JLdnMwUi1kdW9qdWF2Q3NMOFc0ZUlHVHc?oc=5",
+      "layer": 5,
+      "date": "December 11, 2026",
       "tests": [
         "Criterion-shift"
       ]
@@ -3999,15 +4027,12 @@
     }
   ],
   "delta": {
-    "asOf": "2026-12-10",
-    "previous": "2026-12-09",
+    "asOf": "2026-12-11",
+    "previous": "2026-12-10",
     "newSignals": [
-      "Abu Dhabi's Mubadala develops AI 'Super Brain' to boost decision making",
-      "GITEX 2026: du unveils \"du Data Centres\" as a trusted sub-brand supporting the foundation for UAE’s AI ambitions",
-      "Google Cloud expands Gemini AI agent for businesses, adds OpenAI and Anthropic models",
-      "Google launches Gemini minis AI agents that work across Microsoft 365 and Slack",
-      "Google looks to close AI agent gap with Gemini ‘minis’ virtual co-workers",
-      "Nvidia, Microsoft, OpenAI and Notion form AI data interoperability consortium"
+      "Anthropic’s Anthropic Duet AI agent for work leaves research preview and drops its waitlist",
+      "DIB partners Microsoft, HCLTech to accelerate banking AI",
+      "Meta launches Muse personal AI agent in the UAE"
     ],
     "removedSignals": [],
     "changes": []

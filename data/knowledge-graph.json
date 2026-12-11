@@ -1,15 +1,15 @@
 {
-  "generated": "2026-12-10",
+  "generated": "2026-12-11",
   "stats": {
-    "articles": 433,
+    "articles": 436,
     "entities": 49,
-    "edges": 95
+    "edges": 96
   },
   "layers": [
     {
       "id": 5,
       "label": "Agents & Applications",
-      "count": 341
+      "count": 343
     },
     {
       "id": 4,
@@ -19,7 +19,7 @@
     {
       "id": 3,
       "label": "AI Factories & Cloud",
-      "count": 52
+      "count": 53
     },
     {
       "id": 2,
@@ -35,11 +35,11 @@
   "themes": [
     {
       "id": "workflow-economics",
-      "count": 179
+      "count": 180
     },
     {
       "id": "gcc-state-capacity",
-      "count": 134
+      "count": 135
     },
     {
       "id": "banking-execution",
@@ -47,7 +47,7 @@
     },
     {
       "id": "governed-autonomy",
-      "count": 38
+      "count": 39
     },
     {
       "id": "control-plane",
@@ -62,8 +62,8 @@
     {
       "id": "Agents",
       "type": "concept",
-      "count": 266,
-      "score": 20177,
+      "count": 268,
+      "score": 20329,
       "layer": 5,
       "themes": [
         "workflow-economics",
@@ -94,8 +94,8 @@
     {
       "id": "UAE",
       "type": "place",
-      "count": 37,
-      "score": 3213,
+      "count": 38,
+      "score": 3291,
       "layer": 5,
       "themes": [
         "gcc-state-capacity",
@@ -123,8 +123,8 @@
     {
       "id": "Anthropic",
       "type": "lab",
-      "count": 33,
-      "score": 2575,
+      "count": 34,
+      "score": 2649,
       "layer": 5,
       "themes": [
         "workflow-economics",
@@ -139,8 +139,8 @@
     {
       "id": "Microsoft",
       "type": "bigtech",
-      "count": 23,
-      "score": 1888,
+      "count": 24,
+      "score": 1980,
       "layer": 5,
       "themes": [
         "workflow-economics",
@@ -254,11 +254,12 @@
     {
       "id": "Meta",
       "type": "bigtech",
-      "count": 8,
-      "score": 608,
+      "count": 9,
+      "score": 686,
       "layer": 5,
       "themes": [
-        "workflow-economics"
+        "workflow-economics",
+        "gcc-state-capacity"
       ],
       "firstSeen": "August 06, 2026",
       "lastSeen": "September 16, 2026"
@@ -713,7 +714,7 @@
     {
       "source": "Agents",
       "target": "Anthropic",
-      "weight": 25
+      "weight": 26
     },
     {
       "source": "Agents",
@@ -737,6 +738,11 @@
     },
     {
       "source": "Agents",
+      "target": "UAE",
+      "weight": 11
+    },
+    {
+      "source": "Agents",
       "target": "United States",
       "weight": 11
     },
@@ -747,18 +753,13 @@
     },
     {
       "source": "Agents",
-      "target": "UAE",
-      "weight": 10
+      "target": "Meta",
+      "weight": 9
     },
     {
       "source": "Agents",
       "target": "Governance",
       "weight": 9
-    },
-    {
-      "source": "Agents",
-      "target": "Meta",
-      "weight": 8
     },
     {
       "source": "Agents",
@@ -943,6 +944,11 @@
     {
       "source": "Gemini",
       "target": "Microsoft",
+      "weight": 1
+    },
+    {
+      "source": "Meta",
+      "target": "UAE",
       "weight": 1
     },
     {
