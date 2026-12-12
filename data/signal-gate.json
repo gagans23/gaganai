@@ -1,17 +1,17 @@
 {
-  "generated": "2026-12-11",
+  "generated": "2026-12-12",
   "month": "2026-06",
   "window": {
     "from": "June 15, 2026",
-    "to": "December 11, 2026"
+    "to": "December 12, 2026"
   },
   "stats": {
-    "stimuli": 436,
-    "signal": 382,
+    "stimuli": 441,
+    "signal": 386,
     "mapped": 19,
-    "noise": 54,
+    "noise": 55,
     "attractors": 4,
-    "unresolved": 363
+    "unresolved": 367
   },
   "attractors": [
     {
@@ -1115,6 +1115,16 @@
       ]
     },
     {
+      "title": "Rapyder Opens Dubai Office to Expand Cloud and AI Services Across the UAE and Saudi Arabia",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNQkNCdm51RktZS1ZXMld1RFV5c0w0SWhBclRrWG0xMnA3c2VlOGdfa1FhbFBBYzRIWFVSU0xmYklhR3ZEQWFwUUdTN3hhUmNNbURFVjhWZW5PSzdKcGN4Y1hOcWs0NXdvdjVhUElqY3JLUkFzcW9WM3c3Z0NNck1fSld1X1ZINXdic25WeXBFNUV3ZmlCb0Q1clhTN2pOWUFLQW9Ma2oyY2NQRU9JT3JTb1ZxWndNWk9lNFptR2xXaXhLTDFwei1SbWZR?oc=5",
+      "layer": 3,
+      "date": "December 12, 2026",
+      "tests": [
+        "Mandate",
+        "Corroboration"
+      ]
+    },
+    {
       "title": "G42 and Microsoft deepen partnership to keep sensitive AI data inside the UAE",
       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQdUk1MnkySDFNUGVLaFlYY1NtQVRoNHFjMHVtN2xIVlI0OTg2SjQ4dm1mUDdDbklwNFZyS21DZ3pLakxqZFIwVVY5UVpIZEpkQ1A4b3AzMWxhQTJaNlNFUnpXN21VMnA2YzF6dXNGdU44UFJBMVJicnBmT1IycGNhMU9lclgwdnB0amhVcjBDTUY0Sld1cVZTcE5DRkJvR3VRaXVra3NwYndBLTdqM01vVmtZLXloWDNwYWNROUZjcUxJc3FRcy1hWFg2T3BEVFdJYzdhOW5n?oc=5",
       "layer": 3,
@@ -2021,6 +2031,33 @@
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMEk5VDh5aF9SVlBuWjVaSXF5am4tbGdINEQ1MEdVNjd4WWpMNW1KZW55VU1CWm9IU0NBdVpKb3BnZjNGZGlVcGhZc0dCd0hqUlBZd1ZuMnVPYWo2RXFCWXBiRm1lbW9ab25oS0pCOGNMV0V2T1pUWVBINVFVc2dXZU82YjUxRU91T1hadmplYU14d0Fuc1JLdnMwUi1kdW9qdWF2Q3NMOFc0ZUlHVHc?oc=5",
       "layer": 5,
       "date": "December 11, 2026",
+      "tests": [
+        "Criterion-shift"
+      ]
+    },
+    {
+      "title": "90 Artificial Intelligence (AI) Companies to Know",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1raW9NVDVndko3OVk3RWZGZ18xSThVVnNocHpPNm1YSnU3cm1hRDZYX2prMWFKT2RvdnlnTlVYVmp6Tmo5VXNYRlc2V1pWd1Y1VGV0SE16ZEdhNzRhRnpWMGFvbGg1bW1JTXI3dnZ0dHNXUQ?oc=5",
+      "layer": 5,
+      "date": "December 12, 2026",
+      "tests": [
+        "Criterion-shift"
+      ]
+    },
+    {
+      "title": "Nori launches an AI agent to help families manage their everyday lives",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSGE2SzlFMmRwTjMxaUNMcW1iSXhSUF9YUnZ3V0hPOEs0NW54aWtZUWk2QTlraHE5c056QU5BZWJ6ZGN4SGtWZzltT01iMU00MnVOck1JSnF0RWJrRllYeU5EM3FfRnE4dGhUWHJXXzZVQUwtUWV4dllWVDVFeE4zdWo5Ny1Bd2RBMk14TVNrZWRCcEtZLU9WVWRyOFVIN2VWblpfYVF4Z0Q?oc=5",
+      "layer": 5,
+      "date": "December 12, 2026",
+      "tests": [
+        "Criterion-shift"
+      ]
+    },
+    {
+      "title": "Nvidia, OpenAI, Microsoft join hands to make AI agents interoperable: what it means",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZzBJZjZpdC15NDFDd2VUU0UtMkVOTWhoMkVGeUxmR3pia3VCaHJ4YmFWOVA5SVgyRWFycVdWcGtNUWhLOHI5MGpYQ213TVk0RFZaT2MwUktCUmNHemktZkNMbFczT3g5N3hOMGF5aWtJamoxdmREQWZwVnhIQTZhRFlaRHNpZk1qUjVTQk5SdVBhVlI0cWhGdGpqbUN5Qll2eUdBZ0JvRmFZdUR0VVFoRnJfQmI1WjF1Q0wtbEJhZw?oc=5",
+      "layer": 5,
+      "date": "December 12, 2026",
       "tests": [
         "Criterion-shift"
       ]
@@ -3856,6 +3893,11 @@
       "reason": "Tripped no structural test — capability or commentary. Watch whether it recurs or attaches to a rule, a price, or an institution."
     },
     {
+      "title": "AI moving beyond human comprehension, G42 chief warns",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQNEpKd1JHMUU2VXczSmFfdW92ZjdDMjh3REYwZVQ5MnM2NDZrZm1qWWFQVENvbHE0TmtTWV9Yd0NfZzV2M2FVSDZic280NFNHTWlzOUtqRDhiUzRERmVjdkZHX19aa195SDFxN2VjaEhnOGdrUWZ0MGlGU0NCWFVUVEdibmIzTEpTZV9vWkNoYzBDNmtBdVNyeUhzTGhvdHQ5c1RGTlpycEM4dVJFLVRpWUJTZXQ1UzBXWHJnZA?oc=5",
+      "reason": "Tripped no structural test — capability or commentary. Watch whether it recurs or attaches to a rule, a price, or an institution."
+    },
+    {
       "title": "What is Mistral AI? Everything to know about the OpenAI competitor",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOOGFMWVRTUTB1Mm9LMFJBUFQ1RjZ1ckJRSi1JMmtQQWxEVFZNOUlPYW5NYkJmeF9BNU0zaERVdmh1TDVBVGhSZXMwaG5HR0dPeTlmOEt4VE5uNl8weFR4OHlwdlRjNlJBUzd4cWItNGxNWEx5ZHJzc0lUOEcwWmpKbXhpTWlWUENFNVk1akJ1M05hWVhWcUQ2NDZEeXhaaWY5dEE?oc=5",
       "reason": "Tripped no structural test — capability or commentary. Watch whether it recurs or attaches to a rule, a price, or an institution."
@@ -4027,12 +4069,12 @@
     }
   ],
   "delta": {
-    "asOf": "2026-12-11",
-    "previous": "2026-12-10",
+    "asOf": "2026-12-12",
+    "previous": "2026-12-11",
     "newSignals": [
-      "Anthropic’s Anthropic Duet AI agent for work leaves research preview and drops its waitlist",
-      "DIB partners Microsoft, HCLTech to accelerate banking AI",
-      "Meta launches Muse personal AI agent in the UAE"
+      "90 Artificial Intelligence (AI) Companies to Know",
+      "Nori launches an AI agent to help families manage their everyday lives",
+      "Nvidia, OpenAI, Microsoft join hands to make AI agents interoperable: what it means"
     ],
     "removedSignals": [],
     "changes": []
