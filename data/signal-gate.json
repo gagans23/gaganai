@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-12",
+  "generated": "2026-12-13",
   "month": "2026-06",
   "window": {
     "from": "June 15, 2026",
@@ -4069,13 +4069,9 @@
     }
   ],
   "delta": {
-    "asOf": "2026-12-12",
-    "previous": "2026-12-11",
-    "newSignals": [
-      "90 Artificial Intelligence (AI) Companies to Know",
-      "Nori launches an AI agent to help families manage their everyday lives",
-      "Nvidia, OpenAI, Microsoft join hands to make AI agents interoperable: what it means"
-    ],
+    "asOf": "2026-12-13",
+    "previous": "2026-12-12",
+    "newSignals": [],
     "removedSignals": [],
     "changes": []
   }
