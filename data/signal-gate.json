@@ -1,17 +1,17 @@
 {
-  "generated": "2026-12-13",
+  "generated": "2026-12-14",
   "month": "2026-06",
   "window": {
     "from": "June 15, 2026",
-    "to": "December 12, 2026"
+    "to": "December 14, 2026"
   },
   "stats": {
-    "stimuli": 441,
-    "signal": 386,
+    "stimuli": 445,
+    "signal": 389,
     "mapped": 19,
-    "noise": 55,
+    "noise": 56,
     "attractors": 4,
-    "unresolved": 367
+    "unresolved": 370
   },
   "attractors": [
     {
@@ -422,6 +422,17 @@
       "tests": [
         "Mandate",
         "Criterion-shift",
+        "Corroboration"
+      ]
+    },
+    {
+      "title": "Omantel-led consortium to build $1.5 billion AI data center designed for Nvidia chips",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNdEQ4djFZaG1wbTE1YkxFT0NiWVVnMVpaZ0YtOXp5UkozZXB2NkJCTXA5bjZ5b1BZbzhlSTFZZ2x6VVVYRE93X3Q1Wl9Sdl9DZ1FrZkFoQVYwN3JCb2NQTVZVMVR2UzlNajNUX3RWVzBBa2ltQzFiOEtXU1lOSG5OZEhMc0Q0Sms1N0JWa0thMDE4V1hTNXpqVlBDYWxzRnE1NkVUT182alpmMUdjZXRkbHl4enh5R1BrWDdXWjJyQjh2bjJMRzlN?oc=5",
+      "layer": 2,
+      "date": "December 14, 2026",
+      "tests": [
+        "Mandate",
+        "Money",
         "Corroboration"
       ]
     },
@@ -2058,6 +2069,24 @@
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZzBJZjZpdC15NDFDd2VUU0UtMkVOTWhoMkVGeUxmR3pia3VCaHJ4YmFWOVA5SVgyRWFycVdWcGtNUWhLOHI5MGpYQ213TVk0RFZaT2MwUktCUmNHemktZkNMbFczT3g5N3hOMGF5aWtJamoxdmREQWZwVnhIQTZhRFlaRHNpZk1qUjVTQk5SdVBhVlI0cWhGdGpqbUN5Qll2eUdBZ0JvRmFZdUR0VVFoRnJfQmI1WjF1Q0wtbEJhZw?oc=5",
       "layer": 5,
       "date": "December 12, 2026",
+      "tests": [
+        "Criterion-shift"
+      ]
+    },
+    {
+      "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRGZfeFdJOW5GS0JsNFZ0SFZWLUJrUVdQTkhVNUVmem1tN0NZQXZDTXlsc1JFVFpKdGs4VzN4d0M5ZUZ4YkEwSERzR2ZMRUIxZWpvS1IxbFRGbnRRRWNwSUN6SHZqVEg1a1RkYkdJTzdQX0lycDhGeXZiRGhqV3RmejgwME1xUTZiOWtmd0lRNGRlNTJTV3hEMXl5Q0Y0SkVlSGc?oc=5",
+      "layer": 5,
+      "date": "December 14, 2026",
+      "tests": [
+        "Criterion-shift"
+      ]
+    },
+    {
+      "title": "AI-Driven Exploits, Agent Config Poisoning, and Unemployment System Outages Test Enterprise Defenses + Video",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBqemlmV21GMEQydG5KZndrU3hYcUVuZUEtQlMwM1prckVpbDQ0VXdGSV9ZTl9faV9UQ1k4?oc=5",
+      "layer": 5,
+      "date": "December 14, 2026",
       "tests": [
         "Criterion-shift"
       ]
@@ -3898,6 +3927,11 @@
       "reason": "Tripped no structural test — capability or commentary. Watch whether it recurs or attaches to a rule, a price, or an institution."
     },
     {
+      "title": "Google opens Gemini platform to OpenAI, anthropic models in enterprise AI drive",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZWl6eldkU3F3UlEyOWQ5bU80U3pwSE5fUk9rREpaOTBqOHF3TlJ1OHc1cXJTM1NQbkl5NVZLbUhRUUJQWTVEYUZBZlNiUzFyci1SRWpSUG1XbGZIZ3k4WndpWHJnakROWHVvdm9vakE1VzhWc29YR0YwY1NrZFA3OHhrMFIxekU2SFRSZ0RqcmRwbV9tejZ3WUxPYnM4Rl8tdFVVbjNHanRQZw?oc=5",
+      "reason": "Tripped no structural test — capability or commentary. Watch whether it recurs or attaches to a rule, a price, or an institution."
+    },
+    {
       "title": "What is Mistral AI? Everything to know about the OpenAI competitor",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOOGFMWVRTUTB1Mm9LMFJBUFQ1RjZ1ckJRSi1JMmtQQWxEVFZNOUlPYW5NYkJmeF9BNU0zaERVdmh1TDVBVGhSZXMwaG5HR0dPeTlmOEt4VE5uNl8weFR4OHlwdlRjNlJBUzd4cWItNGxNWEx5ZHJzc0lUOEcwWmpKbXhpTWlWUENFNVk1akJ1M05hWVhWcUQ2NDZEeXhaaWY5dEE?oc=5",
       "reason": "Tripped no structural test — capability or commentary. Watch whether it recurs or attaches to a rule, a price, or an institution."
@@ -4069,9 +4103,13 @@
     }
   ],
   "delta": {
-    "asOf": "2026-12-13",
-    "previous": "2026-12-12",
-    "newSignals": [],
+    "asOf": "2026-12-14",
+    "previous": "2026-12-13",
+    "newSignals": [
+      "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+      "AI-Driven Exploits, Agent Config Poisoning, and Unemployment System Outages Test Enterprise Defenses + Video",
+      "Omantel-led consortium to build $1.5 billion AI data center designed for Nvidia chips"
+    ],
     "removedSignals": [],
     "changes": []
   }

@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-13",
+  "generated": "2026-12-14",
   "windowDays": 14,
-  "ledgerRecords": 441,
+  "ledgerRecords": 445,
   "method": "Trajectory compares the last 14 days against the 14 before it. A cluster is called close only when several independent actors repeat the same structural move. Counts are shown so a thin read stays visibly thin.",
   "trajectory": [
     {
@@ -20,9 +20,9 @@
       "id": "governed-autonomy",
       "title": "The product is governed autonomy — capability and its leash shipped together.",
       "trend": "steady",
-      "detail": "35 in the last 14 days vs 36 before.",
-      "recent": 35,
-      "prior": 36,
+      "detail": "36 in the last 14 days vs 35 before.",
+      "recent": 36,
+      "prior": 35,
       "distinctActors": 14,
       "distinctRegions": 2,
       "signalCount": 4,
@@ -32,9 +32,9 @@
       "id": "gulf-industrialising",
       "title": "The Gulf is industrialising AI — ambition hardening into capacity.",
       "trend": "steady",
-      "detail": "21 in the last 14 days vs 24 before.",
-      "recent": 21,
-      "prior": 24,
+      "detail": "18 in the last 14 days vs 23 before.",
+      "recent": 18,
+      "prior": 23,
       "distinctActors": 8,
       "distinctRegions": 1,
       "signalCount": 6,
@@ -44,9 +44,9 @@
       "id": "labor-structural",
       "title": "The labor story turned structural — from 'does AI help' to 'which functions go away.'",
       "trend": "steady",
-      "detail": "17 in the last 14 days vs 16 before.",
-      "recent": 17,
-      "prior": 16,
+      "detail": "19 in the last 14 days vs 15 before.",
+      "recent": 19,
+      "prior": 15,
       "distinctActors": 10,
       "distinctRegions": 1,
       "signalCount": 2,
@@ -58,7 +58,7 @@
       "id": "compute-buildout",
       "label": "Compute capacity being committed ahead of demand",
       "count": 61,
-      "recent": 12,
+      "recent": 10,
       "distinctActors": 17,
       "distinctRegions": 2,
       "dominantTest": "Corroboration",
@@ -91,8 +91,8 @@
     {
       "id": "enterprise-adoption",
       "label": "Agents moving into core enterprise workflow",
-      "count": 36,
-      "recent": 1,
+      "count": 37,
+      "recent": 2,
       "distinctActors": 17,
       "distinctRegions": 2,
       "dominantTest": "Criterion-shift",
@@ -100,6 +100,11 @@
       "gap": "Enough independent actors to bind into a direction — needs an editorial read.",
       "whatFollows": "What buyers are judged on is changing. Expect roadmaps and RFP language to be rewritten around it within a cycle or two.",
       "examples": [
+        {
+          "title": "AI-Driven Exploits, Agent Config Poisoning, and Unemployment System Outages Test Enterprise Defenses + Video",
+          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBqemlmV21GMEQydG5KZndrU3hYcUVuZUEtQlMwM1prckVpbDQ0VXdGSV9ZTl9faV9UQ1k4?oc=5",
+          "date": "December 14, 2026"
+        },
         {
           "title": "RBI Allows Foreign Banks Group-Wide Risk Management, Updates AI Rules",
           "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPSUlxNnJ3QUhfV3k5U09DRktWVFBaZ0hKeE5BeGQ0M0FjeDdXTjkwRGZON2lvRHVYbXBCbW9qaFRIUmZPUGRYQ2Z3RFZKUUdZRklpMm44bWNFdzZXNXMySWdzbFJiNHY2bG9HUzVQeEJjbHRmRmZzUU91dFV0ODdSV3phMnpkQk1iZElvT2RLNS1SWE52TExXdE1GdHgtNWpRclFYQXFYTU5kZnJmZzNnN1N3aFZqa1JEMXJJb9IBwgFBVV95cUxOY3JlT3E0Ym4waHc3YzFkcWY5bFlZYk5mM3BlTHBvNWpURVdFcS14LVM3MS1jaVFsMFNjdEUtODlpazVRNW03djFqTkZPaHpCc1lwbTNVYjNtMVFTTlZuUlZGblBHQ0FxYXdjcEdPRXZSZHpvRm54SDhHZHAwaHF4ajVCMDZtUFNHc005WFVVQmFNa0VpRm4zeEZvdEpULUZEWWlXMkdFMS1BMFA3WXNKNFkyS1ZTQnM3bkktcHY1ZzdVQQ?oc=5",
@@ -114,19 +119,14 @@
           "title": "Microsoft and organizations across industries launch AI Transparency Initiative to strengthen enterprise trust in AI models and agents",
           "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPNm14ZjRrTW93dFpEX3FpMzhVcGNZQ0dGMm0tc2dxcGhxQ1Y0WjN6T0YtbkxlYjh1YTFHVHJ3R3NrbG56anItWjh2bTRpcktQYTdmLWdTUUI3aGRBVzZ5UDlEWGJXMlhLTDYyeDdiWFZUbDVMOHAtMUZzbm5zTzEzcUpERTlLbG5CNmlTbnNZcTNPTXE5Zk9Mc1I0QjF5bjJDcWdvUVNzQjRZRmtqX2Z6NW4teE11dGZGN2ZCd2JaUXR3X00tQlZvaVhLSG45QzlwZ2JLeXRMTlgtSFRNdnRieXd1Sklwc0U3dk5fc0pxQTlmTWlnTUlSUDVhWlF6WkxLVDhqMmVVa1dnY21t?oc=5",
           "date": "November 18, 2026"
-        },
-        {
-          "title": "Stitch Launches Stitch AI, Bringing Agentic AI Directly Into Banking Operations",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQRU1zT1JEZEkxSmgwc2F2c09FZHJ6dGFyaHVNQmFpZW5VQ2lzZGpuNkFHV3VKbHdVWW9rWmNNZXVid2ZqRURBZUFaZUo2RmE1Z043VXgzUEoyYjJkRXVWN3ZkQUVmNWR0dTQzMHIyNFN5OF9pWGhScnFFMUNBdWhnd0dPRzNtdmhvdlVIVF83RzRTRm1KV2NuckotQWpxeWl4bDhFenN3eFh3M1JwbDBpdEhRT3o5SVAyTUlTTU1aQUVkS0h0NDFpOW5vTzR6QmM?oc=5",
-          "date": "November 18, 2026"
         }
       ]
     },
     {
       "id": "agent-capital",
       "label": "Capital forming around agent infrastructure",
-      "count": 25,
-      "recent": 0,
+      "count": 26,
+      "recent": 1,
       "distinctActors": 9,
       "distinctRegions": 2,
       "dominantTest": "Money",
@@ -134,6 +134,11 @@
       "gap": "Enough independent actors to bind into a direction — needs an editorial read.",
       "whatFollows": "Capital commits before capability exists. Expect capacity, hiring, and vendor consolidation next — and procurement criteria to move once it lands.",
       "examples": [
+        {
+          "title": "Omantel-led consortium to build $1.5 billion AI data center designed for Nvidia chips",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNdEQ4djFZaG1wbTE1YkxFT0NiWVVnMVpaZ0YtOXp5UkozZXB2NkJCTXA5bjZ5b1BZbzhlSTFZZ2x6VVVYRE93X3Q1Wl9Sdl9DZ1FrZkFoQVYwN3JCb2NQTVZVMVR2UzlNajNUX3RWVzBBa2ltQzFiOEtXU1lOSG5OZEhMc0Q0Sms1N0JWa0thMDE4V1hTNXpqVlBDYWxzRnE1NkVUT182alpmMUdjZXRkbHl4enh5R1BrWDdXWjJyQjh2bjJMRzlN?oc=5",
+          "date": "December 14, 2026"
+        },
         {
           "title": "Supertake raises $20M to let AI agents turn your market predictions into stock portfolios",
           "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPdlo2b3UxQkYyR3JpVHZaNC0xUXl2T2lIMk4ydlNTVnJzMUItM1BGcTM5TTZXLUxaTE5KY25jcXE2Y21USm5MVHdvSjhUby0tajZmNmVPalRCN3M0RjZYTXBPcWJKSFdiY3JHam9DSks0Und2Vm1FMnB2bTdQWFRQdmV6QkY2eXc1MUktNHdQUUpQNi1JZGQ4dTFrX0ZQblZjYXp6UU5Sa2hxWkZJR0dWOThxQkIxNGZVSzJfa0UtNHQ?oc=5",
@@ -148,11 +153,6 @@
           "title": "Arva AI lands $20m Series A for AI banking agents",
           "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxObTJhUE9zTkctRUtwTTloaUVyb2ZoN1NXcHB1TVBHQjB6bmtxUGR0ZzhKdnBwS3lXSUlWdVlvOEhPQ0FGQ0IxRWNaVTRhWXNzbUFidnhLS1lpX3V5QTduTVJvSG9nRkFtbnpCRWg4RVJ1UnZvamJ4bXZqbGU4N1g1TmhMekprXy1HNHY4?oc=5",
           "date": "November 20, 2026"
-        },
-        {
-          "title": "Exclusive: Bedrock Energy raises $24M to build more AI-enabled geothermal drill rigs for enterprise buildings",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPNnBJM0hWdkhObHNmNi1vRHh5WXpSck45MTJBVERGbVRjOTFGQ2JoTVhpSjU0cEZrb3pucEQ4d0Q3WWF6RjZ4dTJCbG9QbUVOSUtDUGkydE5rVklDenVzS3NrbkJFNTd2bHEyTm1XQWh0aUZjMG1OVW8wZ0xENnhrQ3FvY0ctLVQtb1Izc0czclFXbEpLSG42b183QnlpT2l5RG5ha1ByYXVuWno5NDA2eFRyUklWN0NET1hxYmI4RUVJYXN3c2dKeDNoVTI?oc=5",
-          "date": "November 19, 2026"
         }
       ]
     },
@@ -285,32 +285,32 @@
   ],
   "heat": [
     {
-      "theme": "gcc-state-capacity",
-      "recent": 17,
-      "prior": 23,
+      "theme": "workflow-economics",
+      "recent": 19,
+      "prior": 15,
       "trend": "steady",
-      "detail": "17 in the last 14 days vs 23 before."
+      "detail": "19 in the last 14 days vs 15 before."
     },
     {
-      "theme": "workflow-economics",
-      "recent": 17,
-      "prior": 16,
+      "theme": "gcc-state-capacity",
+      "recent": 15,
+      "prior": 21,
       "trend": "steady",
-      "detail": "17 in the last 14 days vs 16 before."
+      "detail": "15 in the last 14 days vs 21 before."
     },
     {
       "theme": "governed-autonomy",
       "recent": 9,
-      "prior": 5,
+      "prior": 6,
       "trend": "accelerating",
-      "detail": "9 in the last 14 days vs 5 before."
+      "detail": "9 in the last 14 days vs 6 before."
     },
     {
       "theme": "control-plane",
-      "recent": 1,
+      "recent": 2,
       "prior": 1,
-      "trend": "steady",
-      "detail": "1 in the last 14 days vs 1 before."
+      "trend": "accelerating",
+      "detail": "2 in the last 14 days vs 1 before."
     },
     {
       "theme": "banking-execution",
@@ -334,26 +334,26 @@
     },
     {
       "entity": "UAE",
-      "count": 8
+      "count": 7
     },
     {
       "entity": "OpenAI",
-      "count": 6
+      "count": 7
     },
     {
       "entity": "Microsoft",
       "count": 6
     },
     {
-      "entity": "Saudi Arabia",
-      "count": 4
-    },
-    {
       "entity": "Google",
-      "count": 4
+      "count": 5
     },
     {
       "entity": "Gemini",
+      "count": 5
+    },
+    {
+      "entity": "Anthropic",
       "count": 4
     },
     {

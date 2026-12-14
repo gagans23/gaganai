@@ -1,5 +1,5 @@
 window.GAGANAI_RADAR = {
-  "reviewed": "December 13, 2026",
+  "reviewed": "December 14, 2026",
   "filters": [
     "All",
     "GCC",
@@ -189,36 +189,14 @@ window.GAGANAI_RADAR = {
   "marketChatter": [
     {
       "platform": "Hacker News",
-      "name": "AI attacked AWS,got down playing games",
-      "handle": "3 points / 1 comments",
+      "name": "Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web",
+      "handle": "18 points / 6 comments",
       "role": "Builder discussion",
       "signal": "Early technical reaction from operators and builders.",
       "text": "Use this as sentiment and technical challenge data, then verify against primary sources before promoting it as news.",
-      "url": "https://news.ycombinator.com/item?id=50876811",
-      "published": "2026-12-13",
-      "score": 4
-    },
-    {
-      "platform": "Hacker News",
-      "name": "Show HN: I built a fake $10M bank and asked AI agents to rob it",
-      "handle": "3 points / 0 comments",
-      "role": "Builder discussion",
-      "signal": "Early technical reaction from operators and builders.",
-      "text": "Use this as sentiment and technical challenge data, then verify against primary sources before promoting it as news.",
-      "url": "https://news.ycombinator.com/item?id=50876390",
-      "published": "2026-12-13",
-      "score": 3
-    },
-    {
-      "platform": "Hacker News",
-      "name": "Coding agents are still shipping your secrets: VS Code Marketplace",
-      "handle": "3 points / 0 comments",
-      "role": "Builder discussion",
-      "signal": "Early technical reaction from operators and builders.",
-      "text": "Use this as sentiment and technical challenge data, then verify against primary sources before promoting it as news.",
-      "url": "https://news.ycombinator.com/item?id=50874822",
-      "published": "2026-12-13",
-      "score": 3
+      "url": "https://news.ycombinator.com/item?id=50891739",
+      "published": "2026-12-14",
+      "score": 24
     },
     {
       "platform": "X",
@@ -228,7 +206,7 @@ window.GAGANAI_RADAR = {
       "signal": "Useful for demos, founder claims, sudden objections, and sentiment shifts.",
       "text": "X is monitored as a live chatter surface. Claims from this stream need confirmation before becoming front-page news.",
       "url": "https://x.com/search?q=AI+agents+enterprise+governance+banking&src=typed_query&f=live",
-      "published": "2026-12-13",
+      "published": "2026-12-14",
       "score": 1
     },
     {
@@ -239,7 +217,7 @@ window.GAGANAI_RADAR = {
       "signal": "Useful for demos, founder claims, sudden objections, and sentiment shifts.",
       "text": "X is monitored as a live chatter surface. Claims from this stream need confirmation before becoming front-page news.",
       "url": "https://x.com/search?q=agentic+AI+deployment+failure+security&src=typed_query&f=live",
-      "published": "2026-12-13",
+      "published": "2026-12-14",
       "score": 1
     },
     {
@@ -250,7 +228,7 @@ window.GAGANAI_RADAR = {
       "signal": "Useful for demos, founder claims, sudden objections, and sentiment shifts.",
       "text": "X is monitored as a live chatter surface. Claims from this stream need confirmation before becoming front-page news.",
       "url": "https://x.com/search?q=GCC+AI+UAE+Saudi+agents+banking&src=typed_query&f=live",
-      "published": "2026-12-13",
+      "published": "2026-12-14",
       "score": 1
     },
     {
@@ -288,6 +266,15 @@ window.GAGANAI_RADAR = {
       "signal": "Useful when a repo starts changing builder behavior before it generates enterprise headlines.",
       "text": "Watch repos that cluster around agents, MCP, evals, observability, local inference, and deployment control.",
       "url": "https://github.com/trending"
+    },
+    {
+      "platform": "X",
+      "name": "X / AI operator search",
+      "handle": "x.com/search",
+      "role": "Fast market narrative, founder claims, demos, and practitioner reaction",
+      "signal": "Useful for velocity and sentiment, but should sit below reported news until verified.",
+      "text": "Use as a live watch window for agent demos, deployment failures, enterprise reactions, and sudden narrative shifts.",
+      "url": "https://x.com/search?q=AI%20agents%20enterprise%20governance%20banking&src=typed_query&f=live"
     }
   ],
   "workforceTracker": {
@@ -370,30 +357,22 @@ window.GAGANAI_RADAR = {
   "deskSummary": [
     {
       "desk": "Agentic Systems",
+      "count": 4
+    },
+    {
+      "desk": "Frontier Models",
       "count": 3
     },
     {
       "desk": "Compute & Infrastructure",
-      "count": 3
+      "count": 2
     },
     {
-      "desk": "Frontier Models",
+      "desk": "GCC Institutions",
       "count": 2
     },
     {
       "desk": "Banking AI",
-      "count": 1
-    },
-    {
-      "desk": "Enterprise Strategy",
-      "count": 1
-    },
-    {
-      "desk": "GCC Institutions",
-      "count": 1
-    },
-    {
-      "desk": "Workforce Faultline",
       "count": 1
     }
   ],
@@ -430,9 +409,9 @@ window.GAGANAI_RADAR = {
           "actionability": "Immediate"
         },
         {
-          "id": "signal-003",
-          "date": "Mon, 07 Dec 2026 08:45:00 GMT",
-          "title": "Rapyder Opens Dubai Office to Expand Cloud and AI Services Across the UAE and Saudi Arabia",
+          "id": "signal-002",
+          "date": "Mon, 14 Dec 2026 06:47:39 GMT",
+          "title": "Omantel-led consortium to build $1.5 billion AI data center designed for Nvidia chips",
           "region": "GCC",
           "category": "Compute & Chips",
           "tags": [
@@ -442,70 +421,69 @@ window.GAGANAI_RADAR = {
           ],
           "theme": "governed-autonomy",
           "score": 92,
-          "source": "businesspost.ng",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNQkNCdm51RktZS1ZXMld1RFV5c0w0SWhBclRrWG0xMnA3c2VlOGdfa1FhbFBBYzRIWFVSU0xmYklhR3ZEQWFwUUdTN3hhUmNNbURFVjhWZW5PSzdKcGN4Y1hOcWs0NXdvdjVhUElqY3JLUkFzcW9WM3c3Z0NNck1fSld1X1ZINXdic25WeXBFNUV3ZmlCb0Q1clhTN2pOWUFLQW9Ma2oyY2NQRU9JT3JTb1ZxWndNWk9lNFptR2xXaXhLTDFwei1SbWZR?oc=5",
-          "whatChanged": "Rapyder Opens Dubai Office to Expand Cloud and AI Services Across the UAE and Saudi Arabia Business Post Nigeria",
+          "source": "reuters.com",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNdEQ4djFZaG1wbTE1YkxFT0NiWVVnMVpaZ0YtOXp5UkozZXB2NkJCTXA5bjZ5b1BZbzhlSTFZZ2x6VVVYRE93X3Q1Wl9Sdl9DZ1FrZkFoQVYwN3JCb2NQTVZVMVR2UzlNajNUX3RWVzBBa2ltQzFiOEtXU1lOSG5OZEhMc0Q0Sms1N0JWa0thMDE4V1hTNXpqVlBDYWxzRnE1NkVUT182alpmMUdjZXRkbHl4enh5R1BrWDdXWjJyQjh2bjJMRzlN?oc=5",
+          "whatChanged": "Omantel-led consortium to build $1.5 billion AI data center designed for Nvidia chips Reuters",
           "whyItMatters": "Infrastructure choices are becoming strategy choices: they decide which regulated AI workloads can actually run.",
           "readThrough": "Review which AI workloads are blocked by residency, latency, procurement, or third-party-risk constraints.",
           "freshness": "fresh",
           "source_type": "company",
           "sourceGrade": "B",
-          "newsQuality": 82,
+          "newsQuality": 90,
           "desk": "Compute & Infrastructure",
           "evidenceStrength": "High",
           "gccRelevance": "Direct",
           "actionability": "Immediate"
         },
         {
-          "id": "signal-002",
-          "date": "Mon, 07 Dec 2026 08:01:00 GMT",
-          "title": "Rapyder Opens Dubai Office to Expand Cloud and AI Services Across the UAE and Saudi Arabia",
+          "id": "signal-003",
+          "date": "Tue, 08 Dec 2026 11:47:00 GMT",
+          "title": "GITEX 2026: du unveils \"du Data Centres\" as a trusted sub-brand supporting the foundation for UAE’s AI ambitions",
           "region": "GCC",
-          "category": "Compute & Chips",
+          "category": "GCC / Middle East",
           "tags": [
             "GCC",
-            "Compute",
             "Enterprise Platforms"
           ],
-          "theme": "governed-autonomy",
-          "score": 92,
+          "theme": "gcc-state-capacity",
+          "score": 88,
           "source": "zawya.com",
-          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQVHlUWWtPdXFYU2t1WWotYjQ5VlA3amlaUVE0bHBNUy0xZzBXSXA0Y21DT1pibnB3UVNtMnRJQnZoWTBlcWI2Wm5felF3RnRqWldMQmRXQkxpUzliTmd1WlZORlVCNlVHQzF3dmFxM3ZuVzhCeVpHbEhuN0ptMWtmQ2pRcGN6TWNtNG12RnYwRHhOMjJHVTY3TXhOX1NXb2tNQ0o5V3ZZTXpjS1BlVm1DTGpRemp0QndBNzN1R2o3d0xtOUJxS29KTktmTTZIZUNLdFBKRURKbFlkX3BMWlU5VWNCTGoyNmtId1lsSFJR?oc=5",
-          "whatChanged": "Rapyder Opens Dubai Office to Expand Cloud and AI Services Across the UAE and Saudi Arabia Zawya",
-          "whyItMatters": "Infrastructure choices are becoming strategy choices: they decide which regulated AI workloads can actually run.",
-          "readThrough": "Review which AI workloads are blocked by residency, latency, procurement, or third-party-risk constraints.",
+          "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxONktkbjRpNktvVGJqUXpSUnNDWWFJSDhMRHhVLTAtaEl2ZHN3YU9CNWsyRjFob2huWHZzN1hoSGtaZXM0WWZlWlJHQ1VmckVSRTFXdGMwa3NOZFJlRHJteDRUY0llSF9rV2FycXoxb3p5Tmo1OF9jRU9IQXVQMmE5aDlvemJ6aUlweHRxa0ptV3J6d0k0WkpkUUhJSGUxSHBPVjlSZWhwbDVscHlfNGRoZ1VaMzhhajVsbUh3cng3bkJ0UVFpTUFLTk5zMjZmUXExZ29RV2NvRXJ3SmxSVXNKazRkUjFZMHZ6dWh2bVR4RUg5TlVGRWhYcmdaaUdrRmM?oc=5",
+          "whatChanged": "GITEX 2026: du unveils \"du Data Centres\" as a trusted sub-brand supporting the foundation for UAE’s AI ambitions Zawya",
+          "whyItMatters": "Public-sector AI programs are turning national ambition into procurement, infrastructure, and delivery pressure.",
+          "readThrough": "Track which announcements become funded platforms, procurement vehicles, and cross-agency operating capacity.",
           "freshness": "fresh",
           "source_type": "company",
           "sourceGrade": "B",
-          "newsQuality": 89,
-          "desk": "Compute & Infrastructure",
+          "newsQuality": 93,
+          "desk": "GCC Institutions",
           "evidenceStrength": "High",
           "gccRelevance": "Direct",
           "actionability": "Immediate"
         },
         {
           "id": "signal-004",
-          "date": "Wed, 09 Dec 2026 06:46:24 GMT",
-          "title": "AI moving beyond human comprehension, G42 chief warns",
+          "date": "Thu, 10 Dec 2026 10:40:15 GMT",
+          "title": "Meta launches Muse personal AI agent in the UAE",
           "region": "GCC",
-          "category": "Enterprise Memory",
+          "category": "Agent Execution",
           "tags": [
             "GCC",
-            "Consulting",
+            "Agents",
             "Enterprise Platforms"
           ],
           "theme": "gcc-state-capacity",
-          "score": 86,
+          "score": 78,
           "source": "thenationalnews.com",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQNEpKd1JHMUU2VXczSmFfdW92ZjdDMjh3REYwZVQ5MnM2NDZrZm1qWWFQVENvbHE0TmtTWV9Yd0NfZzV2M2FVSDZic280NFNHTWlzOUtqRDhiUzRERmVjdkZHX19aa195SDFxN2VjaEhnOGdrUWZ0MGlGU0NCWFVUVEdibmIzTEpTZV9vWkNoYzBDNmtBdVNyeUhzTGhvdHQ5c1RGTlpycEM4dVJFLVRpWUJTZXQ1UzBXWHJnZA?oc=5",
-          "whatChanged": "AI moving beyond human comprehension, G42 chief warns www.thenationalnews.com",
-          "whyItMatters": "Consulting signals matter when they show how large enterprises are packaging AI into operating-model change, controls, and sector-specific transformation programs.",
-          "readThrough": "Separate generic AI messaging from repeatable delivery patterns that regulated institutions could actually adopt this year.",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMEk5VDh5aF9SVlBuWjVaSXF5am4tbGdINEQ1MEdVNjd4WWpMNW1KZW55VU1CWm9IU0NBdVpKb3BnZjNGZGlVcGhZc0dCd0hqUlBZd1ZuMnVPYWo2RXFCWXBiRm1lbW9ab25oS0pCOGNMV0V2T1pUWVBINVFVc2dXZU82YjUxRU91T1hadmplYU14d0Fuc1JLdnMwUi1kdW9qdWF2Q3NMOFc0ZUlHVHc?oc=5",
+          "whatChanged": "Meta launches Muse personal AI agent in the UAE The National",
+          "whyItMatters": "The model layer is only one part of the story; advantage is moving toward context, control, evaluation, and distribution.",
+          "readThrough": "Test the signal against your own workflows: does it change cost, control, speed, or decision quality?",
           "freshness": "fresh",
           "source_type": "company",
           "sourceGrade": "B",
-          "newsQuality": 89,
-          "desk": "Enterprise Strategy",
+          "newsQuality": 99,
+          "desk": "Agentic Systems",
           "evidenceStrength": "High",
           "gccRelevance": "Direct",
           "actionability": "Immediate"
@@ -544,36 +522,9 @@ window.GAGANAI_RADAR = {
           "actionability": "Immediate"
         },
         {
-          "id": "signal-003",
-          "date": "Mon, 07 Dec 2026 08:45:00 GMT",
-          "title": "Rapyder Opens Dubai Office to Expand Cloud and AI Services Across the UAE and Saudi Arabia",
-          "region": "GCC",
-          "category": "Compute & Chips",
-          "tags": [
-            "GCC",
-            "Compute",
-            "Enterprise Platforms"
-          ],
-          "theme": "governed-autonomy",
-          "score": 92,
-          "source": "businesspost.ng",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNQkNCdm51RktZS1ZXMld1RFV5c0w0SWhBclRrWG0xMnA3c2VlOGdfa1FhbFBBYzRIWFVSU0xmYklhR3ZEQWFwUUdTN3hhUmNNbURFVjhWZW5PSzdKcGN4Y1hOcWs0NXdvdjVhUElqY3JLUkFzcW9WM3c3Z0NNck1fSld1X1ZINXdic25WeXBFNUV3ZmlCb0Q1clhTN2pOWUFLQW9Ma2oyY2NQRU9JT3JTb1ZxWndNWk9lNFptR2xXaXhLTDFwei1SbWZR?oc=5",
-          "whatChanged": "Rapyder Opens Dubai Office to Expand Cloud and AI Services Across the UAE and Saudi Arabia Business Post Nigeria",
-          "whyItMatters": "Infrastructure choices are becoming strategy choices: they decide which regulated AI workloads can actually run.",
-          "readThrough": "Review which AI workloads are blocked by residency, latency, procurement, or third-party-risk constraints.",
-          "freshness": "fresh",
-          "source_type": "company",
-          "sourceGrade": "B",
-          "newsQuality": 82,
-          "desk": "Compute & Infrastructure",
-          "evidenceStrength": "High",
-          "gccRelevance": "Direct",
-          "actionability": "Immediate"
-        },
-        {
           "id": "signal-002",
-          "date": "Mon, 07 Dec 2026 08:01:00 GMT",
-          "title": "Rapyder Opens Dubai Office to Expand Cloud and AI Services Across the UAE and Saudi Arabia",
+          "date": "Mon, 14 Dec 2026 06:47:39 GMT",
+          "title": "Omantel-led consortium to build $1.5 billion AI data center designed for Nvidia chips",
           "region": "GCC",
           "category": "Compute & Chips",
           "tags": [
@@ -583,22 +534,48 @@ window.GAGANAI_RADAR = {
           ],
           "theme": "governed-autonomy",
           "score": 92,
-          "source": "zawya.com",
-          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQVHlUWWtPdXFYU2t1WWotYjQ5VlA3amlaUVE0bHBNUy0xZzBXSXA0Y21DT1pibnB3UVNtMnRJQnZoWTBlcWI2Wm5felF3RnRqWldMQmRXQkxpUzliTmd1WlZORlVCNlVHQzF3dmFxM3ZuVzhCeVpHbEhuN0ptMWtmQ2pRcGN6TWNtNG12RnYwRHhOMjJHVTY3TXhOX1NXb2tNQ0o5V3ZZTXpjS1BlVm1DTGpRemp0QndBNzN1R2o3d0xtOUJxS29KTktmTTZIZUNLdFBKRURKbFlkX3BMWlU5VWNCTGoyNmtId1lsSFJR?oc=5",
-          "whatChanged": "Rapyder Opens Dubai Office to Expand Cloud and AI Services Across the UAE and Saudi Arabia Zawya",
+          "source": "reuters.com",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNdEQ4djFZaG1wbTE1YkxFT0NiWVVnMVpaZ0YtOXp5UkozZXB2NkJCTXA5bjZ5b1BZbzhlSTFZZ2x6VVVYRE93X3Q1Wl9Sdl9DZ1FrZkFoQVYwN3JCb2NQTVZVMVR2UzlNajNUX3RWVzBBa2ltQzFiOEtXU1lOSG5OZEhMc0Q0Sms1N0JWa0thMDE4V1hTNXpqVlBDYWxzRnE1NkVUT182alpmMUdjZXRkbHl4enh5R1BrWDdXWjJyQjh2bjJMRzlN?oc=5",
+          "whatChanged": "Omantel-led consortium to build $1.5 billion AI data center designed for Nvidia chips Reuters",
           "whyItMatters": "Infrastructure choices are becoming strategy choices: they decide which regulated AI workloads can actually run.",
           "readThrough": "Review which AI workloads are blocked by residency, latency, procurement, or third-party-risk constraints.",
           "freshness": "fresh",
           "source_type": "company",
           "sourceGrade": "B",
-          "newsQuality": 89,
+          "newsQuality": 90,
           "desk": "Compute & Infrastructure",
           "evidenceStrength": "High",
           "gccRelevance": "Direct",
           "actionability": "Immediate"
         },
         {
-          "id": "signal-010",
+          "id": "signal-003",
+          "date": "Tue, 08 Dec 2026 11:47:00 GMT",
+          "title": "GITEX 2026: du unveils \"du Data Centres\" as a trusted sub-brand supporting the foundation for UAE’s AI ambitions",
+          "region": "GCC",
+          "category": "GCC / Middle East",
+          "tags": [
+            "GCC",
+            "Enterprise Platforms"
+          ],
+          "theme": "gcc-state-capacity",
+          "score": 88,
+          "source": "zawya.com",
+          "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxONktkbjRpNktvVGJqUXpSUnNDWWFJSDhMRHhVLTAtaEl2ZHN3YU9CNWsyRjFob2huWHZzN1hoSGtaZXM0WWZlWlJHQ1VmckVSRTFXdGMwa3NOZFJlRHJteDRUY0llSF9rV2FycXoxb3p5Tmo1OF9jRU9IQXVQMmE5aDlvemJ6aUlweHRxa0ptV3J6d0k0WkpkUUhJSGUxSHBPVjlSZWhwbDVscHlfNGRoZ1VaMzhhajVsbUh3cng3bkJ0UVFpTUFLTk5zMjZmUXExZ29RV2NvRXJ3SmxSVXNKazRkUjFZMHZ6dWh2bVR4RUg5TlVGRWhYcmdaaUdrRmM?oc=5",
+          "whatChanged": "GITEX 2026: du unveils \"du Data Centres\" as a trusted sub-brand supporting the foundation for UAE’s AI ambitions Zawya",
+          "whyItMatters": "Public-sector AI programs are turning national ambition into procurement, infrastructure, and delivery pressure.",
+          "readThrough": "Track which announcements become funded platforms, procurement vehicles, and cross-agency operating capacity.",
+          "freshness": "fresh",
+          "source_type": "company",
+          "sourceGrade": "B",
+          "newsQuality": 93,
+          "desk": "GCC Institutions",
+          "evidenceStrength": "High",
+          "gccRelevance": "Direct",
+          "actionability": "Immediate"
+        },
+        {
+          "id": "signal-011",
           "date": "Fri, 24 Jul 2026 03:29:27 GMT",
           "title": "No, AI does not have 'free will'",
           "region": "GCC",
@@ -624,34 +601,7 @@ window.GAGANAI_RADAR = {
           "actionability": "Near-term"
         },
         {
-          "id": "signal-004",
-          "date": "Wed, 09 Dec 2026 06:46:24 GMT",
-          "title": "AI moving beyond human comprehension, G42 chief warns",
-          "region": "GCC",
-          "category": "Enterprise Memory",
-          "tags": [
-            "GCC",
-            "Consulting",
-            "Enterprise Platforms"
-          ],
-          "theme": "gcc-state-capacity",
-          "score": 86,
-          "source": "thenationalnews.com",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQNEpKd1JHMUU2VXczSmFfdW92ZjdDMjh3REYwZVQ5MnM2NDZrZm1qWWFQVENvbHE0TmtTWV9Yd0NfZzV2M2FVSDZic280NFNHTWlzOUtqRDhiUzRERmVjdkZHX19aa195SDFxN2VjaEhnOGdrUWZ0MGlGU0NCWFVUVEdibmIzTEpTZV9vWkNoYzBDNmtBdVNyeUhzTGhvdHQ5c1RGTlpycEM4dVJFLVRpWUJTZXQ1UzBXWHJnZA?oc=5",
-          "whatChanged": "AI moving beyond human comprehension, G42 chief warns www.thenationalnews.com",
-          "whyItMatters": "Consulting signals matter when they show how large enterprises are packaging AI into operating-model change, controls, and sector-specific transformation programs.",
-          "readThrough": "Separate generic AI messaging from repeatable delivery patterns that regulated institutions could actually adopt this year.",
-          "freshness": "fresh",
-          "source_type": "company",
-          "sourceGrade": "B",
-          "newsQuality": 89,
-          "desk": "Enterprise Strategy",
-          "evidenceStrength": "High",
-          "gccRelevance": "Direct",
-          "actionability": "Immediate"
-        },
-        {
-          "id": "signal-011",
+          "id": "signal-012",
           "date": "Fri, 24 Jul 2026 15:27:05 GMT",
           "title": "The Quiet Transformation of Risk Management Through AI",
           "region": "Global",
@@ -677,6 +627,33 @@ window.GAGANAI_RADAR = {
           "evidenceStrength": "Medium",
           "gccRelevance": "High read-through",
           "actionability": "Near-term"
+        },
+        {
+          "id": "signal-004",
+          "date": "Thu, 10 Dec 2026 10:40:15 GMT",
+          "title": "Meta launches Muse personal AI agent in the UAE",
+          "region": "GCC",
+          "category": "Agent Execution",
+          "tags": [
+            "GCC",
+            "Agents",
+            "Enterprise Platforms"
+          ],
+          "theme": "gcc-state-capacity",
+          "score": 78,
+          "source": "thenationalnews.com",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMEk5VDh5aF9SVlBuWjVaSXF5am4tbGdINEQ1MEdVNjd4WWpMNW1KZW55VU1CWm9IU0NBdVpKb3BnZjNGZGlVcGhZc0dCd0hqUlBZd1ZuMnVPYWo2RXFCWXBiRm1lbW9ab25oS0pCOGNMV0V2T1pUWVBINVFVc2dXZU82YjUxRU91T1hadmplYU14d0Fuc1JLdnMwUi1kdW9qdWF2Q3NMOFc0ZUlHVHc?oc=5",
+          "whatChanged": "Meta launches Muse personal AI agent in the UAE The National",
+          "whyItMatters": "The model layer is only one part of the story; advantage is moving toward context, control, evaluation, and distribution.",
+          "readThrough": "Test the signal against your own workflows: does it change cost, control, speed, or decision quality?",
+          "freshness": "fresh",
+          "source_type": "company",
+          "sourceGrade": "B",
+          "newsQuality": 99,
+          "desk": "Agentic Systems",
+          "evidenceStrength": "High",
+          "gccRelevance": "Direct",
+          "actionability": "Immediate"
         }
       ]
     },
@@ -685,7 +662,7 @@ window.GAGANAI_RADAR = {
       "description": "Still-important signals worth carrying until something stronger displaces them. This keeps the radar honest on thin-news days.",
       "signals": [
         {
-          "id": "signal-010",
+          "id": "signal-011",
           "date": "Fri, 24 Jul 2026 03:29:27 GMT",
           "title": "No, AI does not have 'free will'",
           "region": "GCC",
@@ -711,7 +688,7 @@ window.GAGANAI_RADAR = {
           "actionability": "Near-term"
         },
         {
-          "id": "signal-011",
+          "id": "signal-012",
           "date": "Fri, 24 Jul 2026 15:27:05 GMT",
           "title": "The Quiet Transformation of Risk Management Through AI",
           "region": "Global",
@@ -736,32 +713,6 @@ window.GAGANAI_RADAR = {
           "desk": "Banking AI",
           "evidenceStrength": "Medium",
           "gccRelevance": "High read-through",
-          "actionability": "Near-term"
-        },
-        {
-          "id": "signal-012",
-          "date": "Thu, 23 Jul 2026 10:48:59 GMT",
-          "title": "Amazon Cuts AGI Jobs While Pouring $200 Billion Into AI Infrastructure",
-          "region": "Global",
-          "category": "Enterprise Memory",
-          "tags": [
-            "Global",
-            "Enterprise Platforms"
-          ],
-          "theme": "workflow-economics",
-          "score": 84,
-          "source": "techtimes.com",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxONEVsS2tDMmd3bTBocVZTUUd2bnA2Y1JJM0xFSXhOaWpYYXAtQ0FJT2pSN3F0RE9vNW5mbkQ3ZUJ3MDNPeWEwZFp2b29INkhZUFI0X0RCT1p4ald4RkpYSG50VXVDS1lGY1dnSTZ0YkFLZXVVOHhuUDVVMGp2UFNSVDZrMTI1LVVDejNJeGloSXJUanNkSXRiclFiS1BnTzkxU2J1NEh2VmZQUHUxTFZjZUZyWjUtaEhYTm5R?oc=5",
-          "whatChanged": "Amazon Cuts AGI Jobs While Pouring $200 Billion Into AI Infrastructure Tech Times",
-          "whyItMatters": "The labor signal is shifting from headline layoffs to which functions are being redesigned and which control-heavy roles are being funded.",
-          "readThrough": "Track which roles are disappearing, which AI control or deployment roles are opening, and whether your workforce plan matches that shift.",
-          "freshness": "carry-forward",
-          "source_type": "company",
-          "sourceGrade": "B",
-          "newsQuality": 82,
-          "desk": "Workforce Faultline",
-          "evidenceStrength": "Medium",
-          "gccRelevance": "Context",
           "actionability": "Near-term"
         }
       ]
@@ -797,8 +748,8 @@ window.GAGANAI_RADAR = {
     },
     {
       "id": "signal-002",
-      "date": "Mon, 07 Dec 2026 08:01:00 GMT",
-      "title": "Rapyder Opens Dubai Office to Expand Cloud and AI Services Across the UAE and Saudi Arabia",
+      "date": "Mon, 14 Dec 2026 06:47:39 GMT",
+      "title": "Omantel-led consortium to build $1.5 billion AI data center designed for Nvidia chips",
       "region": "GCC",
       "category": "Compute & Chips",
       "tags": [
@@ -808,15 +759,15 @@ window.GAGANAI_RADAR = {
       ],
       "theme": "governed-autonomy",
       "score": 92,
-      "source": "zawya.com",
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQVHlUWWtPdXFYU2t1WWotYjQ5VlA3amlaUVE0bHBNUy0xZzBXSXA0Y21DT1pibnB3UVNtMnRJQnZoWTBlcWI2Wm5felF3RnRqWldMQmRXQkxpUzliTmd1WlZORlVCNlVHQzF3dmFxM3ZuVzhCeVpHbEhuN0ptMWtmQ2pRcGN6TWNtNG12RnYwRHhOMjJHVTY3TXhOX1NXb2tNQ0o5V3ZZTXpjS1BlVm1DTGpRemp0QndBNzN1R2o3d0xtOUJxS29KTktmTTZIZUNLdFBKRURKbFlkX3BMWlU5VWNCTGoyNmtId1lsSFJR?oc=5",
-      "whatChanged": "Rapyder Opens Dubai Office to Expand Cloud and AI Services Across the UAE and Saudi Arabia Zawya",
+      "source": "reuters.com",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNdEQ4djFZaG1wbTE1YkxFT0NiWVVnMVpaZ0YtOXp5UkozZXB2NkJCTXA5bjZ5b1BZbzhlSTFZZ2x6VVVYRE93X3Q1Wl9Sdl9DZ1FrZkFoQVYwN3JCb2NQTVZVMVR2UzlNajNUX3RWVzBBa2ltQzFiOEtXU1lOSG5OZEhMc0Q0Sms1N0JWa0thMDE4V1hTNXpqVlBDYWxzRnE1NkVUT182alpmMUdjZXRkbHl4enh5R1BrWDdXWjJyQjh2bjJMRzlN?oc=5",
+      "whatChanged": "Omantel-led consortium to build $1.5 billion AI data center designed for Nvidia chips Reuters",
       "whyItMatters": "Infrastructure choices are becoming strategy choices: they decide which regulated AI workloads can actually run.",
       "readThrough": "Review which AI workloads are blocked by residency, latency, procurement, or third-party-risk constraints.",
       "freshness": "fresh",
       "source_type": "company",
       "sourceGrade": "B",
-      "newsQuality": 89,
+      "newsQuality": 90,
       "desk": "Compute & Infrastructure",
       "evidenceStrength": "High",
       "gccRelevance": "Direct",
@@ -824,54 +775,53 @@ window.GAGANAI_RADAR = {
     },
     {
       "id": "signal-003",
-      "date": "Mon, 07 Dec 2026 08:45:00 GMT",
-      "title": "Rapyder Opens Dubai Office to Expand Cloud and AI Services Across the UAE and Saudi Arabia",
+      "date": "Tue, 08 Dec 2026 11:47:00 GMT",
+      "title": "GITEX 2026: du unveils \"du Data Centres\" as a trusted sub-brand supporting the foundation for UAE’s AI ambitions",
       "region": "GCC",
-      "category": "Compute & Chips",
+      "category": "GCC / Middle East",
       "tags": [
         "GCC",
-        "Compute",
         "Enterprise Platforms"
       ],
-      "theme": "governed-autonomy",
-      "score": 92,
-      "source": "businesspost.ng",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNQkNCdm51RktZS1ZXMld1RFV5c0w0SWhBclRrWG0xMnA3c2VlOGdfa1FhbFBBYzRIWFVSU0xmYklhR3ZEQWFwUUdTN3hhUmNNbURFVjhWZW5PSzdKcGN4Y1hOcWs0NXdvdjVhUElqY3JLUkFzcW9WM3c3Z0NNck1fSld1X1ZINXdic25WeXBFNUV3ZmlCb0Q1clhTN2pOWUFLQW9Ma2oyY2NQRU9JT3JTb1ZxWndNWk9lNFptR2xXaXhLTDFwei1SbWZR?oc=5",
-      "whatChanged": "Rapyder Opens Dubai Office to Expand Cloud and AI Services Across the UAE and Saudi Arabia Business Post Nigeria",
-      "whyItMatters": "Infrastructure choices are becoming strategy choices: they decide which regulated AI workloads can actually run.",
-      "readThrough": "Review which AI workloads are blocked by residency, latency, procurement, or third-party-risk constraints.",
+      "theme": "gcc-state-capacity",
+      "score": 88,
+      "source": "zawya.com",
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxONktkbjRpNktvVGJqUXpSUnNDWWFJSDhMRHhVLTAtaEl2ZHN3YU9CNWsyRjFob2huWHZzN1hoSGtaZXM0WWZlWlJHQ1VmckVSRTFXdGMwa3NOZFJlRHJteDRUY0llSF9rV2FycXoxb3p5Tmo1OF9jRU9IQXVQMmE5aDlvemJ6aUlweHRxa0ptV3J6d0k0WkpkUUhJSGUxSHBPVjlSZWhwbDVscHlfNGRoZ1VaMzhhajVsbUh3cng3bkJ0UVFpTUFLTk5zMjZmUXExZ29RV2NvRXJ3SmxSVXNKazRkUjFZMHZ6dWh2bVR4RUg5TlVGRWhYcmdaaUdrRmM?oc=5",
+      "whatChanged": "GITEX 2026: du unveils \"du Data Centres\" as a trusted sub-brand supporting the foundation for UAE’s AI ambitions Zawya",
+      "whyItMatters": "Public-sector AI programs are turning national ambition into procurement, infrastructure, and delivery pressure.",
+      "readThrough": "Track which announcements become funded platforms, procurement vehicles, and cross-agency operating capacity.",
       "freshness": "fresh",
       "source_type": "company",
       "sourceGrade": "B",
-      "newsQuality": 82,
-      "desk": "Compute & Infrastructure",
+      "newsQuality": 93,
+      "desk": "GCC Institutions",
       "evidenceStrength": "High",
       "gccRelevance": "Direct",
       "actionability": "Immediate"
     },
     {
       "id": "signal-004",
-      "date": "Wed, 09 Dec 2026 06:46:24 GMT",
-      "title": "AI moving beyond human comprehension, G42 chief warns",
+      "date": "Thu, 10 Dec 2026 10:40:15 GMT",
+      "title": "Meta launches Muse personal AI agent in the UAE",
       "region": "GCC",
-      "category": "Enterprise Memory",
+      "category": "Agent Execution",
       "tags": [
         "GCC",
-        "Consulting",
+        "Agents",
         "Enterprise Platforms"
       ],
       "theme": "gcc-state-capacity",
-      "score": 86,
+      "score": 78,
       "source": "thenationalnews.com",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQNEpKd1JHMUU2VXczSmFfdW92ZjdDMjh3REYwZVQ5MnM2NDZrZm1qWWFQVENvbHE0TmtTWV9Yd0NfZzV2M2FVSDZic280NFNHTWlzOUtqRDhiUzRERmVjdkZHX19aa195SDFxN2VjaEhnOGdrUWZ0MGlGU0NCWFVUVEdibmIzTEpTZV9vWkNoYzBDNmtBdVNyeUhzTGhvdHQ5c1RGTlpycEM4dVJFLVRpWUJTZXQ1UzBXWHJnZA?oc=5",
-      "whatChanged": "AI moving beyond human comprehension, G42 chief warns www.thenationalnews.com",
-      "whyItMatters": "Consulting signals matter when they show how large enterprises are packaging AI into operating-model change, controls, and sector-specific transformation programs.",
-      "readThrough": "Separate generic AI messaging from repeatable delivery patterns that regulated institutions could actually adopt this year.",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMEk5VDh5aF9SVlBuWjVaSXF5am4tbGdINEQ1MEdVNjd4WWpMNW1KZW55VU1CWm9IU0NBdVpKb3BnZjNGZGlVcGhZc0dCd0hqUlBZd1ZuMnVPYWo2RXFCWXBiRm1lbW9ab25oS0pCOGNMV0V2T1pUWVBINVFVc2dXZU82YjUxRU91T1hadmplYU14d0Fuc1JLdnMwUi1kdW9qdWF2Q3NMOFc0ZUlHVHc?oc=5",
+      "whatChanged": "Meta launches Muse personal AI agent in the UAE The National",
+      "whyItMatters": "The model layer is only one part of the story; advantage is moving toward context, control, evaluation, and distribution.",
+      "readThrough": "Test the signal against your own workflows: does it change cost, control, speed, or decision quality?",
       "freshness": "fresh",
       "source_type": "company",
       "sourceGrade": "B",
-      "newsQuality": 89,
-      "desk": "Enterprise Strategy",
+      "newsQuality": 99,
+      "desk": "Agentic Systems",
       "evidenceStrength": "High",
       "gccRelevance": "Direct",
       "actionability": "Immediate"
@@ -905,8 +855,8 @@ window.GAGANAI_RADAR = {
     },
     {
       "id": "signal-006",
-      "date": "Tue, 08 Dec 2026 16:00:00 GMT",
-      "title": "Nori launches an AI agent to help families manage their everyday lives",
+      "date": "Fri, 11 Dec 2026 07:41:20 GMT",
+      "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
       "region": "Global",
       "category": "Agent Execution",
       "tags": [
@@ -917,8 +867,8 @@ window.GAGANAI_RADAR = {
       "theme": "workflow-economics",
       "score": 74,
       "source": "techcrunch.com",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSGE2SzlFMmRwTjMxaUNMcW1iSXhSUF9YUnZ3V0hPOEs0NW54aWtZUWk2QTlraHE5c056QU5BZWJ6ZGN4SGtWZzltT01iMU00MnVOck1JSnF0RWJrRllYeU5EM3FfRnE4dGhUWHJXXzZVQUwtUWV4dllWVDVFeE4zdWo5Ny1Bd2RBMk14TVNrZWRCcEtZLU9WVWRyOFVIN2VWblpfYVF4Z0Q?oc=5",
-      "whatChanged": "Nori launches an AI agent to help families manage their everyday lives TechCrunch",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRGZfeFdJOW5GS0JsNFZ0SFZWLUJrUVdQTkhVNUVmem1tN0NZQXZDTXlsc1JFVFpKdGs4VzN4d0M5ZUZ4YkEwSERzR2ZMRUIxZWpvS1IxbFRGbnRRRWNwSUN6SHZqVEg1a1RkYkdJTzdQX0lycDhGeXZiRGhqV3RmejgwME1xUTZiOWtmd0lRNGRlNTJTV3hEMXl5Q0Y0SkVlSGc?oc=5",
+      "whatChanged": "AI agent Instinct rolls out its own app ahead of WhatsApp removal TechCrunch",
       "whyItMatters": "The model layer is only one part of the story; advantage is moving toward context, control, evaluation, and distribution.",
       "readThrough": "Test the signal against your own workflows: does it change cost, control, speed, or decision quality?",
       "freshness": "fresh",
@@ -926,7 +876,7 @@ window.GAGANAI_RADAR = {
       "sourceGrade": "B",
       "newsQuality": 92,
       "desk": "Agentic Systems",
-      "evidenceStrength": "High",
+      "evidenceStrength": "Medium",
       "gccRelevance": "Context",
       "actionability": "Immediate"
     },
@@ -959,6 +909,33 @@ window.GAGANAI_RADAR = {
     },
     {
       "id": "signal-008",
+      "date": "Mon, 14 Dec 2026 15:15:36 GMT",
+      "title": "AI-Driven Exploits, Agent Config Poisoning, and Unemployment System Outages Test Enterprise Defenses + Video",
+      "region": "Global",
+      "category": "Agent Execution",
+      "tags": [
+        "Global",
+        "Agents",
+        "Enterprise Platforms"
+      ],
+      "theme": "workflow-economics",
+      "score": 74,
+      "source": "t.co",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBqemlmV21GMEQydG5KZndrU3hYcUVuZUEtQlMwM1prckVpbDQ0VXdGSV9ZTl9faV9UQ1k4?oc=5",
+      "whatChanged": "AI-Driven Exploits, Agent Config Poisoning, and Unemployment System Outages Test Enterprise Defenses + Video Howl.Link",
+      "whyItMatters": "The model layer is only one part of the story; advantage is moving toward context, control, evaluation, and distribution.",
+      "readThrough": "Test the signal against your own workflows: does it change cost, control, speed, or decision quality?",
+      "freshness": "fresh",
+      "source_type": "company",
+      "sourceGrade": "B",
+      "newsQuality": 82,
+      "desk": "Agentic Systems",
+      "evidenceStrength": "Medium",
+      "gccRelevance": "Context",
+      "actionability": "Immediate"
+    },
+    {
+      "id": "signal-009",
       "date": "Wed, 09 Dec 2026 14:30:02 GMT",
       "title": "Google looks to close AI agent gap with Gemini ‘minis’ virtual co-workers",
       "region": "Global",
@@ -985,34 +962,34 @@ window.GAGANAI_RADAR = {
       "actionability": "Immediate"
     },
     {
-      "id": "signal-009",
-      "date": "Mon, 07 Dec 2026 13:29:27 GMT",
-      "title": "Regulators Take Closer Look at Banks’ Agentic AI Policies",
+      "id": "signal-010",
+      "date": "Thu, 10 Dec 2026 15:54:57 GMT",
+      "title": "Google opens Gemini platform to OpenAI, anthropic models in enterprise AI drive",
       "region": "Global",
-      "category": "Agent Execution",
+      "category": "Model Intelligence",
       "tags": [
         "Global",
-        "Agents",
+        "Models",
         "Enterprise Platforms"
       ],
-      "theme": "workflow-economics",
-      "score": 74,
-      "source": "pymnts.com",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNeW0xMVc2ZGxuSmVnUEItUVNnY0NpSWpwNURDbE5zb1FqdlRERmFyWlExTTIxeXcyejlUVU0tWTJxaldaUFpTSDZrZkh0aHBHOEE0c3hQbDAxTTR4N2k5UVFRejM5WllaVGFrV0JtSjQxQlljcGJFWGVoZ1oyV3ZvekZHcVhpNmZ5X1JLLWtHUGwyVHh5a3E3bVBOYXFBLXhvX05qVVFGZW1MVWc?oc=5",
-      "whatChanged": "Regulators Take Closer Look at Banks’ Agentic AI Policies PYMNTS.com",
-      "whyItMatters": "The model layer is only one part of the story; advantage is moving toward context, control, evaluation, and distribution.",
-      "readThrough": "Test the signal against your own workflows: does it change cost, control, speed, or decision quality?",
+      "theme": "control-plane",
+      "score": 72,
+      "source": "businessamlive.com",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZWl6eldkU3F3UlEyOWQ5bU80U3pwSE5fUk9rREpaOTBqOHF3TlJ1OHc1cXJTM1NQbkl5NVZLbUhRUUJQWTVEYUZBZlNiUzFyci1SRWpSUG1XbGZIZ3k4WndpWHJnakROWHVvdm9vakE1VzhWc29YR0YwY1NrZFA3OHhrMFIxekU2SFRSZ0RqcmRwbV9tejZ3WUxPYnM4Rl8tdFVVbjNHanRQZw?oc=5",
+      "whatChanged": "Google opens Gemini platform to OpenAI, anthropic models in enterprise AI drive Businessamlive",
+      "whyItMatters": "Model velocity matters most when it changes cost, capability, deployment architecture, or vendor leverage.",
+      "readThrough": "Evaluate whether the update changes a real workflow, not only benchmark posture.",
       "freshness": "fresh",
       "source_type": "company",
       "sourceGrade": "B",
-      "newsQuality": 82,
-      "desk": "Agentic Systems",
-      "evidenceStrength": "Medium",
+      "newsQuality": 90,
+      "desk": "Frontier Models",
+      "evidenceStrength": "High",
       "gccRelevance": "Context",
       "actionability": "Immediate"
     },
     {
-      "id": "signal-010",
+      "id": "signal-011",
       "date": "Fri, 24 Jul 2026 03:29:27 GMT",
       "title": "No, AI does not have 'free will'",
       "region": "GCC",
@@ -1038,7 +1015,7 @@ window.GAGANAI_RADAR = {
       "actionability": "Near-term"
     },
     {
-      "id": "signal-011",
+      "id": "signal-012",
       "date": "Fri, 24 Jul 2026 15:27:05 GMT",
       "title": "The Quiet Transformation of Risk Management Through AI",
       "region": "Global",
@@ -1063,32 +1040,6 @@ window.GAGANAI_RADAR = {
       "desk": "Banking AI",
       "evidenceStrength": "Medium",
       "gccRelevance": "High read-through",
-      "actionability": "Near-term"
-    },
-    {
-      "id": "signal-012",
-      "date": "Thu, 23 Jul 2026 10:48:59 GMT",
-      "title": "Amazon Cuts AGI Jobs While Pouring $200 Billion Into AI Infrastructure",
-      "region": "Global",
-      "category": "Enterprise Memory",
-      "tags": [
-        "Global",
-        "Enterprise Platforms"
-      ],
-      "theme": "workflow-economics",
-      "score": 84,
-      "source": "techtimes.com",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxONEVsS2tDMmd3bTBocVZTUUd2bnA2Y1JJM0xFSXhOaWpYYXAtQ0FJT2pSN3F0RE9vNW5mbkQ3ZUJ3MDNPeWEwZFp2b29INkhZUFI0X0RCT1p4ald4RkpYSG50VXVDS1lGY1dnSTZ0YkFLZXVVOHhuUDVVMGp2UFNSVDZrMTI1LVVDejNJeGloSXJUanNkSXRiclFiS1BnTzkxU2J1NEh2VmZQUHUxTFZjZUZyWjUtaEhYTm5R?oc=5",
-      "whatChanged": "Amazon Cuts AGI Jobs While Pouring $200 Billion Into AI Infrastructure Tech Times",
-      "whyItMatters": "The labor signal is shifting from headline layoffs to which functions are being redesigned and which control-heavy roles are being funded.",
-      "readThrough": "Track which roles are disappearing, which AI control or deployment roles are opening, and whether your workforce plan matches that shift.",
-      "freshness": "carry-forward",
-      "source_type": "company",
-      "sourceGrade": "B",
-      "newsQuality": 82,
-      "desk": "Workforce Faultline",
-      "evidenceStrength": "Medium",
-      "gccRelevance": "Context",
       "actionability": "Near-term"
     }
   ]

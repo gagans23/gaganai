@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-13",
+  "generated": "2026-12-14",
   "stats": {
-    "articles": 441,
+    "articles": 445,
     "entities": 49,
     "edges": 96
   },
@@ -9,12 +9,12 @@
     {
       "id": 5,
       "label": "Agents & Applications",
-      "count": 347
+      "count": 349
     },
     {
       "id": 4,
       "label": "Models & Intelligence",
-      "count": 32
+      "count": 33
     },
     {
       "id": 3,
@@ -24,7 +24,7 @@
     {
       "id": 2,
       "label": "Silicon & Networks",
-      "count": 5
+      "count": 6
     },
     {
       "id": 1,
@@ -35,7 +35,7 @@
   "themes": [
     {
       "id": "workflow-economics",
-      "count": 183
+      "count": 185
     },
     {
       "id": "gcc-state-capacity",
@@ -43,7 +43,7 @@
     },
     {
       "id": "governed-autonomy",
-      "count": 40
+      "count": 41
     },
     {
       "id": "banking-execution",
@@ -51,7 +51,7 @@
     },
     {
       "id": "control-plane",
-      "count": 29
+      "count": 30
     },
     {
       "id": "responsible-ai",
@@ -62,8 +62,8 @@
     {
       "id": "Agents",
       "type": "concept",
-      "count": 271,
-      "score": 20551,
+      "count": 273,
+      "score": 20699,
       "layer": 5,
       "themes": [
         "workflow-economics",
@@ -78,8 +78,8 @@
     {
       "id": "OpenAI",
       "type": "lab",
-      "count": 60,
-      "score": 4638,
+      "count": 61,
+      "score": 4710,
       "layer": 5,
       "themes": [
         "workflow-economics",
@@ -108,8 +108,8 @@
     {
       "id": "Google",
       "type": "bigtech",
-      "count": 35,
-      "score": 2772,
+      "count": 36,
+      "score": 2844,
       "layer": 4,
       "themes": [
         "workflow-economics",
@@ -123,8 +123,8 @@
     {
       "id": "Anthropic",
       "type": "lab",
-      "count": 34,
-      "score": 2649,
+      "count": 35,
+      "score": 2721,
       "layer": 5,
       "themes": [
         "workflow-economics",
@@ -185,8 +185,8 @@
     {
       "id": "Nvidia",
       "type": "chip",
-      "count": 16,
-      "score": 1262,
+      "count": 17,
+      "score": 1354,
       "layer": 5,
       "themes": [
         "workflow-economics",
@@ -199,8 +199,8 @@
     {
       "id": "Gemini",
       "type": "model",
-      "count": 16,
-      "score": 1176,
+      "count": 17,
+      "score": 1248,
       "layer": 4,
       "themes": [
         "control-plane",
@@ -717,24 +717,24 @@
       "weight": 26
     },
     {
+      "source": "Anthropic",
+      "target": "OpenAI",
+      "weight": 16
+    },
+    {
       "source": "Agents",
       "target": "Google",
       "weight": 16
     },
     {
-      "source": "Anthropic",
-      "target": "OpenAI",
-      "weight": 15
+      "source": "Gemini",
+      "target": "Google",
+      "weight": 14
     },
     {
       "source": "Agents",
       "target": "Microsoft",
       "weight": 14
-    },
-    {
-      "source": "Gemini",
-      "target": "Google",
-      "weight": 13
     },
     {
       "source": "Agents",
@@ -767,6 +767,16 @@
       "weight": 8
     },
     {
+      "source": "Anthropic",
+      "target": "Google",
+      "weight": 8
+    },
+    {
+      "source": "Google",
+      "target": "OpenAI",
+      "weight": 8
+    },
+    {
       "source": "Agents",
       "target": "United Kingdom",
       "weight": 7
@@ -778,16 +788,6 @@
     },
     {
       "source": "Microsoft",
-      "target": "OpenAI",
-      "weight": 7
-    },
-    {
-      "source": "Anthropic",
-      "target": "Google",
-      "weight": 7
-    },
-    {
-      "source": "Google",
       "target": "OpenAI",
       "weight": 7
     },
@@ -832,6 +832,11 @@
       "weight": 3
     },
     {
+      "source": "Gemini",
+      "target": "OpenAI",
+      "weight": 3
+    },
+    {
       "source": "Microsoft",
       "target": "Nvidia",
       "weight": 3
@@ -857,8 +862,8 @@
       "weight": 2
     },
     {
-      "source": "Gemini",
-      "target": "OpenAI",
+      "source": "Anthropic",
+      "target": "Gemini",
       "weight": 2
     },
     {
@@ -934,11 +939,6 @@
     {
       "source": "Mubadala",
       "target": "UAE",
-      "weight": 1
-    },
-    {
-      "source": "Anthropic",
-      "target": "Gemini",
       "weight": 1
     },
     {
