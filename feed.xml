@@ -6,76 +6,34 @@
     <atom:link href="https://gagansachdeva.com/feed.xml" rel="self" type="application/rss+xml" />
     <description>A daily front page of verified AI and agentic-systems news with the read-through for leaders: banking, governance, GCC, compute and enterprise strategy.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 14 Dec 2026 06:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 06:00:00 GMT</lastBuildDate>
     <item>
-      <title>Edition December 14, 2026: GITEX 2026: du unveils &quot;du Data Centres&quot; as a trusted sub-brand supporting the foundation for UAE’s AI ambitions</title>
-      <link>https://gagansachdeva.com/radar/2026-12-14.html</link>
-      <guid isPermaLink="true">https://gagansachdeva.com/radar/2026-12-14.html</guid>
-      <pubDate>Mon, 14 Dec 2026 06:00:00 GMT</pubDate>
-      <description>GITEX 2026: du unveils &quot;du Data Centres&quot; as a trusted sub-brand supporting the foundation for UAE’s AI ambitions Zawya Why it matters: Public-sector AI programs are turning national ambition into procurement, infrastructure, and delivery pressure.</description>
+      <title>Edition December 15, 2026: Google releases new Gemini agent, major Gemini Live upgrade</title>
+      <link>https://gagansachdeva.com/radar/2026-12-15.html</link>
+      <guid isPermaLink="true">https://gagansachdeva.com/radar/2026-12-15.html</guid>
+      <pubDate>Tue, 15 Dec 2026 06:00:00 GMT</pubDate>
+      <description>Google releases new Gemini agent, major Gemini Live upgrade SiliconANGLE Why it matters: The model layer is only one part of the story; advantage is moving toward context, control, evaluation, and distribution.</description>
     </item>
     <item>
-      <title>Google Cloud expands Gemini AI agent for businesses, adds OpenAI and Anthropic models</title>
-      <link>https://news.google.com/rss/articles/CBMi0gFBVV95cUxOb1kxdXhGTUlPZ2prSjJxZEh0UkNsbklTZThrWmJROXAxSzZQWkFvN1BCOHIwN0RMdWttaVBIdXNVdjJxeFlDVVpYNTFOUWpPa0UyZmFsWDV1VS12RGphV2Z5SnZ4WkZBbnllT2lkeEFzeVB0Qkw4Und1WTBrZ2ZwSW9yWjFsbkFJdXg3eGEtSkJCVmRyNmZEeUlZeVhYd3BSSFFDOWZHakEtaEI2WUJwajk5UHVPR2JNUUZlR1ZpTnMxbEdpbldXbWF5LUw1VHZaYmc?oc=5</link>
-      <guid isPermaLink="false">https://news.google.com/rss/articles/CBMi0gFBVV95cUxOb1kxdXhGTUlPZ2prSjJxZEh0UkNsbklTZThrWmJROXAxSzZQWkFvN1BCOHIwN0RMdWttaVBIdXNVdjJxeFlDVVpYNTFOUWpPa0UyZmFsWDV1VS12RGphV2Z5SnZ4WkZBbnllT2lkeEFzeVB0Qkw4Und1WTBrZ2ZwSW9yWjFsbkFJdXg3eGEtSkJCVmRyNmZEeUlZeVhYd3BSSFFDOWZHakEtaEI2WUJwajk5UHVPR2JNUUZlR1ZpTnMxbEdpbldXbWF5LUw1VHZaYmc?oc=5</guid>
-      <pubDate>Mon, 14 Dec 2026 17:06:40 GMT</pubDate>
-      <description>Google Cloud expands Gemini AI agent for businesses, adds OpenAI and Anthropic models Ahram Online Why it matters: The model layer is only one part of the story; advantage is moving toward context, control, evaluation, and distribution.</description>
+      <title>AI agents are running into a busywork problem</title>
+      <link>https://news.google.com/rss/articles/CBMihwFBVV95cUxNUDRDMmUxUGJON0hWdDl3Q2ptYU9ZNzdqVE53a0JuNHhKTkNxSTIwVG5XSUtmUWZWR1BsUDVic1NUYUJKdk4xZlFjR3ZoZmhRaUlLNTVOSmlNM3pUbTFYOTVOZU5qV2lCSFRVT1pJMVd4RU5GVmZrenAydXQ3R1ZSc1Y3VnQwNmc?oc=5</link>
+      <guid isPermaLink="false">https://news.google.com/rss/articles/CBMihwFBVV95cUxNUDRDMmUxUGJON0hWdDl3Q2ptYU9ZNzdqVE53a0JuNHhKTkNxSTIwVG5XSUtmUWZWR1BsUDVic1NUYUJKdk4xZlFjR3ZoZmhRaUlLNTVOSmlNM3pUbTFYOTVOZU5qV2lCSFRVT1pJMVd4RU5GVmZrenAydXQ3R1ZSc1Y3VnQwNmc?oc=5</guid>
+      <pubDate>Tue, 15 Dec 2026 21:27:14 GMT</pubDate>
+      <description>AI agents are running into a busywork problem TechCrunch Why it matters: The model layer is only one part of the story; advantage is moving toward context, control, evaluation, and distribution.</description>
     </item>
     <item>
-      <title>Google looks to close AI agent gap with Gemini ‘minis’ virtual co-workers</title>
-      <link>https://news.google.com/rss/articles/CBMidEFVX3lxTFB4dFAzRFhpVy0zLWVkTzhSTTZmQTlGMzNva196elhSRFdPX3piYjUxeGlLVDFkSkFhX0F4cFJvZno3YmczazgzWVMtWlN2dGpIM1pNVnI0djBZcTVrUFYzRVBRZWkxbXpmdTlRS2VPZ2lSVnBX0gF6QVVfeXFMTjRUS3FBNUFEbjdxUlNPLVFFeFltNk1fTXg3SFFDUkt3cDZ6XzVqTERFenJfMmhuVFRnNWR0YkVueExuenVrZzRwRlRNRVhJQTB3ODMwRmdUVU5sNUxLMEpkOGMtTFRXTHVCZHhQaHBTMUF5LXpWSHE2Nnc?oc=5</link>
-      <guid isPermaLink="false">https://news.google.com/rss/articles/CBMidEFVX3lxTFB4dFAzRFhpVy0zLWVkTzhSTTZmQTlGMzNva196elhSRFdPX3piYjUxeGlLVDFkSkFhX0F4cFJvZno3YmczazgzWVMtWlN2dGpIM1pNVnI0djBZcTVrUFYzRVBRZWkxbXpmdTlRS2VPZ2lSVnBX0gF6QVVfeXFMTjRUS3FBNUFEbjdxUlNPLVFFeFltNk1fTXg3SFFDUkt3cDZ6XzVqTERFenJfMmhuVFRnNWR0YkVueExuenVrZzRwRlRNRVhJQTB3ODMwRmdUVU5sNUxLMEpkOGMtTFRXTHVCZHhQaHBTMUF5LXpWSHE2Nnc?oc=5</guid>
-      <pubDate>Mon, 14 Dec 2026 17:06:40 GMT</pubDate>
-      <description>Google looks to close AI agent gap with Gemini ‘minis’ virtual co-workers CNBC Why it matters: The model layer is only one part of the story; advantage is moving toward context, control, evaluation, and distribution.</description>
+      <title>When AI Spends Your Money, Who Protects Your Wallet? – OpEd</title>
+      <link>https://news.google.com/rss/articles/CBMimwFBVV95cUxQX3hFMmZtaGFzQy14OHZMQ2k3NFAteE1IdGhKSUN4Y0tla1FhcWJ6S3dNYWNKR3NZcGZmSFIzaDlIbGowOFJSN2RKaTZ0czB3M2EwQzJxZ0xvOHh5Z3JDaU96R3FBbkJxQmprZjdURTNIZHRXcEIwckVCVjRBcnduN29nTDM5SHprVll1aWt2NTE2TDE5eDlZaXhnTQ?oc=5</link>
+      <guid isPermaLink="false">https://news.google.com/rss/articles/CBMimwFBVV95cUxQX3hFMmZtaGFzQy14OHZMQ2k3NFAteE1IdGhKSUN4Y0tla1FhcWJ6S3dNYWNKR3NZcGZmSFIzaDlIbGowOFJSN2RKaTZ0czB3M2EwQzJxZ0xvOHh5Z3JDaU96R3FBbkJxQmprZjdURTNIZHRXcEIwckVCVjRBcnduN29nTDM5SHprVll1aWt2NTE2TDE5eDlZaXhnTQ?oc=5</guid>
+      <pubDate>Tue, 15 Dec 2026 21:27:14 GMT</pubDate>
+      <description>When AI Spends Your Money, Who Protects Your Wallet? – OpEd Eurasia Review Why it matters: Consulting signals matter when they show how large enterprises are packaging AI into operating-model change, controls, and sector-specific transformation programs.</description>
     </item>
     <item>
-      <title>Google opens Gemini platform to OpenAI, anthropic models in enterprise AI drive</title>
-      <link>https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZWl6eldkU3F3UlEyOWQ5bU80U3pwSE5fUk9rREpaOTBqOHF3TlJ1OHc1cXJTM1NQbkl5NVZLbUhRUUJQWTVEYUZBZlNiUzFyci1SRWpSUG1XbGZIZ3k4WndpWHJnakROWHVvdm9vakE1VzhWc29YR0YwY1NrZFA3OHhrMFIxekU2SFRSZ0RqcmRwbV9tejZ3WUxPYnM4Rl8tdFVVbjNHanRQZw?oc=5</link>
-      <guid isPermaLink="false">https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZWl6eldkU3F3UlEyOWQ5bU80U3pwSE5fUk9rREpaOTBqOHF3TlJ1OHc1cXJTM1NQbkl5NVZLbUhRUUJQWTVEYUZBZlNiUzFyci1SRWpSUG1XbGZIZ3k4WndpWHJnakROWHVvdm9vakE1VzhWc29YR0YwY1NrZFA3OHhrMFIxekU2SFRSZ0RqcmRwbV9tejZ3WUxPYnM4Rl8tdFVVbjNHanRQZw?oc=5</guid>
-      <pubDate>Mon, 14 Dec 2026 17:06:40 GMT</pubDate>
-      <description>Google opens Gemini platform to OpenAI, anthropic models in enterprise AI drive Businessamlive Why it matters: Model velocity matters most when it changes cost, capability, deployment architecture, or vendor leverage.</description>
-    </item>
-    <item>
-      <title>Meta launches Muse personal AI agent in the UAE</title>
-      <link>https://news.google.com/rss/articles/CBMirgFBVV95cUxOMEk5VDh5aF9SVlBuWjVaSXF5am4tbGdINEQ1MEdVNjd4WWpMNW1KZW55VU1CWm9IU0NBdVpKb3BnZjNGZGlVcGhZc0dCd0hqUlBZd1ZuMnVPYWo2RXFCWXBiRm1lbW9ab25oS0pCOGNMV0V2T1pUWVBINVFVc2dXZU82YjUxRU91T1hadmplYU14d0Fuc1JLdnMwUi1kdW9qdWF2Q3NMOFc0ZUlHVHc?oc=5</link>
-      <guid isPermaLink="false">https://news.google.com/rss/articles/CBMirgFBVV95cUxOMEk5VDh5aF9SVlBuWjVaSXF5am4tbGdINEQ1MEdVNjd4WWpMNW1KZW55VU1CWm9IU0NBdVpKb3BnZjNGZGlVcGhZc0dCd0hqUlBZd1ZuMnVPYWo2RXFCWXBiRm1lbW9ab25oS0pCOGNMV0V2T1pUWVBINVFVc2dXZU82YjUxRU91T1hadmplYU14d0Fuc1JLdnMwUi1kdW9qdWF2Q3NMOFc0ZUlHVHc?oc=5</guid>
-      <pubDate>Mon, 14 Dec 2026 17:06:40 GMT</pubDate>
-      <description>Meta launches Muse personal AI agent in the UAE The National Why it matters: The model layer is only one part of the story; advantage is moving toward context, control, evaluation, and distribution.</description>
-    </item>
-    <item>
-      <title>AI-Driven Exploits, Agent Config Poisoning, and Unemployment System Outages Test Enterprise Defenses + Video</title>
-      <link>https://news.google.com/rss/articles/CBMiO0FVX3lxTFBqemlmV21GMEQydG5KZndrU3hYcUVuZUEtQlMwM1prckVpbDQ0VXdGSV9ZTl9faV9UQ1k4?oc=5</link>
-      <guid isPermaLink="false">https://news.google.com/rss/articles/CBMiO0FVX3lxTFBqemlmV21GMEQydG5KZndrU3hYcUVuZUEtQlMwM1prckVpbDQ0VXdGSV9ZTl9faV9UQ1k4?oc=5</guid>
-      <pubDate>Mon, 14 Dec 2026 17:06:40 GMT</pubDate>
-      <description>AI-Driven Exploits, Agent Config Poisoning, and Unemployment System Outages Test Enterprise Defenses + Video Howl.Link Why it matters: The model layer is only one part of the story; advantage is moving toward context, control, evaluation, and distribution.</description>
-    </item>
-    <item>
-      <title>AI agent Instinct rolls out its own app ahead of WhatsApp removal</title>
-      <link>https://news.google.com/rss/articles/CBMiogFBVV95cUxNRGZfeFdJOW5GS0JsNFZ0SFZWLUJrUVdQTkhVNUVmem1tN0NZQXZDTXlsc1JFVFpKdGs4VzN4d0M5ZUZ4YkEwSERzR2ZMRUIxZWpvS1IxbFRGbnRRRWNwSUN6SHZqVEg1a1RkYkdJTzdQX0lycDhGeXZiRGhqV3RmejgwME1xUTZiOWtmd0lRNGRlNTJTV3hEMXl5Q0Y0SkVlSGc?oc=5</link>
-      <guid isPermaLink="false">https://news.google.com/rss/articles/CBMiogFBVV95cUxNRGZfeFdJOW5GS0JsNFZ0SFZWLUJrUVdQTkhVNUVmem1tN0NZQXZDTXlsc1JFVFpKdGs4VzN4d0M5ZUZ4YkEwSERzR2ZMRUIxZWpvS1IxbFRGbnRRRWNwSUN6SHZqVEg1a1RkYkdJTzdQX0lycDhGeXZiRGhqV3RmejgwME1xUTZiOWtmd0lRNGRlNTJTV3hEMXl5Q0Y0SkVlSGc?oc=5</guid>
-      <pubDate>Mon, 14 Dec 2026 17:06:40 GMT</pubDate>
-      <description>AI agent Instinct rolls out its own app ahead of WhatsApp removal TechCrunch Why it matters: The model layer is only one part of the story; advantage is moving toward context, control, evaluation, and distribution.</description>
-    </item>
-    <item>
-      <title>Anthropic’s Anthropic Duet AI agent for work leaves research preview and drops its waitlist</title>
-      <link>https://news.google.com/rss/articles/CBMiwgFBVV95cUxNRUpicm45Qkg3cnFhWmViU0lGMUg3THhhY1lQY20zUVBjRUNuc0wyTTJEX2ZtQkJraFJfU1ltZy1CU3RZZm1wMjR0X0dndWF4UEw0X0hmOHMwYWtGRVZKNmdYSmdsUmI5X3pRMmpqdXhnSEMzUk5LVFBfSjl1WjBSTzF1angySFBSMms4UER4V2xTeTZ0ZzVvU1BaUEl2cnpkS3ZweXZqQ0p3M2k3Qk5QdzJWS2tIUUdRejhZM05DS2pvZw?oc=5</link>
-      <guid isPermaLink="false">https://news.google.com/rss/articles/CBMiwgFBVV95cUxNRUpicm45Qkg3cnFhWmViU0lGMUg3THhhY1lQY20zUVBjRUNuc0wyTTJEX2ZtQkJraFJfU1ltZy1CU3RZZm1wMjR0X0dndWF4UEw0X0hmOHMwYWtGRVZKNmdYSmdsUmI5X3pRMmpqdXhnSEMzUk5LVFBfSjl1WjBSTzF1angySFBSMms4UER4V2xTeTZ0ZzVvU1BaUEl2cnpkS3ZweXZqQ0p3M2k3Qk5QdzJWS2tIUUdRejhZM05DS2pvZw?oc=5</guid>
-      <pubDate>Mon, 14 Dec 2026 17:06:40 GMT</pubDate>
-      <description>Anthropic’s Anthropic Duet AI agent for work leaves research preview and drops its waitlist SiliconANGLE Why it matters: The model layer is only one part of the story; advantage is moving toward context, control, evaluation, and distribution.</description>
-    </item>
-    <item>
-      <title>Omantel-led consortium to build $1.5 billion AI data center designed for Nvidia chips</title>
-      <link>https://news.google.com/rss/articles/CBMixwFBVV95cUxNdEQ4djFZaG1wbTE1YkxFT0NiWVVnMVpaZ0YtOXp5UkozZXB2NkJCTXA5bjZ5b1BZbzhlSTFZZ2x6VVVYRE93X3Q1Wl9Sdl9DZ1FrZkFoQVYwN3JCb2NQTVZVMVR2UzlNajNUX3RWVzBBa2ltQzFiOEtXU1lOSG5OZEhMc0Q0Sms1N0JWa0thMDE4V1hTNXpqVlBDYWxzRnE1NkVUT182alpmMUdjZXRkbHl4enh5R1BrWDdXWjJyQjh2bjJMRzlN?oc=5</link>
-      <guid isPermaLink="false">https://news.google.com/rss/articles/CBMixwFBVV95cUxNdEQ4djFZaG1wbTE1YkxFT0NiWVVnMVpaZ0YtOXp5UkozZXB2NkJCTXA5bjZ5b1BZbzhlSTFZZ2x6VVVYRE93X3Q1Wl9Sdl9DZ1FrZkFoQVYwN3JCb2NQTVZVMVR2UzlNajNUX3RWVzBBa2ltQzFiOEtXU1lOSG5OZEhMc0Q0Sms1N0JWa0thMDE4V1hTNXpqVlBDYWxzRnE1NkVUT182alpmMUdjZXRkbHl4enh5R1BrWDdXWjJyQjh2bjJMRzlN?oc=5</guid>
-      <pubDate>Mon, 14 Dec 2026 17:06:40 GMT</pubDate>
-      <description>Omantel-led consortium to build $1.5 billion AI data center designed for Nvidia chips Reuters Why it matters: Infrastructure choices are becoming strategy choices: they decide which regulated AI workloads can actually run.</description>
-    </item>
-    <item>
-      <title>DIB partners Microsoft, HCLTech to accelerate banking AI</title>
-      <link>https://news.google.com/rss/articles/CBMiqAFBVV95cUxPV0xVOTJnbklBVU9kRFpVS201UHRaZk95QzFNM3Jwbm5vY1h0ZG4xTW5rSDM0bDBRTEt5TEhCOVBQdEx5Sks4aVRlQnhJeklpYnNHSlUxZUFfSzhscWx0dlk1bVRrVFIzaDVGREZSZFhFZkJwcm5ZRDdZY05kSjg4TkpLMUxtNzdZWmt3VC1IaEZITWhINnRNcnF5emRwdlFqRG5hTXoyRmQ?oc=5</link>
-      <guid isPermaLink="false">https://news.google.com/rss/articles/CBMiqAFBVV95cUxPV0xVOTJnbklBVU9kRFpVS201UHRaZk95QzFNM3Jwbm5vY1h0ZG4xTW5rSDM0bDBRTEt5TEhCOVBQdEx5Sks4aVRlQnhJeklpYnNHSlUxZUFfSzhscWx0dlk1bVRrVFIzaDVGREZSZFhFZkJwcm5ZRDdZY05kSjg4TkpLMUxtNzdZWmt3VC1IaEZITWhINnRNcnF5emRwdlFqRG5hTXoyRmQ?oc=5</guid>
-      <pubDate>Mon, 14 Dec 2026 17:06:40 GMT</pubDate>
-      <description>DIB partners Microsoft, HCLTech to accelerate banking AI https://internationalfinance.com/ Why it matters: Infrastructure choices are becoming strategy choices: they decide which regulated AI workloads can actually run.</description>
+      <title>EFG Holding signs AWS enterprise agreement to move to cloud and AI</title>
+      <link>https://news.google.com/rss/articles/CBMizwFBVV95cUxOVXFyNm1wVHRsY2hiTlJzaDFOYWZDUzFEV3UydHBlV3ZXZXQtczQwS1dsMEtDUHZxZzF4ckNjdWtFdXRBTEpDZGxCT2RRNnZfei1MdzR1OEFPSWN0cHZQWWxiNHZfVEs5YnF3U2dmNFE5QXJLRWFWeVJQSjNJNnBNZ05mMmFneFB1ekhrajQxY1paRnpCUkl6dDB6RTNvSUFTTUljZzV0QnJ6a21RbWw4OFhJdGxkR2o2b1FsSi1KdTFlVzhjeklpQlFhQ2xsQVE?oc=5</link>
+      <guid isPermaLink="false">https://news.google.com/rss/articles/CBMizwFBVV95cUxOVXFyNm1wVHRsY2hiTlJzaDFOYWZDUzFEV3UydHBlV3ZXZXQtczQwS1dsMEtDUHZxZzF4ckNjdWtFdXRBTEpDZGxCT2RRNnZfei1MdzR1OEFPSWN0cHZQWWxiNHZfVEs5YnF3U2dmNFE5QXJLRWFWeVJQSjNJNnBNZ05mMmFneFB1ekhrajQxY1paRnpCUkl6dDB6RTNvSUFTTUljZzV0QnJ6a21RbWw4OFhJdGxkR2o2b1FsSi1KdTFlVzhjeklpQlFhQ2xsQVE?oc=5</guid>
+      <pubDate>Tue, 15 Dec 2026 21:27:14 GMT</pubDate>
+      <description>EFG Holding signs AWS enterprise agreement to move to cloud and AI Zawya Why it matters: Infrastructure choices are becoming strategy choices: they decide which regulated AI workloads can actually run.</description>
     </item>
   </channel>
 </rss>
