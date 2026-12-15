@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-14",
+  "generated": "2026-12-15",
   "stats": {
-    "articles": 445,
+    "articles": 449,
     "entities": 49,
     "edges": 96
   },
@@ -9,17 +9,17 @@
     {
       "id": 5,
       "label": "Agents & Applications",
-      "count": 349
+      "count": 351
     },
     {
       "id": 4,
       "label": "Models & Intelligence",
-      "count": 33
+      "count": 34
     },
     {
       "id": 3,
       "label": "AI Factories & Cloud",
-      "count": 54
+      "count": 55
     },
     {
       "id": 2,
@@ -35,15 +35,15 @@
   "themes": [
     {
       "id": "workflow-economics",
-      "count": 185
+      "count": 187
     },
     {
       "id": "gcc-state-capacity",
-      "count": 136
+      "count": 137
     },
     {
       "id": "governed-autonomy",
-      "count": 41
+      "count": 42
     },
     {
       "id": "banking-execution",
@@ -62,8 +62,8 @@
     {
       "id": "Agents",
       "type": "concept",
-      "count": 273,
-      "score": 20699,
+      "count": 275,
+      "score": 20847,
       "layer": 5,
       "themes": [
         "workflow-economics",
@@ -108,8 +108,8 @@
     {
       "id": "Google",
       "type": "bigtech",
-      "count": 36,
-      "score": 2844,
+      "count": 37,
+      "score": 2918,
       "layer": 4,
       "themes": [
         "workflow-economics",
@@ -167,6 +167,19 @@
       "lastSeen": "September 07, 2026"
     },
     {
+      "id": "Gemini",
+      "type": "model",
+      "count": 18,
+      "score": 1322,
+      "layer": 4,
+      "themes": [
+        "control-plane",
+        "workflow-economics"
+      ],
+      "firstSeen": "August 10, 2026",
+      "lastSeen": "September 22, 2026"
+    },
+    {
       "id": "United States",
       "type": "place",
       "count": 17,
@@ -197,17 +210,18 @@
       "lastSeen": "September 30, 2026"
     },
     {
-      "id": "Gemini",
-      "type": "model",
-      "count": 17,
-      "score": 1248,
-      "layer": 4,
+      "id": "Amazon",
+      "type": "bigtech",
+      "count": 12,
+      "score": 986,
+      "layer": 5,
       "themes": [
-        "control-plane",
-        "workflow-economics"
+        "workflow-economics",
+        "governed-autonomy",
+        "gcc-state-capacity"
       ],
-      "firstSeen": "August 10, 2026",
-      "lastSeen": "September 22, 2026"
+      "firstSeen": "December 03, 2026",
+      "lastSeen": "September 29, 2026"
     },
     {
       "id": "Saudi Arabia",
@@ -222,20 +236,6 @@
       ],
       "firstSeen": "August 14, 2026",
       "lastSeen": "October 17, 2026"
-    },
-    {
-      "id": "Amazon",
-      "type": "bigtech",
-      "count": 11,
-      "score": 894,
-      "layer": 5,
-      "themes": [
-        "workflow-economics",
-        "governed-autonomy",
-        "gcc-state-capacity"
-      ],
-      "firstSeen": "December 03, 2026",
-      "lastSeen": "September 29, 2026"
     },
     {
       "id": "United Kingdom",
@@ -717,19 +717,19 @@
       "weight": 26
     },
     {
+      "source": "Agents",
+      "target": "Google",
+      "weight": 17
+    },
+    {
       "source": "Anthropic",
       "target": "OpenAI",
       "weight": 16
     },
     {
-      "source": "Agents",
-      "target": "Google",
-      "weight": 16
-    },
-    {
       "source": "Gemini",
       "target": "Google",
-      "weight": 14
+      "weight": 15
     },
     {
       "source": "Agents",
@@ -758,13 +758,13 @@
     },
     {
       "source": "Agents",
-      "target": "Governance",
+      "target": "Gemini",
       "weight": 9
     },
     {
       "source": "Agents",
-      "target": "Gemini",
-      "weight": 8
+      "target": "Governance",
+      "weight": 9
     },
     {
       "source": "Anthropic",

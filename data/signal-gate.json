@@ -1,17 +1,17 @@
 {
-  "generated": "2026-12-14",
+  "generated": "2026-12-15",
   "month": "2026-06",
   "window": {
     "from": "June 15, 2026",
-    "to": "December 14, 2026"
+    "to": "December 15, 2026"
   },
   "stats": {
-    "stimuli": 445,
-    "signal": 389,
+    "stimuli": 449,
+    "signal": 392,
     "mapped": 19,
-    "noise": 56,
+    "noise": 57,
     "attractors": 4,
-    "unresolved": 370
+    "unresolved": 373
   },
   "attractors": [
     {
@@ -1136,6 +1136,16 @@
       ]
     },
     {
+      "title": "EFG Holding signs AWS enterprise agreement to move to cloud and AI",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOVXFyNm1wVHRsY2hiTlJzaDFOYWZDUzFEV3UydHBlV3ZXZXQtczQwS1dsMEtDUHZxZzF4ckNjdWtFdXRBTEpDZGxCT2RRNnZfei1MdzR1OEFPSWN0cHZQWWxiNHZfVEs5YnF3U2dmNFE5QXJLRWFWeVJQSjNJNnBNZ05mMmFneFB1ekhrajQxY1paRnpCUkl6dDB6RTNvSUFTTUljZzV0QnJ6a21RbWw4OFhJdGxkR2o2b1FsSi1KdTFlVzhjeklpQlFhQ2xsQVE?oc=5",
+      "layer": 3,
+      "date": "December 15, 2026",
+      "tests": [
+        "Mandate",
+        "Corroboration"
+      ]
+    },
+    {
       "title": "G42 and Microsoft deepen partnership to keep sensitive AI data inside the UAE",
       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQdUk1MnkySDFNUGVLaFlYY1NtQVRoNHFjMHVtN2xIVlI0OTg2SjQ4dm1mUDdDbklwNFZyS21DZ3pLakxqZFIwVVY5UVpIZEpkQ1A4b3AzMWxhQTJaNlNFUnpXN21VMnA2YzF6dXNGdU44UFJBMVJicnBmT1IycGNhMU9lclgwdnB0amhVcjBDTUY0Sld1cVZTcE5DRkJvR3VRaXVra3NwYndBLTdqM01vVmtZLXloWDNwYWNROUZjcUxJc3FRcy1hWFg2T3BEVFdJYzdhOW5n?oc=5",
       "layer": 3,
@@ -2087,6 +2097,24 @@
       "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBqemlmV21GMEQydG5KZndrU3hYcUVuZUEtQlMwM1prckVpbDQ0VXdGSV9ZTl9faV9UQ1k4?oc=5",
       "layer": 5,
       "date": "December 14, 2026",
+      "tests": [
+        "Criterion-shift"
+      ]
+    },
+    {
+      "title": "AI agents are running into a busywork problem",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUDRDMmUxUGJON0hWdDl3Q2ptYU9ZNzdqVE53a0JuNHhKTkNxSTIwVG5XSUtmUWZWR1BsUDVic1NUYUJKdk4xZlFjR3ZoZmhRaUlLNTVOSmlNM3pUbTFYOTVOZU5qV2lCSFRVT1pJMVd4RU5GVmZrenAydXQ3R1ZSc1Y3VnQwNmc?oc=5",
+      "layer": 5,
+      "date": "December 15, 2026",
+      "tests": [
+        "Criterion-shift"
+      ]
+    },
+    {
+      "title": "Google releases new Gemini agent, major Gemini Live upgrade",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNeVVwcUhMUWQ5djlnMmdRQURBN0ZxMm9tRjU1dEZndTJOTEV1c21jdWxJOW45U0tqdXBlQlVBSk8tM0RLMVNrblkwMUtsUE9qM1Z2TjBVWXFpaS1Nc190S0F5d0ZhWUVoSFdGOTFWZXB3Y2FqLXoxWTVEenV2RmpwcEE5SHJzV1IyVUZwTWFFb2ZaOXhWR0N6bmk1SQ?oc=5",
+      "layer": 4,
+      "date": "December 15, 2026",
       "tests": [
         "Criterion-shift"
       ]
@@ -3932,6 +3960,11 @@
       "reason": "Tripped no structural test — capability or commentary. Watch whether it recurs or attaches to a rule, a price, or an institution."
     },
     {
+      "title": "When AI Spends Your Money, Who Protects Your Wallet? – OpEd",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQX3hFMmZtaGFzQy14OHZMQ2k3NFAteE1IdGhKSUN4Y0tla1FhcWJ6S3dNYWNKR3NZcGZmSFIzaDlIbGowOFJSN2RKaTZ0czB3M2EwQzJxZ0xvOHh5Z3JDaU96R3FBbkJxQmprZjdURTNIZHRXcEIwckVCVjRBcnduN29nTDM5SHprVll1aWt2NTE2TDE5eDlZaXhnTQ?oc=5",
+      "reason": "Tripped no structural test — capability or commentary. Watch whether it recurs or attaches to a rule, a price, or an institution."
+    },
+    {
       "title": "What is Mistral AI? Everything to know about the OpenAI competitor",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOOGFMWVRTUTB1Mm9LMFJBUFQ1RjZ1ckJRSi1JMmtQQWxEVFZNOUlPYW5NYkJmeF9BNU0zaERVdmh1TDVBVGhSZXMwaG5HR0dPeTlmOEt4VE5uNl8weFR4OHlwdlRjNlJBUzd4cWItNGxNWEx5ZHJzc0lUOEcwWmpKbXhpTWlWUENFNVk1akJ1M05hWVhWcUQ2NDZEeXhaaWY5dEE?oc=5",
       "reason": "Tripped no structural test — capability or commentary. Watch whether it recurs or attaches to a rule, a price, or an institution."
@@ -4103,12 +4136,12 @@
     }
   ],
   "delta": {
-    "asOf": "2026-12-14",
-    "previous": "2026-12-13",
+    "asOf": "2026-12-15",
+    "previous": "2026-12-14",
     "newSignals": [
-      "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
-      "AI-Driven Exploits, Agent Config Poisoning, and Unemployment System Outages Test Enterprise Defenses + Video",
-      "Omantel-led consortium to build $1.5 billion AI data center designed for Nvidia chips"
+      "AI agents are running into a busywork problem",
+      "EFG Holding signs AWS enterprise agreement to move to cloud and AI",
+      "Google releases new Gemini agent, major Gemini Live upgrade"
     ],
     "removedSignals": [],
     "changes": []
