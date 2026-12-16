@@ -1,17 +1,17 @@
 {
-  "generated": "2026-12-15",
+  "generated": "2026-12-16",
   "month": "2026-06",
   "window": {
     "from": "June 15, 2026",
-    "to": "December 15, 2026"
+    "to": "December 16, 2026"
   },
   "stats": {
-    "stimuli": 449,
-    "signal": 392,
+    "stimuli": 452,
+    "signal": 395,
     "mapped": 19,
     "noise": 57,
     "attractors": 4,
-    "unresolved": 373
+    "unresolved": 376
   },
   "attractors": [
     {
@@ -433,6 +433,17 @@
       "tests": [
         "Mandate",
         "Money",
+        "Corroboration"
+      ]
+    },
+    {
+      "title": "Doppel raises $150M at $1.25B valuation to protect people and AI agents from phishing",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNdmszVDY1bzlUMkItckFnRjI0SzJPS09BYXVlU2hURTBhbHlDUm5PT05KR3dZb1hEX0tLNkxJa1QzUmc1R0xLMURGbmVwa2NuZzNrUkRSMG9QYkY4WEhVM2R1dWltRGUzalUxa09BOEdwanl0N0tYbWtjV0d3di1MNXRXd2NjSzF0SVZiWkc5WC1CV2lTOWVaTUlLajlYdUhkWHBfU3ZfbmVwOTVpNTBheWNGbVNZQmRtVENpLQ?oc=5",
+      "layer": 5,
+      "date": "December 16, 2026",
+      "tests": [
+        "Money",
+        "Criterion-shift",
         "Corroboration"
       ]
     },
@@ -2115,6 +2126,24 @@
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNeVVwcUhMUWQ5djlnMmdRQURBN0ZxMm9tRjU1dEZndTJOTEV1c21jdWxJOW45U0tqdXBlQlVBSk8tM0RLMVNrblkwMUtsUE9qM1Z2TjBVWXFpaS1Nc190S0F5d0ZhWUVoSFdGOTFWZXB3Y2FqLXoxWTVEenV2RmpwcEE5SHJzV1IyVUZwTWFFb2ZaOXhWR0N6bmk1SQ?oc=5",
       "layer": 4,
       "date": "December 15, 2026",
+      "tests": [
+        "Criterion-shift"
+      ]
+    },
+    {
+      "title": "AI use is accelerating. So is the gap between companies.",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFByZUF2bUktTmlZREZqRzVObzZaME9NNDlNMXk3RWw2bUNqeFZ6SlhmTExFaUlPMFJRVndfTDRIVUYxQTVtTHZxOGVPeUxpdFpDN1ZfSlNYeGlfRFE?oc=5",
+      "layer": 5,
+      "date": "December 16, 2026",
+      "tests": [
+        "Criterion-shift"
+      ]
+    },
+    {
+      "title": "Saudi and Kuwaiti banks face funding pressures as Gulf rates rise; Emirates NBD introduces AI agent spending controls",
+      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPTVBqNDNtWDZjZnprWEw1bVBBOGRMUFd6MHBuNjRSV01NcWVBNlI3ZHFaTTlzYUJQTkpLZnczR3YtakhoNC02aGNFMHlkbG14NHRSREFiTWkzZjJ1RTVidFkzMFpka1FfMDRLanhaLVh5UWpIQXMtRWxVSmRfZUlDenRNMFQ1eTN5dGJmejRjRWxCNGYzWllkWWhYelNWWTBEZ0FGS3NhSWdnTXhiOUF0M1N2VHNGV1RkLWNaTGNzRzM4UTZyajNkaUpsdXpuMlptVkRGVFFxemVBS2FMT3pRSWFLMUNFWFdJTC1kNER1dE1MNDN1X3FiX2t5U0I?oc=5",
+      "layer": 5,
+      "date": "December 16, 2026",
       "tests": [
         "Criterion-shift"
       ]
@@ -4136,12 +4165,12 @@
     }
   ],
   "delta": {
-    "asOf": "2026-12-15",
-    "previous": "2026-12-14",
+    "asOf": "2026-12-16",
+    "previous": "2026-12-15",
     "newSignals": [
-      "AI agents are running into a busywork problem",
-      "EFG Holding signs AWS enterprise agreement to move to cloud and AI",
-      "Google releases new Gemini agent, major Gemini Live upgrade"
+      "AI use is accelerating. So is the gap between companies.",
+      "Doppel raises $150M at $1.25B valuation to protect people and AI agents from phishing",
+      "Saudi and Kuwaiti banks face funding pressures as Gulf rates rise; Emirates NBD introduces AI agent spending controls"
     ],
     "removedSignals": [],
     "changes": []

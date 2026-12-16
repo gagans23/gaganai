@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-15",
+  "generated": "2026-12-16",
   "windowDays": 14,
-  "ledgerRecords": 449,
+  "ledgerRecords": 452,
   "method": "Trajectory compares the last 14 days against the 14 before it. A cluster is called close only when several independent actors repeat the same structural move. Counts are shown so a thin read stays visibly thin.",
   "trajectory": [
     {
@@ -20,10 +20,10 @@
       "id": "governed-autonomy",
       "title": "The product is governed autonomy — capability and its leash shipped together.",
       "trend": "steady",
-      "detail": "35 in the last 14 days vs 36 before.",
-      "recent": 35,
-      "prior": 36,
-      "distinctActors": 13,
+      "detail": "38 in the last 14 days vs 31 before.",
+      "recent": 38,
+      "prior": 31,
+      "distinctActors": 14,
       "distinctRegions": 2,
       "signalCount": 4,
       "whatFollows": "A one-off has become an institution. Permanence is the tell: expect standing budget, named owners, and reporting lines to follow."
@@ -32,10 +32,10 @@
       "id": "gulf-industrialising",
       "title": "The Gulf is industrialising AI — ambition hardening into capacity.",
       "trend": "steady",
-      "detail": "15 in the last 14 days vs 25 before.",
-      "recent": 15,
-      "prior": 25,
-      "distinctActors": 7,
+      "detail": "16 in the last 14 days vs 23 before.",
+      "recent": 16,
+      "prior": 23,
+      "distinctActors": 8,
       "distinctRegions": 1,
       "signalCount": 6,
       "whatFollows": "Capital commits before capability exists. Expect capacity, hiring, and vendor consolidation next — and procurement criteria to move once it lands."
@@ -43,10 +43,10 @@
     {
       "id": "labor-structural",
       "title": "The labor story turned structural — from 'does AI help' to 'which functions go away.'",
-      "trend": "steady",
-      "detail": "20 in the last 14 days vs 15 before.",
-      "recent": 20,
-      "prior": 15,
+      "trend": "accelerating",
+      "detail": "22 in the last 14 days vs 13 before.",
+      "recent": 22,
+      "prior": 13,
       "distinctActors": 10,
       "distinctRegions": 1,
       "signalCount": 2,
@@ -125,15 +125,25 @@
     {
       "id": "agent-capital",
       "label": "Capital forming around agent infrastructure",
-      "count": 26,
-      "recent": 1,
-      "distinctActors": 9,
+      "count": 28,
+      "recent": 3,
+      "distinctActors": 10,
       "distinctRegions": 2,
       "dominantTest": "Money",
       "readiness": "close",
       "gap": "Enough independent actors to bind into a direction — needs an editorial read.",
       "whatFollows": "Capital commits before capability exists. Expect capacity, hiring, and vendor consolidation next — and procurement criteria to move once it lands.",
       "examples": [
+        {
+          "title": "Doppel raises $150M at $1.25B valuation to protect people and AI agents from phishing",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNdmszVDY1bzlUMkItckFnRjI0SzJPS09BYXVlU2hURTBhbHlDUm5PT05KR3dZb1hEX0tLNkxJa1QzUmc1R0xLMURGbmVwa2NuZzNrUkRSMG9QYkY4WEhVM2R1dWltRGUzalUxa09BOEdwanl0N0tYbWtjV0d3di1MNXRXd2NjSzF0SVZiWkc5WC1CV2lTOWVaTUlLajlYdUhkWHBfU3ZfbmVwOTVpNTBheWNGbVNZQmRtVENpLQ?oc=5",
+          "date": "December 16, 2026"
+        },
+        {
+          "title": "Saudi and Kuwaiti banks face funding pressures as Gulf rates rise; Emirates NBD introduces AI agent spending controls",
+          "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPTVBqNDNtWDZjZnprWEw1bVBBOGRMUFd6MHBuNjRSV01NcWVBNlI3ZHFaTTlzYUJQTkpLZnczR3YtakhoNC02aGNFMHlkbG14NHRSREFiTWkzZjJ1RTVidFkzMFpka1FfMDRLanhaLVh5UWpIQXMtRWxVSmRfZUlDenRNMFQ1eTN5dGJmejRjRWxCNGYzWllkWWhYelNWWTBEZ0FGS3NhSWdnTXhiOUF0M1N2VHNGV1RkLWNaTGNzRzM4UTZyajNkaUpsdXpuMlptVkRGVFFxemVBS2FMT3pRSWFLMUNFWFdJTC1kNER1dE1MNDN1X3FiX2t5U0I?oc=5",
+          "date": "December 16, 2026"
+        },
         {
           "title": "Omantel-led consortium to build $1.5 billion AI data center designed for Nvidia chips",
           "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNdEQ4djFZaG1wbTE1YkxFT0NiWVVnMVpaZ0YtOXp5UkozZXB2NkJCTXA5bjZ5b1BZbzhlSTFZZ2x6VVVYRE93X3Q1Wl9Sdl9DZ1FrZkFoQVYwN3JCb2NQTVZVMVR2UzlNajNUX3RWVzBBa2ltQzFiOEtXU1lOSG5OZEhMc0Q0Sms1N0JWa0thMDE4V1hTNXpqVlBDYWxzRnE1NkVUT182alpmMUdjZXRkbHl4enh5R1BrWDdXWjJyQjh2bjJMRzlN?oc=5",
@@ -143,16 +153,6 @@
           "title": "Supertake raises $20M to let AI agents turn your market predictions into stock portfolios",
           "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPdlo2b3UxQkYyR3JpVHZaNC0xUXl2T2lIMk4ydlNTVnJzMUItM1BGcTM5TTZXLUxaTE5KY25jcXE2Y21USm5MVHdvSjhUby0tajZmNmVPalRCN3M0RjZYTXBPcWJKSFdiY3JHam9DSks0Und2Vm1FMnB2bTdQWFRQdmV6QkY2eXc1MUktNHdQUUpQNi1JZGQ4dTFrX0ZQblZjYXp6UU5Sa2hxWkZJR0dWOThxQkIxNGZVSzJfa0UtNHQ?oc=5",
           "date": "November 24, 2026"
-        },
-        {
-          "title": "UAE to train one million AI coders in Dominican Republic under digital drive",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNNXpvemJkeWhzekM4SlFWb2dxN1BPZ1JBOHAzQXlYeVZiTDZ6WEhXQXJRWkxZTjJ0VXVDNVdNRTRIaTJFSk1rR20zTmVCTWJEMlBNUDRONF9ndjFQQ2ZvUDBXY1p4MTNPNTVtSXhBYzVMclV1MHlRNnB6UGVLSlJBSUtXZjBmUkdFMDhrV3hYek8tN1MzcVhaZDBRcHk5X1JzLXQ1VGlMZE04MEg5S09DSTMzX3ZSTE1Qc29qd0FtM0VfTW1Eb1E?oc=5",
-          "date": "November 23, 2026"
-        },
-        {
-          "title": "Arva AI lands $20m Series A for AI banking agents",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxObTJhUE9zTkctRUtwTTloaUVyb2ZoN1NXcHB1TVBHQjB6bmtxUGR0ZzhKdnBwS3lXSUlWdVlvOEhPQ0FGQ0IxRWNaVTRhWXNzbUFidnhLS1lpX3V5QTduTVJvSG9nRkFtbnpCRWg4RVJ1UnZvamJ4bXZqbGU4N1g1TmhMekprXy1HNHY4?oc=5",
-          "date": "November 20, 2026"
         }
       ]
     },
@@ -286,31 +286,31 @@
   "heat": [
     {
       "theme": "workflow-economics",
-      "recent": 20,
-      "prior": 15,
-      "trend": "steady",
-      "detail": "20 in the last 14 days vs 15 before."
+      "recent": 22,
+      "prior": 13,
+      "trend": "accelerating",
+      "detail": "22 in the last 14 days vs 13 before."
     },
     {
       "theme": "gcc-state-capacity",
-      "recent": 12,
-      "prior": 23,
+      "recent": 13,
+      "prior": 22,
       "trend": "steady",
-      "detail": "12 in the last 14 days vs 23 before."
+      "detail": "13 in the last 14 days vs 22 before."
     },
     {
       "theme": "governed-autonomy",
       "recent": 10,
-      "prior": 5,
+      "prior": 4,
       "trend": "accelerating",
-      "detail": "10 in the last 14 days vs 5 before."
+      "detail": "10 in the last 14 days vs 4 before."
     },
     {
       "theme": "control-plane",
       "recent": 2,
-      "prior": 1,
-      "trend": "accelerating",
-      "detail": "2 in the last 14 days vs 1 before."
+      "prior": 0,
+      "trend": "emerging",
+      "detail": "2 in the last 14 days, nothing before it."
     },
     {
       "theme": "banking-execution",
@@ -330,11 +330,11 @@
   "movers": [
     {
       "entity": "Agents",
-      "count": 24
+      "count": 27
     },
     {
       "entity": "OpenAI",
-      "count": 7
+      "count": 8
     },
     {
       "entity": "UAE",

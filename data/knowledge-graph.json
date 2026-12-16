@@ -1,15 +1,15 @@
 {
-  "generated": "2026-12-15",
+  "generated": "2026-12-16",
   "stats": {
-    "articles": 449,
+    "articles": 452,
     "entities": 49,
-    "edges": 96
+    "edges": 97
   },
   "layers": [
     {
       "id": 5,
       "label": "Agents & Applications",
-      "count": 351
+      "count": 354
     },
     {
       "id": 4,
@@ -35,11 +35,11 @@
   "themes": [
     {
       "id": "workflow-economics",
-      "count": 187
+      "count": 189
     },
     {
       "id": "gcc-state-capacity",
-      "count": 137
+      "count": 138
     },
     {
       "id": "governed-autonomy",
@@ -62,8 +62,8 @@
     {
       "id": "Agents",
       "type": "concept",
-      "count": 275,
-      "score": 20847,
+      "count": 278,
+      "score": 21073,
       "layer": 5,
       "themes": [
         "workflow-economics",
@@ -78,8 +78,8 @@
     {
       "id": "OpenAI",
       "type": "lab",
-      "count": 61,
-      "score": 4710,
+      "count": 62,
+      "score": 4784,
       "layer": 5,
       "themes": [
         "workflow-economics",
@@ -474,6 +474,19 @@
       "lastSeen": "October 19, 2026"
     },
     {
+      "id": "Emirates NBD",
+      "type": "bank",
+      "count": 2,
+      "score": 167,
+      "layer": 5,
+      "themes": [
+        "gcc-state-capacity",
+        "banking-execution"
+      ],
+      "firstSeen": "December 16, 2026",
+      "lastSeen": "June 15, 2026"
+    },
+    {
       "id": "European Union",
       "type": "place",
       "count": 2,
@@ -547,18 +560,6 @@
       ],
       "firstSeen": "October 26, 2026",
       "lastSeen": "October 28, 2026"
-    },
-    {
-      "id": "Emirates NBD",
-      "type": "bank",
-      "count": 1,
-      "score": 89,
-      "layer": 4,
-      "themes": [
-        "banking-execution"
-      ],
-      "firstSeen": "June 15, 2026",
-      "lastSeen": "June 15, 2026"
     },
     {
       "id": "Alibaba",
@@ -709,7 +710,7 @@
     {
       "source": "Agents",
       "target": "OpenAI",
-      "weight": 42
+      "weight": 43
     },
     {
       "source": "Agents",
@@ -949,6 +950,11 @@
     {
       "source": "Meta",
       "target": "UAE",
+      "weight": 1
+    },
+    {
+      "source": "Agents",
+      "target": "Emirates NBD",
       "weight": 1
     },
     {
