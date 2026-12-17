@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16",
+  "generated": "2026-12-17",
   "month": "2026-06",
   "window": {
     "from": "June 15, 2026",
@@ -4165,13 +4165,9 @@
     }
   ],
   "delta": {
-    "asOf": "2026-12-16",
-    "previous": "2026-12-15",
-    "newSignals": [
-      "AI use is accelerating. So is the gap between companies.",
-      "Doppel raises $150M at $1.25B valuation to protect people and AI agents from phishing",
-      "Saudi and Kuwaiti banks face funding pressures as Gulf rates rise; Emirates NBD introduces AI agent spending controls"
-    ],
+    "asOf": "2026-12-17",
+    "previous": "2026-12-16",
+    "newSignals": [],
     "removedSignals": [],
     "changes": []
   }

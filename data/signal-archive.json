@@ -1,6 +1,6 @@
 {
-  "reviewed": "December 16, 2026",
-  "updated_on": "2026-12-16",
+  "reviewed": "December 17, 2026",
+  "updated_on": "2026-12-17",
   "articleCount": 433,
   "articles": [
     {
@@ -551,8 +551,8 @@
       "region": "Global",
       "freshness": "carry-forward",
       "first_seen": "2026-07-30",
-      "last_seen": "2026-12-16",
-      "updated_on": "2026-12-16"
+      "last_seen": "2026-12-17",
+      "updated_on": "2026-12-17"
     },
     {
       "id": "archive-0030",
@@ -936,6 +936,25 @@
     },
     {
       "id": "archive-0050",
+      "title": "AI in Finance – News on AI in Banking & Payments",
+      "category": "Financial Services AI",
+      "score": 90,
+      "date": "Wed, 16 Dec 2026 12:03:13 GMT",
+      "publication_date": "Wed, 16 Dec 2026 12:03:13 GMT",
+      "source": "ffnews.com",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFA0TGZZMDFwNXpwanlCbURRX2tKNG02bU5uSWdVZTctTThyYU9hMEVzZnNtV2d6V29NRzhaZUF5OXR1SWdvRFhr?oc=5",
+      "source_url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFA0TGZZMDFwNXpwanlCbURRX2tKNG02bU5uSWdVZTctTThyYU9hMEVzZnNtV2d6V29NRzhaZUF5OXR1SWdvRFhr?oc=5",
+      "summary": "AI in Finance – News on AI in Banking & Payments FF News",
+      "whyItMatters": "The financial-sector AI race is shifting from assistant adoption to governed workflow execution.",
+      "readerQuestion": "Pick one high-value workflow and move it from copilot assistance to measured, governed action.",
+      "region": "GCC / Middle East",
+      "freshness": "fresh",
+      "first_seen": "2026-11-29",
+      "last_seen": "2026-12-17",
+      "updated_on": "2026-12-17"
+    },
+    {
+      "id": "archive-0051",
       "title": "Saudi and Kuwaiti banks face funding pressures as Gulf rates rise; Emirates NBD introduces AI agent spending controls",
       "category": "Agent Execution",
       "score": 78,
@@ -950,11 +969,11 @@
       "region": "GCC / Middle East",
       "freshness": "fresh",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16",
-      "updated_on": "2026-12-16"
+      "last_seen": "2026-12-17",
+      "updated_on": "2026-12-17"
     },
     {
-      "id": "archive-0051",
+      "id": "archive-0052",
       "title": "Karnataka finalising data center policy to support AI and GCC growth",
       "category": "Governance & Risk",
       "score": 91,
@@ -973,7 +992,7 @@
       "updated_on": "2026-07-16"
     },
     {
-      "id": "archive-0052",
+      "id": "archive-0053",
       "title": "IBM Study: Eight in Ten EMEA Enterprises Escalate AI Incidents to Board or C-Suite as AI Agents Test Governance",
       "category": "Agent Execution",
       "score": 78,
@@ -992,7 +1011,7 @@
       "updated_on": "2026-10-19"
     },
     {
-      "id": "archive-0053",
+      "id": "archive-0054",
       "title": "OpenAI employee and Saudi suspect ‘came to the US with a dream’, lawyer says",
       "category": "GCC / Middle East",
       "score": 88,
@@ -1011,7 +1030,7 @@
       "updated_on": "2026-10-17"
     },
     {
-      "id": "archive-0054",
+      "id": "archive-0055",
       "title": "Apate sends AI agents undercover to get scammed so they can gather fraud intelligence",
       "category": "Agent Execution",
       "score": 74,
@@ -1030,7 +1049,7 @@
       "updated_on": "2026-10-19"
     },
     {
-      "id": "archive-0055",
+      "id": "archive-0056",
       "title": "3C Datalec targets Gulf AI data centre market following merger",
       "category": "Agent Execution",
       "score": 78,
@@ -1049,7 +1068,7 @@
       "updated_on": "2026-10-16"
     },
     {
-      "id": "archive-0056",
+      "id": "archive-0057",
       "title": "Floqer’s AI agents research sales prospects so teams don’t have to",
       "category": "Agent Execution",
       "score": 74,
@@ -1068,7 +1087,7 @@
       "updated_on": "2026-10-15"
     },
     {
-      "id": "archive-0057",
+      "id": "archive-0058",
       "title": "When AI agents become economic actors, what happens to money and the financial system?",
       "category": "Agent Execution",
       "score": 78,
@@ -1087,7 +1106,7 @@
       "updated_on": "2026-10-19"
     },
     {
-      "id": "archive-0058",
+      "id": "archive-0059",
       "title": "Video: Bank of America at Sibos 2026 - AI evolution and agentic automation in treasury management",
       "category": "Agent Execution",
       "score": 74,
@@ -1106,7 +1125,7 @@
       "updated_on": "2026-10-19"
     },
     {
-      "id": "archive-0059",
+      "id": "archive-0060",
       "title": "Cycls Launches Four AI Agents for Saudi Arabia",
       "category": "Agent Execution",
       "score": 78,
@@ -1125,7 +1144,7 @@
       "updated_on": "2026-10-17"
     },
     {
-      "id": "archive-0060",
+      "id": "archive-0061",
       "title": "The EU’s next chapter in AI is agentic",
       "category": "Agent Execution",
       "score": 74,
@@ -1144,7 +1163,7 @@
       "updated_on": "2026-10-19"
     },
     {
-      "id": "archive-0061",
+      "id": "archive-0062",
       "title": "'No $ sign on human life': AI not allowed to make decisions on livelihood in UAE",
       "category": "GCC / Middle East",
       "score": 88,
@@ -1163,7 +1182,7 @@
       "updated_on": "2026-10-17"
     },
     {
-      "id": "archive-0062",
+      "id": "archive-0063",
       "title": "Cycls launches specialized AI agents for the Saudi market",
       "category": "Agent Execution",
       "score": 78,
@@ -1182,7 +1201,7 @@
       "updated_on": "2026-10-19"
     },
     {
-      "id": "archive-0063",
+      "id": "archive-0064",
       "title": "From assistance to execution: How enterprises put AI to work",
       "category": "Agent Execution",
       "score": 74,
@@ -1201,7 +1220,7 @@
       "updated_on": "2026-08-17"
     },
     {
-      "id": "archive-0064",
+      "id": "archive-0065",
       "title": "What to expect from Google I/O 2026: Gemini news, Android XR glasses",
       "category": "Model Intelligence",
       "score": 72,
@@ -1220,7 +1239,7 @@
       "updated_on": "2026-08-13"
     },
     {
-      "id": "archive-0065",
+      "id": "archive-0066",
       "title": "OpenAI’s quarterly revenue reportedly crosses $10B for the first time",
       "category": "Agent Execution",
       "score": 74,
@@ -1239,7 +1258,7 @@
       "updated_on": "2026-11-14"
     },
     {
-      "id": "archive-0066",
+      "id": "archive-0067",
       "title": "IBM, Microsoft Launch Agentic AI Platform With Over 6,000 AI Agents",
       "category": "Agent Execution",
       "score": 78,
@@ -1258,7 +1277,7 @@
       "updated_on": "2026-11-16"
     },
     {
-      "id": "archive-0067",
+      "id": "archive-0068",
       "title": "How AI Is Transforming Dubai’s Banking Sector and Shaping the Future of Financial Services",
       "category": "Financial Services AI",
       "score": 90,
@@ -1277,7 +1296,7 @@
       "updated_on": "2026-11-16"
     },
     {
-      "id": "archive-0068",
+      "id": "archive-0069",
       "title": "IFC backs Yamna’s $1.3bln AI data centre in Oman",
       "category": "Agent Execution",
       "score": 78,
@@ -1296,7 +1315,7 @@
       "updated_on": "2026-11-12"
     },
     {
-      "id": "archive-0069",
+      "id": "archive-0070",
       "title": "AMD introduces Epyc 6 processors for AI agent workloads",
       "category": "Agent Execution",
       "score": 74,
@@ -1315,7 +1334,7 @@
       "updated_on": "2026-11-13"
     },
     {
-      "id": "archive-0070",
+      "id": "archive-0071",
       "title": "Paytm plans AI agent push for banks, insurers as it looks beyond payments",
       "category": "Agent Execution",
       "score": 78,
@@ -1334,7 +1353,7 @@
       "updated_on": "2026-09-15"
     },
     {
-      "id": "archive-0071",
+      "id": "archive-0072",
       "title": "Saudi-listed Edarat secured contract to build AI data centre",
       "category": "GCC / Middle East",
       "score": 88,
@@ -1353,7 +1372,7 @@
       "updated_on": "2026-09-15"
     },
     {
-      "id": "archive-0072",
+      "id": "archive-0073",
       "title": "Paytm Enters AI Business, To Sell Agents to Banks, Insurers",
       "category": "Agent Execution",
       "score": 78,
@@ -1372,7 +1391,7 @@
       "updated_on": "2026-09-14"
     },
     {
-      "id": "archive-0073",
+      "id": "archive-0074",
       "title": "Paytm to enter AI business, plans to sell agents to banks and insurers in India, UAE",
       "category": "Agent Execution",
       "score": 78,
@@ -1391,7 +1410,7 @@
       "updated_on": "2026-09-14"
     },
     {
-      "id": "archive-0074",
+      "id": "archive-0075",
       "title": "Google launches Gemini minis AI agents that work across Microsoft 365 and Slack",
       "category": "Agent Execution",
       "score": 74,
@@ -1410,7 +1429,7 @@
       "updated_on": "2026-12-10"
     },
     {
-      "id": "archive-0075",
+      "id": "archive-0076",
       "title": "Google looks to close AI agent gap with Gemini ‘minis’ virtual co-workers",
       "category": "Agent Execution",
       "score": 74,
@@ -1429,7 +1448,7 @@
       "updated_on": "2026-12-14"
     },
     {
-      "id": "archive-0076",
+      "id": "archive-0077",
       "title": "90 Artificial Intelligence (AI) Companies to Know",
       "category": "Agent Execution",
       "score": 74,
@@ -1448,7 +1467,7 @@
       "updated_on": "2026-12-12"
     },
     {
-      "id": "archive-0077",
+      "id": "archive-0078",
       "title": "AI moving beyond human comprehension, G42 chief warns",
       "category": "Enterprise Memory",
       "score": 86,
@@ -1467,7 +1486,7 @@
       "updated_on": "2026-12-13"
     },
     {
-      "id": "archive-0078",
+      "id": "archive-0079",
       "title": "Prime Intellect raises $130M Series A to help enterprises build their own AI agents",
       "category": "Agent Execution",
       "score": 74,
@@ -1486,7 +1505,7 @@
       "updated_on": "2026-07-09"
     },
     {
-      "id": "archive-0079",
+      "id": "archive-0080",
       "title": "Nous Research confirms it hit $1.5B valuation, launches AI agents for business users",
       "category": "Agent Execution",
       "score": 74,
@@ -1505,7 +1524,7 @@
       "updated_on": "2026-10-13"
     },
     {
-      "id": "archive-0080",
+      "id": "archive-0081",
       "title": "HSBC plans job cuts across UK wealth business in AI push, FT reports",
       "category": "Enterprise Memory",
       "score": 84,
@@ -1524,7 +1543,7 @@
       "updated_on": "2026-10-08"
     },
     {
-      "id": "archive-0081",
+      "id": "archive-0082",
       "title": "Atlassian and OpenAI expand partnership to turn enterprise knowledge into action",
       "category": "Agent Execution",
       "score": 74,
@@ -1543,7 +1562,7 @@
       "updated_on": "2026-10-13"
     },
     {
-      "id": "archive-0082",
+      "id": "archive-0083",
       "title": "Abu Dhabi to upgrade Tamm app as it pursues AI-native government goal",
       "category": "GCC / Middle East",
       "score": 88,
@@ -1562,7 +1581,7 @@
       "updated_on": "2026-10-09"
     },
     {
-      "id": "archive-0083",
+      "id": "archive-0084",
       "title": "Meta launches Muse Code, an AI agent for large code bases",
       "category": "Agent Execution",
       "score": 74,
@@ -1581,7 +1600,7 @@
       "updated_on": "2026-08-08"
     },
     {
-      "id": "archive-0084",
+      "id": "archive-0085",
       "title": "Cloudflare launches Cloudflare OS: an open-source AI agentic workspace for the enterprise",
       "category": "Agent Execution",
       "score": 74,
@@ -1600,7 +1619,7 @@
       "updated_on": "2026-08-10"
     },
     {
-      "id": "archive-0085",
+      "id": "archive-0086",
       "title": "Adobe puts CX Enterprise Coworker inside AI assistants",
       "category": "Agent Execution",
       "score": 74,
@@ -1619,7 +1638,7 @@
       "updated_on": "2026-11-07"
     },
     {
-      "id": "archive-0086",
+      "id": "archive-0087",
       "title": "Almost no one uses AI agents to book their Uber, company says",
       "category": "Agent Execution",
       "score": 74,
@@ -1638,7 +1657,7 @@
       "updated_on": "2026-11-05"
     },
     {
-      "id": "archive-0087",
+      "id": "archive-0088",
       "title": "Adobe Brings CX Enterprise Coworker into Third-Party AI Platforms",
       "category": "Agent Execution",
       "score": 74,
@@ -1657,7 +1676,7 @@
       "updated_on": "2026-11-09"
     },
     {
-      "id": "archive-0088",
+      "id": "archive-0089",
       "title": "Adobe Integrates Agentic CX Enterprise Coworker Into AI Platforms from Anthropic, Google, Microsoft, OpenAI and More",
       "category": "Agent Execution",
       "score": 74,
@@ -1676,7 +1695,7 @@
       "updated_on": "2026-11-06"
     },
     {
-      "id": "archive-0089",
+      "id": "archive-0090",
       "title": "Sentra raises $150M to control what AI agents can reach in corporate data",
       "category": "Agent Execution",
       "score": 74,
@@ -1695,7 +1714,7 @@
       "updated_on": "2026-11-09"
     },
     {
-      "id": "archive-0090",
+      "id": "archive-0091",
       "title": "Adobe Integrates Agentic CX Enterprise Coworker Into AI Platforms from Anthropic, Google, Microsoft, OpenAI and More",
       "category": "Agent Execution",
       "score": 74,
@@ -1714,7 +1733,7 @@
       "updated_on": "2026-11-10"
     },
     {
-      "id": "archive-0091",
+      "id": "archive-0092",
       "title": "Dots are going global: Available in Plus, Pro, Business and Enterprise worldwide",
       "category": "Research",
       "score": 79,
@@ -1733,7 +1752,7 @@
       "updated_on": "2026-12-05"
     },
     {
-      "id": "archive-0092",
+      "id": "archive-0093",
       "title": "Tech stocks lag as traders weigh AI trade, Fed path",
       "category": "Agent Execution",
       "score": 78,
@@ -1752,7 +1771,7 @@
       "updated_on": "2026-12-07"
     },
     {
-      "id": "archive-0093",
+      "id": "archive-0094",
       "title": "OpenAI and AWS expand partnership at re:Invent",
       "category": "Compute & Chips",
       "score": 88,
@@ -1771,7 +1790,7 @@
       "updated_on": "2026-12-07"
     },
     {
-      "id": "archive-0094",
+      "id": "archive-0095",
       "title": "AWS Commits $1 Billion to Embed AI Engineers Inside Enterprise Clients as Layoffs Surge",
       "category": "Enterprise Memory",
       "score": 84,
@@ -1790,7 +1809,7 @@
       "updated_on": "2026-07-02"
     },
     {
-      "id": "archive-0095",
+      "id": "archive-0096",
       "title": "AI Watch: Global regulatory tracker - United States",
       "category": "Governance & Risk",
       "score": 95,
@@ -1809,7 +1828,7 @@
       "updated_on": "2026-07-01"
     },
     {
-      "id": "archive-0096",
+      "id": "archive-0097",
       "title": "DevDay 2026 Recap",
       "category": "Agent Execution",
       "score": 74,
@@ -1828,7 +1847,7 @@
       "updated_on": "2026-10-05"
     },
     {
-      "id": "archive-0097",
+      "id": "archive-0098",
       "title": "Meta is expanding its AI agent Muse to small businesses",
       "category": "Agent Execution",
       "score": 74,
@@ -1847,7 +1866,7 @@
       "updated_on": "2026-10-05"
     },
     {
-      "id": "archive-0098",
+      "id": "archive-0099",
       "title": "OpenAI shelves new AI model release over safety concerns",
       "category": "Model Intelligence",
       "score": 72,
@@ -1866,7 +1885,7 @@
       "updated_on": "2026-10-05"
     },
     {
-      "id": "archive-0099",
+      "id": "archive-0100",
       "title": "AI needs $6tn in annual revenue to justify data centre boom, Bain says",
       "category": "Enterprise Memory",
       "score": 86,
@@ -1885,7 +1904,7 @@
       "updated_on": "2026-10-02"
     },
     {
-      "id": "archive-0100",
+      "id": "archive-0101",
       "title": "AI to make some banking roles obsolete, says futurist",
       "category": "Financial Services AI",
       "score": 90,
@@ -1904,7 +1923,7 @@
       "updated_on": "2026-10-01"
     },
     {
-      "id": "archive-0101",
+      "id": "archive-0102",
       "title": "Reinventing banking for Agentic AI Era",
       "category": "Agent Execution",
       "score": 78,
@@ -1923,7 +1942,7 @@
       "updated_on": "2026-08-04"
     },
     {
-      "id": "archive-0102",
+      "id": "archive-0103",
       "title": "UAE and US to develop AI military applications",
       "category": "GCC / Middle East",
       "score": 88,
@@ -1942,7 +1961,7 @@
       "updated_on": "2026-07-31"
     },
     {
-      "id": "archive-0103",
+      "id": "archive-0104",
       "title": "Wipro and Databricks Launch Dedicated Business Practice to Scale Enterprise AI",
       "category": "Agent Execution",
       "score": 78,
@@ -1961,7 +1980,7 @@
       "updated_on": "2026-08-03"
     },
     {
-      "id": "archive-0104",
+      "id": "archive-0105",
       "title": "RBC bars personal AI agents from accessing online banking, other digital properties",
       "category": "Agent Execution",
       "score": 78,
@@ -1980,7 +1999,7 @@
       "updated_on": "2026-10-30"
     },
     {
-      "id": "archive-0105",
+      "id": "archive-0106",
       "title": "AI is transforming the way MENA financial institutions loan to people and small businesses",
       "category": "Agent Execution",
       "score": 78,
@@ -1999,7 +2018,7 @@
       "updated_on": "2026-10-28"
     },
     {
-      "id": "archive-0106",
+      "id": "archive-0107",
       "title": "How OpenAI turned its coding tools into dots, an always-on personal assistant",
       "category": "Agent Execution",
       "score": 74,
@@ -2018,7 +2037,7 @@
       "updated_on": "2026-10-29"
     },
     {
-      "id": "archive-0107",
+      "id": "archive-0108",
       "title": "OpenAI launches GPT-6.1 Terra for faster, better-performing AI agents at half the price",
       "category": "Agent Execution",
       "score": 74,
@@ -2037,7 +2056,7 @@
       "updated_on": "2026-10-29"
     },
     {
-      "id": "archive-0108",
+      "id": "archive-0109",
       "title": "Perplexity AI launches Portable Computer on-device AI agent",
       "category": "Agent Execution",
       "score": 74,
@@ -2056,7 +2075,7 @@
       "updated_on": "2026-08-27"
     },
     {
-      "id": "archive-0109",
+      "id": "archive-0110",
       "title": "Google Expands Gemini Enterprise AI for Law Firms & Legal Sector",
       "category": "Model Intelligence",
       "score": 72,
@@ -2075,7 +2094,7 @@
       "updated_on": "2026-08-30"
     },
     {
-      "id": "archive-0110",
+      "id": "archive-0111",
       "title": "NTT DATA to showcase AI-powered intelligent ecosystems at LEAP 2026",
       "category": "Agent Execution",
       "score": 78,
@@ -2094,7 +2113,7 @@
       "updated_on": "2026-08-26"
     },
     {
-      "id": "archive-0111",
+      "id": "archive-0112",
       "title": "DBS Bank says AI now cuts credit memo time for 1,500 bankers by 30 percent",
       "category": "Financial Services AI",
       "score": 86,
@@ -2113,7 +2132,7 @@
       "updated_on": "2026-08-27"
     },
     {
-      "id": "archive-0112",
+      "id": "archive-0113",
       "title": "UAE Banks Balance AI Innovation with Resilience as Outages Test Trust",
       "category": "Financial Services AI",
       "score": 90,
@@ -2132,7 +2151,7 @@
       "updated_on": "2026-08-30"
     },
     {
-      "id": "archive-0113",
+      "id": "archive-0114",
       "title": "The state of AI in 2026: On the road to ROI",
       "category": "Enterprise Memory",
       "score": 82,
@@ -2151,7 +2170,7 @@
       "updated_on": "2026-08-27"
     },
     {
-      "id": "archive-0114",
+      "id": "archive-0115",
       "title": "Even the best AI agents struggle with everyday life",
       "category": "Agent Execution",
       "score": 74,
@@ -2170,7 +2189,7 @@
       "updated_on": "2026-12-01"
     },
     {
-      "id": "archive-0115",
+      "id": "archive-0116",
       "title": "Best AI development companies for UK financial services [2026 comparison]",
       "category": "Compute & Chips",
       "score": 92,
@@ -2189,7 +2208,7 @@
       "updated_on": "2026-11-26"
     },
     {
-      "id": "archive-0116",
+      "id": "archive-0117",
       "title": "UK watchdog warns AI agents could trigger financial rules for tech firms",
       "category": "Agent Execution",
       "score": 78,
@@ -2208,7 +2227,7 @@
       "updated_on": "2026-11-30"
     },
     {
-      "id": "archive-0117",
+      "id": "archive-0118",
       "title": "AI agents could trigger financial regulation for tech firms, UK watchdog says",
       "category": "Agent Execution",
       "score": 78,
@@ -2227,7 +2246,7 @@
       "updated_on": "2026-11-25"
     },
     {
-      "id": "archive-0118",
+      "id": "archive-0119",
       "title": "PathFin.ai Trial Tests How Banks and Payment Providers Verify AI Agents",
       "category": "Agent Execution",
       "score": 78,
@@ -2246,7 +2265,7 @@
       "updated_on": "2026-11-25"
     },
     {
-      "id": "archive-0119",
+      "id": "archive-0120",
       "title": "Oracle cuts 21,000 jobs in a year, cites AI-driven workforce reductions",
       "category": "Enterprise Memory",
       "score": 84,
@@ -2265,7 +2284,7 @@
       "updated_on": "2026-06-24"
     },
     {
-      "id": "archive-0120",
+      "id": "archive-0121",
       "title": "MEBIS 2026 Concludes in Dubai as AI Takes Centre Stage Across the Future of Banking",
       "category": "Financial Services AI",
       "score": 90,
@@ -2284,7 +2303,7 @@
       "updated_on": "2026-09-29"
     },
     {
-      "id": "archive-0121",
+      "id": "archive-0122",
       "title": "AI Agent Identity & Access Management Market Size, Share & Growth Report 2026-2035",
       "category": "Agent Execution",
       "score": 78,
@@ -2303,7 +2322,7 @@
       "updated_on": "2026-09-25"
     },
     {
-      "id": "archive-0122",
+      "id": "archive-0123",
       "title": "The Morning Risk Report: Congress Is Suddenly Waking Up to the AI Doomsday Threat",
       "category": "Agent Execution",
       "score": 78,
@@ -2322,7 +2341,7 @@
       "updated_on": "2026-09-23"
     },
     {
-      "id": "archive-0123",
+      "id": "archive-0124",
       "title": "Alibaba Shares Surge After Major AI Announcement Including a New Chip and a Massive Data Center",
       "category": "Compute & Chips",
       "score": 88,
@@ -2341,7 +2360,7 @@
       "updated_on": "2026-09-24"
     },
     {
-      "id": "archive-0124",
+      "id": "archive-0125",
       "title": "Five AI safety sessions every founder should have on their Disrupt 2026 agenda",
       "category": "Agent Execution",
       "score": 74,
@@ -2360,7 +2379,7 @@
       "updated_on": "2026-09-26"
     },
     {
-      "id": "archive-0125",
+      "id": "archive-0126",
       "title": "Okta adds AI agent runtime gateway, forms Blueprint Alliance with AWS and CrowdStrike",
       "category": "Agent Execution",
       "score": 74,
@@ -2379,7 +2398,7 @@
       "updated_on": "2026-09-29"
     },
     {
-      "id": "archive-0126",
+      "id": "archive-0127",
       "title": "Microsoft Positions Hyderabad Cloud Region as India’s AI Infrastructure Hub",
       "category": "Compute & Chips",
       "score": 92,
@@ -2398,7 +2417,7 @@
       "updated_on": "2026-09-29"
     },
     {
-      "id": "archive-0127",
+      "id": "archive-0128",
       "title": "Kenya’s approach to banking AI offers Nigeria a useful test case",
       "category": "Financial Services AI",
       "score": 86,
@@ -2417,7 +2436,7 @@
       "updated_on": "2026-09-26"
     },
     {
-      "id": "archive-0128",
+      "id": "archive-0129",
       "title": "AI data center builder Fluidstack raises $830M at $7.5B valuation",
       "category": "Compute & Chips",
       "score": 88,
@@ -2436,7 +2455,7 @@
       "updated_on": "2026-07-28"
     },
     {
-      "id": "archive-0129",
+      "id": "archive-0130",
       "title": "Microsoft and Mistral expand strategic partnership to give enterprises and regulated industries frontier AI they can control",
       "category": "Enterprise Memory",
       "score": 82,
@@ -2455,7 +2474,7 @@
       "updated_on": "2026-12-15"
     },
     {
-      "id": "archive-0130",
+      "id": "archive-0131",
       "title": "Interview: Agentic AI to drive blockchain adoption, says Animoca Brands' Evan Auyang",
       "category": "Agent Execution",
       "score": 78,
@@ -2474,7 +2493,7 @@
       "updated_on": "2026-07-22"
     },
     {
-      "id": "archive-0131",
+      "id": "archive-0132",
       "title": "Nvidia-backed Nscale, Anthropic in talks for new $45bln AI cloud deal, source says",
       "category": "Compute & Chips",
       "score": 92,
@@ -2493,7 +2512,7 @@
       "updated_on": "2026-10-26"
     },
     {
-      "id": "archive-0132",
+      "id": "archive-0133",
       "title": "Prosecutors call Saudi suspect and ex-OpenAI worker Abdulrahman Alfozan 'an ongoing danger'",
       "category": "GCC / Middle East",
       "score": 88,
@@ -2512,7 +2531,7 @@
       "updated_on": "2026-10-21"
     },
     {
-      "id": "archive-0133",
+      "id": "archive-0134",
       "title": "UAE Agentic AI Market Size, Share,Trends, Growth Analysis Report, 2030",
       "category": "Agent Execution",
       "score": 78,
@@ -2531,7 +2550,7 @@
       "updated_on": "2026-08-21"
     },
     {
-      "id": "archive-0134",
+      "id": "archive-0135",
       "title": "Trane Technologies and Eaton collaborate on industry-first reference design to help boost AI data center efficiency and cut installation costs",
       "category": "Compute & Chips",
       "score": 92,
@@ -2550,7 +2569,7 @@
       "updated_on": "2026-08-24"
     },
     {
-      "id": "archive-0135",
+      "id": "archive-0136",
       "title": "Microsoft and organizations across industries launch AI Transparency Initiative to strengthen enterprise trust in AI models and agents",
       "category": "Agent Execution",
       "score": 74,
@@ -2569,7 +2588,7 @@
       "updated_on": "2026-11-23"
     },
     {
-      "id": "archive-0136",
+      "id": "archive-0137",
       "title": "Pedestal AI raises $4.7 million to agentify the supply chain",
       "category": "Agent Execution",
       "score": 74,
@@ -2588,7 +2607,7 @@
       "updated_on": "2026-11-18"
     },
     {
-      "id": "archive-0137",
+      "id": "archive-0138",
       "title": "Singular Link invests in FluidCloud as Saudi Arabia expands sovereign cloud and AI infrastructure",
       "category": "Compute & Chips",
       "score": 92,
@@ -2607,7 +2626,7 @@
       "updated_on": "2026-11-20"
     },
     {
-      "id": "archive-0138",
+      "id": "archive-0139",
       "title": "UAE’s AI build-out 'depends on a united approach to power, security'",
       "category": "GCC / Middle East",
       "score": 88,
@@ -2626,7 +2645,7 @@
       "updated_on": "2026-11-23"
     },
     {
-      "id": "archive-0139",
+      "id": "archive-0140",
       "title": "UAE’s AI build-out depends on a united approach to power, security and architecture",
       "category": "GCC / Middle East",
       "score": 88,
@@ -2645,7 +2664,7 @@
       "updated_on": "2026-11-17"
     },
     {
-      "id": "archive-0140",
+      "id": "archive-0141",
       "title": "GPT-7 Release Date: What We Know, and Why the Next GPT Probably Isn't GPT-7",
       "category": "Model Intelligence",
       "score": 72,
@@ -2664,7 +2683,7 @@
       "updated_on": "2026-11-19"
     },
     {
-      "id": "archive-0141",
+      "id": "archive-0142",
       "title": "Meta now lets AI agents handle the boring parts of WhatsApp Business setup",
       "category": "Agent Execution",
       "score": 74,
@@ -2683,7 +2702,7 @@
       "updated_on": "2026-09-16"
     },
     {
-      "id": "archive-0142",
+      "id": "archive-0143",
       "title": "Early Anthropic hire, former METR COO have found a way to rein in rogue AI agents",
       "category": "Agent Execution",
       "score": 74,
@@ -2702,7 +2721,7 @@
       "updated_on": "2026-09-22"
     },
     {
-      "id": "archive-0143",
+      "id": "archive-0144",
       "title": "Salesforce debuts Koa, a specialized model built to reason about CRM data",
       "category": "Model Intelligence",
       "score": 72,
@@ -2721,7 +2740,7 @@
       "updated_on": "2026-09-21"
     },
     {
-      "id": "archive-0144",
+      "id": "archive-0145",
       "title": "Top 25 Generative AI Finance Use Cases",
       "category": "Agent Execution",
       "score": 74,
@@ -2740,7 +2759,7 @@
       "updated_on": "2026-09-21"
     },
     {
-      "id": "archive-0145",
+      "id": "archive-0146",
       "title": "Doppel raises $150M at $1.25B valuation to protect people and AI agents from phishing",
       "category": "Agent Execution",
       "score": 74,
@@ -2755,11 +2774,11 @@
       "region": "Global",
       "freshness": "fresh",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16",
-      "updated_on": "2026-12-16"
+      "last_seen": "2026-12-17",
+      "updated_on": "2026-12-17"
     },
     {
-      "id": "archive-0146",
+      "id": "archive-0147",
       "title": "AI agents are running into a busywork problem",
       "category": "Agent Execution",
       "score": 74,
@@ -2774,11 +2793,11 @@
       "region": "Global",
       "freshness": "fresh",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-16",
-      "updated_on": "2026-12-16"
+      "last_seen": "2026-12-17",
+      "updated_on": "2026-12-17"
     },
     {
-      "id": "archive-0147",
+      "id": "archive-0148",
       "title": "AI use is accelerating. So is the gap between companies.",
       "category": "Agent Execution",
       "score": 74,
@@ -2793,11 +2812,11 @@
       "region": "Global",
       "freshness": "fresh",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16",
-      "updated_on": "2026-12-16"
+      "last_seen": "2026-12-17",
+      "updated_on": "2026-12-17"
     },
     {
-      "id": "archive-0148",
+      "id": "archive-0149",
       "title": "EFG Holding signs AWS enterprise agreement to move to cloud and AI",
       "category": "Compute & Chips",
       "score": 92,
@@ -2812,11 +2831,11 @@
       "region": "GCC / Middle East",
       "freshness": "fresh",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-16",
-      "updated_on": "2026-12-16"
+      "last_seen": "2026-12-17",
+      "updated_on": "2026-12-17"
     },
     {
-      "id": "archive-0149",
+      "id": "archive-0150",
       "title": "Snowflake and AWS Ink USD 6bn Deal to Drive Agentic AI Adoption",
       "category": "Agent Execution",
       "score": 78,
@@ -2835,7 +2854,7 @@
       "updated_on": "2026-07-15"
     },
     {
-      "id": "archive-0150",
+      "id": "archive-0151",
       "title": "Gemini 4 Argon reaches Gemini app Pro and Ultra subscribers alongside a new tasks mode",
       "category": "Model Intelligence",
       "score": 72,
@@ -2854,7 +2873,7 @@
       "updated_on": "2026-10-14"
     },
     {
-      "id": "archive-0151",
+      "id": "archive-0152",
       "title": "Pluto Security raises $42M as AI gives enterprise security teams a new headache",
       "category": "Agent Execution",
       "score": 74,
@@ -2873,7 +2892,7 @@
       "updated_on": "2026-10-14"
     },
     {
-      "id": "archive-0152",
+      "id": "archive-0153",
       "title": "OpenAI's AI agent platform is used by twice as many companies as Anthropic's, new VentureBeat survey finds",
       "category": "Agent Execution",
       "score": 74,
@@ -2892,7 +2911,7 @@
       "updated_on": "2026-10-19"
     },
     {
-      "id": "archive-0153",
+      "id": "archive-0154",
       "title": "AI customer service startup Decagon held early buyout talks with ServiceNow",
       "category": "Agent Execution",
       "score": 74,
@@ -2911,7 +2930,7 @@
       "updated_on": "2026-10-14"
     },
     {
-      "id": "archive-0154",
+      "id": "archive-0155",
       "title": "Bloomberg launches enterprise MCP for AI data access",
       "category": "Agent Execution",
       "score": 74,
@@ -2930,7 +2949,7 @@
       "updated_on": "2026-10-14"
     },
     {
-      "id": "archive-0155",
+      "id": "archive-0156",
       "title": "EXCLUSIVE: Banking watchdogs ramp up AI scrutiny as stability fears mount, sources say",
       "category": "Financial Services AI",
       "score": 86,
@@ -2949,7 +2968,7 @@
       "updated_on": "2026-10-19"
     },
     {
-      "id": "archive-0156",
+      "id": "archive-0157",
       "title": "Exclusive-Banking watchdogs ramp up AI scrutiny as stability fears mount, sources say",
       "category": "Financial Services AI",
       "score": 90,
@@ -2968,7 +2987,7 @@
       "updated_on": "2026-10-19"
     },
     {
-      "id": "archive-0157",
+      "id": "archive-0158",
       "title": "Banking Regulators Reportedly Step Up Scrutiny of AI Risks at Banks, Sources Say",
       "category": "Governance & Risk",
       "score": 95,
@@ -2987,7 +3006,7 @@
       "updated_on": "2026-10-14"
     },
     {
-      "id": "archive-0158",
+      "id": "archive-0159",
       "title": "Nvidia releases Nemotron 3.5 Lightning and NeMo Switchyard to give enterprise AI capability options",
       "category": "Agent Execution",
       "score": 74,
@@ -3006,7 +3025,7 @@
       "updated_on": "2026-08-14"
     },
     {
-      "id": "archive-0159",
+      "id": "archive-0160",
       "title": "Introducing Businesses in ChatGPT",
       "category": "Model Intelligence",
       "score": 72,
@@ -3025,7 +3044,7 @@
       "updated_on": "2026-11-16"
     },
     {
-      "id": "archive-0160",
+      "id": "archive-0161",
       "title": "Anthropic launches Anthropic Meetings to turn workplace discussions into plans and tasks",
       "category": "Agent Execution",
       "score": 74,
@@ -3044,7 +3063,7 @@
       "updated_on": "2026-11-12"
     },
     {
-      "id": "archive-0161",
+      "id": "archive-0162",
       "title": "Meta’s AI agent Muse lands on Apple Watch and Android Wear OS",
       "category": "Agent Execution",
       "score": 74,
@@ -3063,7 +3082,7 @@
       "updated_on": "2026-11-11"
     },
     {
-      "id": "archive-0162",
+      "id": "archive-0163",
       "title": "Adobe Puts Coworker in GenStudio to Oversee the Content Supply Chain",
       "category": "Agent Execution",
       "score": 74,
@@ -3082,7 +3101,7 @@
       "updated_on": "2026-11-12"
     },
     {
-      "id": "archive-0163",
+      "id": "archive-0164",
       "title": "IBM and Microsoft announce a new AI agent platform designed for industry-specific transformation",
       "category": "Agent Execution",
       "score": 74,
@@ -3101,7 +3120,7 @@
       "updated_on": "2026-11-16"
     },
     {
-      "id": "archive-0164",
+      "id": "archive-0165",
       "title": "Global Banking Annual Review 2026: The AI disruption dividend",
       "category": "Enterprise Memory",
       "score": 86,
@@ -3120,7 +3139,7 @@
       "updated_on": "2026-11-16"
     },
     {
-      "id": "archive-0165",
+      "id": "archive-0166",
       "title": "Meta debuts its Muse AI agent. Will consumers trust it?",
       "category": "Agent Execution",
       "score": 74,
@@ -3139,7 +3158,7 @@
       "updated_on": "2026-09-15"
     },
     {
-      "id": "archive-0166",
+      "id": "archive-0167",
       "title": "Agentic AI Engineers Demand Soars 260% in India Tech Market",
       "category": "Agent Execution",
       "score": 74,
@@ -3158,7 +3177,7 @@
       "updated_on": "2026-09-11"
     },
     {
-      "id": "archive-0167",
+      "id": "archive-0168",
       "title": "Google Cloud races to catch up in the AI deployment wars with Accenture deal",
       "category": "Enterprise Memory",
       "score": 82,
@@ -3177,7 +3196,7 @@
       "updated_on": "2026-09-09"
     },
     {
-      "id": "archive-0168",
+      "id": "archive-0169",
       "title": "The Work Now Within Reach",
       "category": "Agent Execution",
       "score": 74,
@@ -3196,7 +3215,7 @@
       "updated_on": "2026-09-15"
     },
     {
-      "id": "archive-0169",
+      "id": "archive-0170",
       "title": "Google says attackers used AI agents to steal credentials in under six hours",
       "category": "Agent Execution",
       "score": 74,
@@ -3215,7 +3234,7 @@
       "updated_on": "2026-09-11"
     },
     {
-      "id": "archive-0170",
+      "id": "archive-0171",
       "title": "Standard Chartered: Nearly two-thirds of Saudi businesses see AI as key to advancing trade",
       "category": "Enterprise Memory",
       "score": 86,
@@ -3234,7 +3253,7 @@
       "updated_on": "2026-09-11"
     },
     {
-      "id": "archive-0171",
+      "id": "archive-0172",
       "title": "OpenAI chief scientist argues for AI research slowdown",
       "category": "Research",
       "score": 79,
@@ -3253,7 +3272,7 @@
       "updated_on": "2026-09-09"
     },
     {
-      "id": "archive-0172",
+      "id": "archive-0173",
       "title": "Microsoft calls for AI laws, warning that agents are slipping out of human control",
       "category": "Agent Execution",
       "score": 74,
@@ -3272,7 +3291,7 @@
       "updated_on": "2026-12-11"
     },
     {
-      "id": "archive-0173",
+      "id": "archive-0174",
       "title": "Nori launches an AI agent to help families manage their everyday lives",
       "category": "Agent Execution",
       "score": 74,
@@ -3291,7 +3310,7 @@
       "updated_on": "2026-12-13"
     },
     {
-      "id": "archive-0174",
+      "id": "archive-0175",
       "title": "Microsoft’s Brad Smith Warns AI Is ‘Slipping Beyond Our Control’ - أراجيك",
       "category": "Enterprise Memory",
       "score": 86,
@@ -3306,25 +3325,6 @@
       "region": "GCC / Middle East",
       "freshness": "fresh",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10",
-      "updated_on": "2026-12-10"
-    },
-    {
-      "id": "archive-0175",
-      "title": "AI in Finance – News on AI in Banking & Payments",
-      "category": "Financial Services AI",
-      "score": 90,
-      "date": "Tue, 08 Dec 2026 13:22:22 GMT",
-      "publication_date": "Tue, 08 Dec 2026 13:22:22 GMT",
-      "source": "ffnews.com",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFA0TGZZMDFwNXpwanlCbURRX2tKNG02bU5uSWdVZTctTThyYU9hMEVzZnNtV2d6V29NRzhaZUF5OXR1SWdvRFhr?oc=5",
-      "source_url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFA0TGZZMDFwNXpwanlCbURRX2tKNG02bU5uSWdVZTctTThyYU9hMEVzZnNtV2d6V29NRzhaZUF5OXR1SWdvRFhr?oc=5",
-      "summary": "AI in Finance – News on AI in Banking & Payments FF News",
-      "whyItMatters": "The financial-sector AI race is shifting from assistant adoption to governed workflow execution.",
-      "readerQuestion": "Pick one high-value workflow and move it from copilot assistance to measured, governed action.",
-      "region": "GCC / Middle East",
-      "freshness": "fresh",
-      "first_seen": "2026-11-29",
       "last_seen": "2026-12-10",
       "updated_on": "2026-12-10"
     },
@@ -4009,8 +4009,8 @@
       "region": "Global",
       "freshness": "carry-forward",
       "first_seen": "2026-07-27",
-      "last_seen": "2026-12-16",
-      "updated_on": "2026-12-16"
+      "last_seen": "2026-12-17",
+      "updated_on": "2026-12-17"
     },
     {
       "id": "archive-0212",
@@ -5320,8 +5320,8 @@
       "region": "Global",
       "freshness": "carry-forward",
       "first_seen": "2026-07-27",
-      "last_seen": "2026-12-16",
-      "updated_on": "2026-12-16"
+      "last_seen": "2026-12-17",
+      "updated_on": "2026-12-17"
     },
     {
       "id": "archive-0281",
@@ -7372,8 +7372,8 @@
       "region": "Global",
       "freshness": "carry-forward",
       "first_seen": "2026-07-25",
-      "last_seen": "2026-12-16",
-      "updated_on": "2026-12-16"
+      "last_seen": "2026-12-17",
+      "updated_on": "2026-12-17"
     },
     {
       "id": "archive-0389",
@@ -7391,8 +7391,8 @@
       "region": "Global",
       "freshness": "carry-forward",
       "first_seen": "2026-07-27",
-      "last_seen": "2026-12-16",
-      "updated_on": "2026-12-16"
+      "last_seen": "2026-12-17",
+      "updated_on": "2026-12-17"
     },
     {
       "id": "archive-0390",
@@ -7410,8 +7410,8 @@
       "region": "GCC / Middle East",
       "freshness": "carry-forward",
       "first_seen": "2026-07-27",
-      "last_seen": "2026-12-16",
-      "updated_on": "2026-12-16"
+      "last_seen": "2026-12-17",
+      "updated_on": "2026-12-17"
     },
     {
       "id": "archive-0391",

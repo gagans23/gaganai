@@ -1,5 +1,5 @@
 window.GAGANAI_RADAR = {
-  "reviewed": "December 16, 2026",
+  "reviewed": "December 17, 2026",
   "filters": [
     "All",
     "GCC",
@@ -189,47 +189,36 @@ window.GAGANAI_RADAR = {
   "marketChatter": [
     {
       "platform": "Hacker News",
-      "name": "New DeepSeek Flash gains 12 points on the Artificial Analysis Coding Agent Index",
-      "handle": "77 points / 28 comments",
+      "name": "Show HN: PolyAct – A coding agent that works on multiple tasks in parallel",
+      "handle": "6 points / 0 comments",
       "role": "Builder discussion",
       "signal": "Early technical reaction from operators and builders.",
       "text": "Use this as sentiment and technical challenge data, then verify against primary sources before promoting it as news.",
-      "url": "https://news.ycombinator.com/item?id=50916885",
+      "url": "https://news.ycombinator.com/item?id=50926652",
       "published": "2026-12-16",
-      "score": 99
+      "score": 6
     },
     {
       "platform": "Hacker News",
-      "name": "Business Rules with Coding Agents/Agents in General",
-      "handle": "6 points / 1 comments",
+      "name": "Show HN: Kram Relay – open-source AI agent harness in the browser tab",
+      "handle": "2 points / 1 comments",
       "role": "Builder discussion",
       "signal": "Early technical reaction from operators and builders.",
       "text": "Use this as sentiment and technical challenge data, then verify against primary sources before promoting it as news.",
-      "url": "https://news.ycombinator.com/item?id=50914214",
-      "published": "2026-12-16",
-      "score": 7
+      "url": "https://news.ycombinator.com/item?id=50930618",
+      "published": "2026-12-17",
+      "score": 3
     },
     {
       "platform": "Hacker News",
-      "name": "Tricking offensive AI agents into wasting time playing video games slows attacks",
-      "handle": "4 points / 1 comments",
+      "name": "Why haven't I warmed up to AI (coding) agents?",
+      "handle": "1 points / 2 comments",
       "role": "Builder discussion",
       "signal": "Early technical reaction from operators and builders.",
       "text": "Use this as sentiment and technical challenge data, then verify against primary sources before promoting it as news.",
-      "url": "https://news.ycombinator.com/item?id=50917034",
-      "published": "2026-12-16",
-      "score": 5
-    },
-    {
-      "platform": "Hacker News",
-      "name": "The Superpowers plugin is probably making your AI coding agent worse",
-      "handle": "5 points / 0 comments",
-      "role": "Builder discussion",
-      "signal": "Early technical reaction from operators and builders.",
-      "text": "Use this as sentiment and technical challenge data, then verify against primary sources before promoting it as news.",
-      "url": "https://news.ycombinator.com/item?id=50915073",
-      "published": "2026-12-16",
-      "score": 5
+      "url": "https://news.ycombinator.com/item?id=50928654",
+      "published": "2026-12-17",
+      "score": 3
     },
     {
       "platform": "X",
@@ -239,7 +228,7 @@ window.GAGANAI_RADAR = {
       "signal": "Useful for demos, founder claims, sudden objections, and sentiment shifts.",
       "text": "X is monitored as a live chatter surface. Claims from this stream need confirmation before becoming front-page news.",
       "url": "https://x.com/search?q=AI+agents+enterprise+governance+banking&src=typed_query&f=live",
-      "published": "2026-12-16",
+      "published": "2026-12-17",
       "score": 1
     },
     {
@@ -250,7 +239,7 @@ window.GAGANAI_RADAR = {
       "signal": "Useful for demos, founder claims, sudden objections, and sentiment shifts.",
       "text": "X is monitored as a live chatter surface. Claims from this stream need confirmation before becoming front-page news.",
       "url": "https://x.com/search?q=agentic+AI+deployment+failure+security&src=typed_query&f=live",
-      "published": "2026-12-16",
+      "published": "2026-12-17",
       "score": 1
     },
     {
@@ -261,7 +250,7 @@ window.GAGANAI_RADAR = {
       "signal": "Useful for demos, founder claims, sudden objections, and sentiment shifts.",
       "text": "X is monitored as a live chatter surface. Claims from this stream need confirmation before becoming front-page news.",
       "url": "https://x.com/search?q=GCC+AI+UAE+Saudi+agents+banking&src=typed_query&f=live",
-      "published": "2026-12-16",
+      "published": "2026-12-17",
       "score": 1
     },
     {
@@ -290,6 +279,15 @@ window.GAGANAI_RADAR = {
       "signal": "Useful for seeing what researchers and practitioners think is real versus overclaimed.",
       "text": "Good for checking whether a claimed advance is technically meaningful or just launch language.",
       "url": "https://www.reddit.com/r/MachineLearning/"
+    },
+    {
+      "platform": "GitHub",
+      "name": "GitHub Trending",
+      "handle": "github.com/trending",
+      "role": "Breakout repos, tooling velocity, and infrastructure momentum",
+      "signal": "Useful when a repo starts changing builder behavior before it generates enterprise headlines.",
+      "text": "Watch repos that cluster around agents, MCP, evals, observability, local inference, and deployment control.",
+      "url": "https://github.com/trending"
     }
   ],
   "workforceTracker": {
@@ -379,15 +377,15 @@ window.GAGANAI_RADAR = {
       "count": 3
     },
     {
-      "desk": "Enterprise Strategy",
+      "desk": "Banking AI",
       "count": 2
     },
     {
-      "desk": "Banking AI",
+      "desk": "Compute & Infrastructure",
       "count": 1
     },
     {
-      "desk": "Compute & Infrastructure",
+      "desk": "Enterprise Strategy",
       "count": 1
     },
     {
@@ -429,27 +427,28 @@ window.GAGANAI_RADAR = {
         },
         {
           "id": "signal-002",
-          "date": "Mon, 14 Dec 2026 01:11:02 GMT",
-          "title": "When AI Spends Your Money, Who Protects Your Wallet? – OpEd",
+          "date": "Wed, 16 Dec 2026 12:03:13 GMT",
+          "title": "AI in Finance – News on AI in Banking & Payments",
           "region": "GCC",
-          "category": "Enterprise Memory",
+          "category": "Financial Services AI",
           "tags": [
             "GCC",
-            "Consulting",
+            "Financial Services",
+            "Banks",
             "Enterprise Platforms"
           ],
-          "theme": "gcc-state-capacity",
-          "score": 86,
-          "source": "eurasiareview.com",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQX3hFMmZtaGFzQy14OHZMQ2k3NFAteE1IdGhKSUN4Y0tla1FhcWJ6S3dNYWNKR3NZcGZmSFIzaDlIbGowOFJSN2RKaTZ0czB3M2EwQzJxZ0xvOHh5Z3JDaU96R3FBbkJxQmprZjdURTNIZHRXcEIwckVCVjRBcnduN29nTDM5SHprVll1aWt2NTE2TDE5eDlZaXhnTQ?oc=5",
-          "whatChanged": "When AI Spends Your Money, Who Protects Your Wallet? – OpEd Eurasia Review",
-          "whyItMatters": "Consulting signals matter when they show how large enterprises are packaging AI into operating-model change, controls, and sector-specific transformation programs.",
-          "readThrough": "Separate generic AI messaging from repeatable delivery patterns that regulated institutions could actually adopt this year.",
+          "theme": "banking-execution",
+          "score": 90,
+          "source": "ffnews.com",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFA0TGZZMDFwNXpwanlCbURRX2tKNG02bU5uSWdVZTctTThyYU9hMEVzZnNtV2d6V29NRzhaZUF5OXR1SWdvRFhr?oc=5",
+          "whatChanged": "AI in Finance – News on AI in Banking & Payments FF News",
+          "whyItMatters": "The financial-sector AI race is shifting from assistant adoption to governed workflow execution.",
+          "readThrough": "Pick one high-value workflow and move it from copilot assistance to measured, governed action.",
           "freshness": "fresh",
           "source_type": "company",
           "sourceGrade": "B",
-          "newsQuality": 89,
-          "desk": "Enterprise Strategy",
+          "newsQuality": 82,
+          "desk": "Banking AI",
           "evidenceStrength": "High",
           "gccRelevance": "Direct",
           "actionability": "Immediate"
@@ -542,6 +541,34 @@ window.GAGANAI_RADAR = {
           "actionability": "Immediate"
         },
         {
+          "id": "signal-002",
+          "date": "Wed, 16 Dec 2026 12:03:13 GMT",
+          "title": "AI in Finance – News on AI in Banking & Payments",
+          "region": "GCC",
+          "category": "Financial Services AI",
+          "tags": [
+            "GCC",
+            "Financial Services",
+            "Banks",
+            "Enterprise Platforms"
+          ],
+          "theme": "banking-execution",
+          "score": 90,
+          "source": "ffnews.com",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFA0TGZZMDFwNXpwanlCbURRX2tKNG02bU5uSWdVZTctTThyYU9hMEVzZnNtV2d6V29NRzhaZUF5OXR1SWdvRFhr?oc=5",
+          "whatChanged": "AI in Finance – News on AI in Banking & Payments FF News",
+          "whyItMatters": "The financial-sector AI race is shifting from assistant adoption to governed workflow execution.",
+          "readThrough": "Pick one high-value workflow and move it from copilot assistance to measured, governed action.",
+          "freshness": "fresh",
+          "source_type": "company",
+          "sourceGrade": "B",
+          "newsQuality": 82,
+          "desk": "Banking AI",
+          "evidenceStrength": "High",
+          "gccRelevance": "Direct",
+          "actionability": "Immediate"
+        },
+        {
           "id": "signal-007",
           "date": "Fri, 24 Jul 2026 03:29:27 GMT",
           "title": "No, AI does not have 'free will'",
@@ -566,33 +593,6 @@ window.GAGANAI_RADAR = {
           "evidenceStrength": "High",
           "gccRelevance": "Direct",
           "actionability": "Near-term"
-        },
-        {
-          "id": "signal-002",
-          "date": "Mon, 14 Dec 2026 01:11:02 GMT",
-          "title": "When AI Spends Your Money, Who Protects Your Wallet? – OpEd",
-          "region": "GCC",
-          "category": "Enterprise Memory",
-          "tags": [
-            "GCC",
-            "Consulting",
-            "Enterprise Platforms"
-          ],
-          "theme": "gcc-state-capacity",
-          "score": 86,
-          "source": "eurasiareview.com",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQX3hFMmZtaGFzQy14OHZMQ2k3NFAteE1IdGhKSUN4Y0tla1FhcWJ6S3dNYWNKR3NZcGZmSFIzaDlIbGowOFJSN2RKaTZ0czB3M2EwQzJxZ0xvOHh5Z3JDaU96R3FBbkJxQmprZjdURTNIZHRXcEIwckVCVjRBcnduN29nTDM5SHprVll1aWt2NTE2TDE5eDlZaXhnTQ?oc=5",
-          "whatChanged": "When AI Spends Your Money, Who Protects Your Wallet? – OpEd Eurasia Review",
-          "whyItMatters": "Consulting signals matter when they show how large enterprises are packaging AI into operating-model change, controls, and sector-specific transformation programs.",
-          "readThrough": "Separate generic AI messaging from repeatable delivery patterns that regulated institutions could actually adopt this year.",
-          "freshness": "fresh",
-          "source_type": "company",
-          "sourceGrade": "B",
-          "newsQuality": 89,
-          "desk": "Enterprise Strategy",
-          "evidenceStrength": "High",
-          "gccRelevance": "Direct",
-          "actionability": "Immediate"
         },
         {
           "id": "signal-008",
@@ -821,27 +821,28 @@ window.GAGANAI_RADAR = {
     },
     {
       "id": "signal-002",
-      "date": "Mon, 14 Dec 2026 01:11:02 GMT",
-      "title": "When AI Spends Your Money, Who Protects Your Wallet? – OpEd",
+      "date": "Wed, 16 Dec 2026 12:03:13 GMT",
+      "title": "AI in Finance – News on AI in Banking & Payments",
       "region": "GCC",
-      "category": "Enterprise Memory",
+      "category": "Financial Services AI",
       "tags": [
         "GCC",
-        "Consulting",
+        "Financial Services",
+        "Banks",
         "Enterprise Platforms"
       ],
-      "theme": "gcc-state-capacity",
-      "score": 86,
-      "source": "eurasiareview.com",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQX3hFMmZtaGFzQy14OHZMQ2k3NFAteE1IdGhKSUN4Y0tla1FhcWJ6S3dNYWNKR3NZcGZmSFIzaDlIbGowOFJSN2RKaTZ0czB3M2EwQzJxZ0xvOHh5Z3JDaU96R3FBbkJxQmprZjdURTNIZHRXcEIwckVCVjRBcnduN29nTDM5SHprVll1aWt2NTE2TDE5eDlZaXhnTQ?oc=5",
-      "whatChanged": "When AI Spends Your Money, Who Protects Your Wallet? – OpEd Eurasia Review",
-      "whyItMatters": "Consulting signals matter when they show how large enterprises are packaging AI into operating-model change, controls, and sector-specific transformation programs.",
-      "readThrough": "Separate generic AI messaging from repeatable delivery patterns that regulated institutions could actually adopt this year.",
+      "theme": "banking-execution",
+      "score": 90,
+      "source": "ffnews.com",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFA0TGZZMDFwNXpwanlCbURRX2tKNG02bU5uSWdVZTctTThyYU9hMEVzZnNtV2d6V29NRzhaZUF5OXR1SWdvRFhr?oc=5",
+      "whatChanged": "AI in Finance – News on AI in Banking & Payments FF News",
+      "whyItMatters": "The financial-sector AI race is shifting from assistant adoption to governed workflow execution.",
+      "readThrough": "Pick one high-value workflow and move it from copilot assistance to measured, governed action.",
       "freshness": "fresh",
       "source_type": "company",
       "sourceGrade": "B",
-      "newsQuality": 89,
-      "desk": "Enterprise Strategy",
+      "newsQuality": 82,
+      "desk": "Banking AI",
       "evidenceStrength": "High",
       "gccRelevance": "Direct",
       "actionability": "Immediate"

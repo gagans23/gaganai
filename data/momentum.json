@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16",
+  "generated": "2026-12-17",
   "windowDays": 14,
   "ledgerRecords": 452,
   "method": "Trajectory compares the last 14 days against the 14 before it. A cluster is called close only when several independent actors repeat the same structural move. Counts are shown so a thin read stays visibly thin.",
@@ -7,10 +7,10 @@
     {
       "id": "governance-as-infrastructure",
       "title": "Governance is being poured as foundation, not bolted on after.",
-      "trend": "steady",
-      "detail": "2 in the last 14 days vs 2 before.",
+      "trend": "accelerating",
+      "detail": "2 in the last 14 days vs 1 before.",
       "recent": 2,
-      "prior": 2,
+      "prior": 1,
       "distinctActors": 2,
       "distinctRegions": 1,
       "signalCount": 7,
@@ -20,8 +20,8 @@
       "id": "governed-autonomy",
       "title": "The product is governed autonomy — capability and its leash shipped together.",
       "trend": "steady",
-      "detail": "38 in the last 14 days vs 31 before.",
-      "recent": 38,
+      "detail": "35 in the last 14 days vs 31 before.",
+      "recent": 35,
       "prior": 31,
       "distinctActors": 14,
       "distinctRegions": 2,
@@ -32,9 +32,9 @@
       "id": "gulf-industrialising",
       "title": "The Gulf is industrialising AI — ambition hardening into capacity.",
       "trend": "steady",
-      "detail": "16 in the last 14 days vs 23 before.",
-      "recent": 16,
-      "prior": 23,
+      "detail": "15 in the last 14 days vs 22 before.",
+      "recent": 15,
+      "prior": 22,
       "distinctActors": 8,
       "distinctRegions": 1,
       "signalCount": 6,
@@ -44,8 +44,8 @@
       "id": "labor-structural",
       "title": "The labor story turned structural — from 'does AI help' to 'which functions go away.'",
       "trend": "accelerating",
-      "detail": "22 in the last 14 days vs 13 before.",
-      "recent": 22,
+      "detail": "21 in the last 14 days vs 13 before.",
+      "recent": 21,
       "prior": 13,
       "distinctActors": 10,
       "distinctRegions": 1,
@@ -58,7 +58,7 @@
       "id": "compute-buildout",
       "label": "Compute capacity being committed ahead of demand",
       "count": 62,
-      "recent": 10,
+      "recent": 8,
       "distinctActors": 17,
       "distinctRegions": 2,
       "dominantTest": "Corroboration",
@@ -286,24 +286,24 @@
   "heat": [
     {
       "theme": "workflow-economics",
-      "recent": 22,
+      "recent": 21,
       "prior": 13,
       "trend": "accelerating",
-      "detail": "22 in the last 14 days vs 13 before."
+      "detail": "21 in the last 14 days vs 13 before."
     },
     {
       "theme": "gcc-state-capacity",
-      "recent": 13,
-      "prior": 22,
+      "recent": 12,
+      "prior": 21,
       "trend": "steady",
-      "detail": "13 in the last 14 days vs 22 before."
+      "detail": "12 in the last 14 days vs 21 before."
     },
     {
       "theme": "governed-autonomy",
-      "recent": 10,
+      "recent": 8,
       "prior": 4,
       "trend": "accelerating",
-      "detail": "10 in the last 14 days vs 4 before."
+      "detail": "8 in the last 14 days vs 4 before."
     },
     {
       "theme": "control-plane",
@@ -315,9 +315,9 @@
     {
       "theme": "banking-execution",
       "recent": 0,
-      "prior": 2,
+      "prior": 1,
       "trend": "cooling",
-      "detail": "0 in the last 14 days vs 2 before."
+      "detail": "0 in the last 14 days vs 1 before."
     },
     {
       "theme": "responsible-ai",
@@ -330,11 +330,11 @@
   "movers": [
     {
       "entity": "Agents",
-      "count": 27
+      "count": 26
     },
     {
       "entity": "OpenAI",
-      "count": 8
+      "count": 6
     },
     {
       "entity": "UAE",
@@ -353,12 +353,12 @@
       "count": 6
     },
     {
-      "entity": "Amazon",
-      "count": 4
+      "entity": "Saudi Arabia",
+      "count": 3
     },
     {
       "entity": "Anthropic",
-      "count": 4
+      "count": 3
     }
   ]
 }
