@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-17",
+  "generated": "2026-12-18",
   "stats": {
-    "articles": 452,
+    "articles": 453,
     "entities": 49,
     "edges": 97
   },
@@ -9,7 +9,7 @@
     {
       "id": 5,
       "label": "Agents & Applications",
-      "count": 354
+      "count": 355
     },
     {
       "id": 4,
@@ -39,7 +39,7 @@
     },
     {
       "id": "gcc-state-capacity",
-      "count": 138
+      "count": 139
     },
     {
       "id": "governed-autonomy",
@@ -62,8 +62,8 @@
     {
       "id": "Agents",
       "type": "concept",
-      "count": 278,
-      "score": 21073,
+      "count": 279,
+      "score": 21151,
       "layer": 5,
       "themes": [
         "workflow-economics",
@@ -94,8 +94,8 @@
     {
       "id": "UAE",
       "type": "place",
-      "count": 39,
-      "score": 3383,
+      "count": 40,
+      "score": 3461,
       "layer": 5,
       "themes": [
         "gcc-state-capacity",
@@ -739,12 +739,12 @@
     },
     {
       "source": "Agents",
-      "target": "Nvidia",
-      "weight": 11
+      "target": "UAE",
+      "weight": 12
     },
     {
       "source": "Agents",
-      "target": "UAE",
+      "target": "Nvidia",
       "weight": 11
     },
     {

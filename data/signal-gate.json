@@ -1,17 +1,17 @@
 {
-  "generated": "2026-12-17",
+  "generated": "2026-12-18",
   "month": "2026-06",
   "window": {
     "from": "June 15, 2026",
-    "to": "December 16, 2026"
+    "to": "December 18, 2026"
   },
   "stats": {
-    "stimuli": 452,
-    "signal": 395,
+    "stimuli": 453,
+    "signal": 396,
     "mapped": 19,
     "noise": 57,
     "attractors": 4,
-    "unresolved": 376
+    "unresolved": 377
   },
   "attractors": [
     {
@@ -443,6 +443,17 @@
       "date": "December 16, 2026",
       "tests": [
         "Money",
+        "Criterion-shift",
+        "Corroboration"
+      ]
+    },
+    {
+      "title": "Sapna Jadwani on building AI agents for UAE’s most regulated sectors",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOcFlTXzE1aUVRdUhpRFBsR1BjR05QVUhyclRkZGpHNXI3T2dOdW1rVGFWV1ZWS0lHYk5MdTc5ZWxKcFR5d29UQ3NibmVaWmtrd1VHeDAydjd2emkxSGJ4RTU0UTYzSDVtVkMzRUJfQVdEN1lXNHRoc1JBbEpzV2Z4a01LWUJOckFhM0FEcHZQZnNyTUlyR1hZX2cwTWk2WDF6cW5HU0gwUEkyWmUt?oc=5",
+      "layer": 5,
+      "date": "December 18, 2026",
+      "tests": [
+        "Mandate",
         "Criterion-shift",
         "Corroboration"
       ]
@@ -4165,9 +4176,11 @@
     }
   ],
   "delta": {
-    "asOf": "2026-12-17",
-    "previous": "2026-12-16",
-    "newSignals": [],
+    "asOf": "2026-12-18",
+    "previous": "2026-12-17",
+    "newSignals": [
+      "Sapna Jadwani on building AI agents for UAE’s most regulated sectors"
+    ],
     "removedSignals": [],
     "changes": []
   }

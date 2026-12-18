@@ -1,5 +1,5 @@
 window.GAGANAI_RADAR = {
-  "reviewed": "December 17, 2026",
+  "reviewed": "December 18, 2026",
   "filters": [
     "All",
     "GCC",
@@ -189,36 +189,36 @@ window.GAGANAI_RADAR = {
   "marketChatter": [
     {
       "platform": "Hacker News",
-      "name": "Show HN: PolyAct – A coding agent that works on multiple tasks in parallel",
-      "handle": "6 points / 0 comments",
+      "name": "Muxlio: Durable orchestration for mixing AI coding agents with shell commands",
+      "handle": "8 points / 0 comments",
       "role": "Builder discussion",
       "signal": "Early technical reaction from operators and builders.",
       "text": "Use this as sentiment and technical challenge data, then verify against primary sources before promoting it as news.",
-      "url": "https://news.ycombinator.com/item?id=50926652",
-      "published": "2026-12-16",
-      "score": 6
+      "url": "https://news.ycombinator.com/item?id=50940719",
+      "published": "2026-12-17",
+      "score": 8
     },
     {
       "platform": "Hacker News",
-      "name": "Show HN: Kram Relay – open-source AI agent harness in the browser tab",
-      "handle": "2 points / 1 comments",
+      "name": "Show HN: OpenSpans – Open-source router for AI agent traces, in Rust",
+      "handle": "5 points / 2 comments",
       "role": "Builder discussion",
       "signal": "Early technical reaction from operators and builders.",
       "text": "Use this as sentiment and technical challenge data, then verify against primary sources before promoting it as news.",
-      "url": "https://news.ycombinator.com/item?id=50930618",
+      "url": "https://news.ycombinator.com/item?id=50936318",
       "published": "2026-12-17",
-      "score": 3
+      "score": 7
     },
     {
       "platform": "Hacker News",
-      "name": "Why haven't I warmed up to AI (coding) agents?",
-      "handle": "1 points / 2 comments",
+      "name": "Google Workspace will force outside AI agents onto its MCP servers on Feb 1,2027",
+      "handle": "4 points / 0 comments",
       "role": "Builder discussion",
       "signal": "Early technical reaction from operators and builders.",
       "text": "Use this as sentiment and technical challenge data, then verify against primary sources before promoting it as news.",
-      "url": "https://news.ycombinator.com/item?id=50928654",
+      "url": "https://news.ycombinator.com/item?id=50943616",
       "published": "2026-12-17",
-      "score": 3
+      "score": 4
     },
     {
       "platform": "X",
@@ -228,7 +228,7 @@ window.GAGANAI_RADAR = {
       "signal": "Useful for demos, founder claims, sudden objections, and sentiment shifts.",
       "text": "X is monitored as a live chatter surface. Claims from this stream need confirmation before becoming front-page news.",
       "url": "https://x.com/search?q=AI+agents+enterprise+governance+banking&src=typed_query&f=live",
-      "published": "2026-12-17",
+      "published": "2026-12-18",
       "score": 1
     },
     {
@@ -239,7 +239,7 @@ window.GAGANAI_RADAR = {
       "signal": "Useful for demos, founder claims, sudden objections, and sentiment shifts.",
       "text": "X is monitored as a live chatter surface. Claims from this stream need confirmation before becoming front-page news.",
       "url": "https://x.com/search?q=agentic+AI+deployment+failure+security&src=typed_query&f=live",
-      "published": "2026-12-17",
+      "published": "2026-12-18",
       "score": 1
     },
     {
@@ -250,7 +250,7 @@ window.GAGANAI_RADAR = {
       "signal": "Useful for demos, founder claims, sudden objections, and sentiment shifts.",
       "text": "X is monitored as a live chatter surface. Claims from this stream need confirmation before becoming front-page news.",
       "url": "https://x.com/search?q=GCC+AI+UAE+Saudi+agents+banking&src=typed_query&f=live",
-      "published": "2026-12-17",
+      "published": "2026-12-18",
       "score": 1
     },
     {
@@ -370,7 +370,7 @@ window.GAGANAI_RADAR = {
   "deskSummary": [
     {
       "desk": "Agentic Systems",
-      "count": 4
+      "count": 5
     },
     {
       "desk": "Workforce Faultline",
@@ -379,10 +379,6 @@ window.GAGANAI_RADAR = {
     {
       "desk": "Banking AI",
       "count": 2
-    },
-    {
-      "desk": "Compute & Infrastructure",
-      "count": 1
     },
     {
       "desk": "Enterprise Strategy",
@@ -400,33 +396,6 @@ window.GAGANAI_RADAR = {
       "signals": [
         {
           "id": "signal-001",
-          "date": "Tue, 15 Dec 2026 06:00:00 GMT",
-          "title": "EFG Holding signs AWS enterprise agreement to move to cloud and AI",
-          "region": "GCC",
-          "category": "Compute & Chips",
-          "tags": [
-            "GCC",
-            "Compute",
-            "Enterprise Platforms"
-          ],
-          "theme": "governed-autonomy",
-          "score": 92,
-          "source": "zawya.com",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOVXFyNm1wVHRsY2hiTlJzaDFOYWZDUzFEV3UydHBlV3ZXZXQtczQwS1dsMEtDUHZxZzF4ckNjdWtFdXRBTEpDZGxCT2RRNnZfei1MdzR1OEFPSWN0cHZQWWxiNHZfVEs5YnF3U2dmNFE5QXJLRWFWeVJQSjNJNnBNZ05mMmFneFB1ekhrajQxY1paRnpCUkl6dDB6RTNvSUFTTUljZzV0QnJ6a21RbWw4OFhJdGxkR2o2b1FsSi1KdTFlVzhjeklpQlFhQ2xsQVE?oc=5",
-          "whatChanged": "EFG Holding signs AWS enterprise agreement to move to cloud and AI Zawya",
-          "whyItMatters": "Infrastructure choices are becoming strategy choices: they decide which regulated AI workloads can actually run.",
-          "readThrough": "Review which AI workloads are blocked by residency, latency, procurement, or third-party-risk constraints.",
-          "freshness": "fresh",
-          "source_type": "company",
-          "sourceGrade": "B",
-          "newsQuality": 89,
-          "desk": "Compute & Infrastructure",
-          "evidenceStrength": "High",
-          "gccRelevance": "Direct",
-          "actionability": "Immediate"
-        },
-        {
-          "id": "signal-002",
           "date": "Wed, 16 Dec 2026 12:03:13 GMT",
           "title": "AI in Finance – News on AI in Banking & Payments",
           "region": "GCC",
@@ -481,6 +450,33 @@ window.GAGANAI_RADAR = {
           "actionability": "Immediate"
         },
         {
+          "id": "signal-002",
+          "date": "Thu, 17 Dec 2026 22:00:00 GMT",
+          "title": "Sapna Jadwani on building AI agents for UAE’s most regulated sectors",
+          "region": "GCC",
+          "category": "Agent Execution",
+          "tags": [
+            "GCC",
+            "Agents",
+            "Enterprise Platforms"
+          ],
+          "theme": "gcc-state-capacity",
+          "score": 78,
+          "source": "enterpriseam.com",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOcFlTXzE1aUVRdUhpRFBsR1BjR05QVUhyclRkZGpHNXI3T2dOdW1rVGFWV1ZWS0lHYk5MdTc5ZWxKcFR5d29UQ3NibmVaWmtrd1VHeDAydjd2emkxSGJ4RTU0UTYzSDVtVkMzRUJfQVdEN1lXNHRoc1JBbEpzV2Z4a01LWUJOckFhM0FEcHZQZnNyTUlyR1hZX2cwTWk2WDF6cW5HU0gwUEkyWmUt?oc=5",
+          "whatChanged": "Sapna Jadwani on building AI agents for UAE’s most regulated sectors EnterpriseAM",
+          "whyItMatters": "The model layer is only one part of the story; advantage is moving toward context, control, evaluation, and distribution.",
+          "readThrough": "Test the signal against your own workflows: does it change cost, control, speed, or decision quality?",
+          "freshness": "fresh",
+          "source_type": "company",
+          "sourceGrade": "B",
+          "newsQuality": 82,
+          "desk": "Agentic Systems",
+          "evidenceStrength": "High",
+          "gccRelevance": "Direct",
+          "actionability": "Immediate"
+        },
+        {
           "id": "signal-005",
           "date": "Tue, 15 Dec 2026 22:51:00 GMT",
           "title": "Doppel raises $150M at $1.25B valuation to protect people and AI agents from phishing",
@@ -515,33 +511,6 @@ window.GAGANAI_RADAR = {
       "signals": [
         {
           "id": "signal-001",
-          "date": "Tue, 15 Dec 2026 06:00:00 GMT",
-          "title": "EFG Holding signs AWS enterprise agreement to move to cloud and AI",
-          "region": "GCC",
-          "category": "Compute & Chips",
-          "tags": [
-            "GCC",
-            "Compute",
-            "Enterprise Platforms"
-          ],
-          "theme": "governed-autonomy",
-          "score": 92,
-          "source": "zawya.com",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOVXFyNm1wVHRsY2hiTlJzaDFOYWZDUzFEV3UydHBlV3ZXZXQtczQwS1dsMEtDUHZxZzF4ckNjdWtFdXRBTEpDZGxCT2RRNnZfei1MdzR1OEFPSWN0cHZQWWxiNHZfVEs5YnF3U2dmNFE5QXJLRWFWeVJQSjNJNnBNZ05mMmFneFB1ekhrajQxY1paRnpCUkl6dDB6RTNvSUFTTUljZzV0QnJ6a21RbWw4OFhJdGxkR2o2b1FsSi1KdTFlVzhjeklpQlFhQ2xsQVE?oc=5",
-          "whatChanged": "EFG Holding signs AWS enterprise agreement to move to cloud and AI Zawya",
-          "whyItMatters": "Infrastructure choices are becoming strategy choices: they decide which regulated AI workloads can actually run.",
-          "readThrough": "Review which AI workloads are blocked by residency, latency, procurement, or third-party-risk constraints.",
-          "freshness": "fresh",
-          "source_type": "company",
-          "sourceGrade": "B",
-          "newsQuality": 89,
-          "desk": "Compute & Infrastructure",
-          "evidenceStrength": "High",
-          "gccRelevance": "Direct",
-          "actionability": "Immediate"
-        },
-        {
-          "id": "signal-002",
           "date": "Wed, 16 Dec 2026 12:03:13 GMT",
           "title": "AI in Finance – News on AI in Banking & Payments",
           "region": "GCC",
@@ -675,6 +644,33 @@ window.GAGANAI_RADAR = {
           "evidenceStrength": "High",
           "gccRelevance": "Direct",
           "actionability": "Immediate"
+        },
+        {
+          "id": "signal-002",
+          "date": "Thu, 17 Dec 2026 22:00:00 GMT",
+          "title": "Sapna Jadwani on building AI agents for UAE’s most regulated sectors",
+          "region": "GCC",
+          "category": "Agent Execution",
+          "tags": [
+            "GCC",
+            "Agents",
+            "Enterprise Platforms"
+          ],
+          "theme": "gcc-state-capacity",
+          "score": 78,
+          "source": "enterpriseam.com",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOcFlTXzE1aUVRdUhpRFBsR1BjR05QVUhyclRkZGpHNXI3T2dOdW1rVGFWV1ZWS0lHYk5MdTc5ZWxKcFR5d29UQ3NibmVaWmtrd1VHeDAydjd2emkxSGJ4RTU0UTYzSDVtVkMzRUJfQVdEN1lXNHRoc1JBbEpzV2Z4a01LWUJOckFhM0FEcHZQZnNyTUlyR1hZX2cwTWk2WDF6cW5HU0gwUEkyWmUt?oc=5",
+          "whatChanged": "Sapna Jadwani on building AI agents for UAE’s most regulated sectors EnterpriseAM",
+          "whyItMatters": "The model layer is only one part of the story; advantage is moving toward context, control, evaluation, and distribution.",
+          "readThrough": "Test the signal against your own workflows: does it change cost, control, speed, or decision quality?",
+          "freshness": "fresh",
+          "source_type": "company",
+          "sourceGrade": "B",
+          "newsQuality": 82,
+          "desk": "Agentic Systems",
+          "evidenceStrength": "High",
+          "gccRelevance": "Direct",
+          "actionability": "Immediate"
         }
       ]
     },
@@ -794,33 +790,6 @@ window.GAGANAI_RADAR = {
   "signals": [
     {
       "id": "signal-001",
-      "date": "Tue, 15 Dec 2026 06:00:00 GMT",
-      "title": "EFG Holding signs AWS enterprise agreement to move to cloud and AI",
-      "region": "GCC",
-      "category": "Compute & Chips",
-      "tags": [
-        "GCC",
-        "Compute",
-        "Enterprise Platforms"
-      ],
-      "theme": "governed-autonomy",
-      "score": 92,
-      "source": "zawya.com",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOVXFyNm1wVHRsY2hiTlJzaDFOYWZDUzFEV3UydHBlV3ZXZXQtczQwS1dsMEtDUHZxZzF4ckNjdWtFdXRBTEpDZGxCT2RRNnZfei1MdzR1OEFPSWN0cHZQWWxiNHZfVEs5YnF3U2dmNFE5QXJLRWFWeVJQSjNJNnBNZ05mMmFneFB1ekhrajQxY1paRnpCUkl6dDB6RTNvSUFTTUljZzV0QnJ6a21RbWw4OFhJdGxkR2o2b1FsSi1KdTFlVzhjeklpQlFhQ2xsQVE?oc=5",
-      "whatChanged": "EFG Holding signs AWS enterprise agreement to move to cloud and AI Zawya",
-      "whyItMatters": "Infrastructure choices are becoming strategy choices: they decide which regulated AI workloads can actually run.",
-      "readThrough": "Review which AI workloads are blocked by residency, latency, procurement, or third-party-risk constraints.",
-      "freshness": "fresh",
-      "source_type": "company",
-      "sourceGrade": "B",
-      "newsQuality": 89,
-      "desk": "Compute & Infrastructure",
-      "evidenceStrength": "High",
-      "gccRelevance": "Direct",
-      "actionability": "Immediate"
-    },
-    {
-      "id": "signal-002",
       "date": "Wed, 16 Dec 2026 12:03:13 GMT",
       "title": "AI in Finance – News on AI in Banking & Payments",
       "region": "GCC",
@@ -843,6 +812,33 @@ window.GAGANAI_RADAR = {
       "sourceGrade": "B",
       "newsQuality": 82,
       "desk": "Banking AI",
+      "evidenceStrength": "High",
+      "gccRelevance": "Direct",
+      "actionability": "Immediate"
+    },
+    {
+      "id": "signal-002",
+      "date": "Thu, 17 Dec 2026 22:00:00 GMT",
+      "title": "Sapna Jadwani on building AI agents for UAE’s most regulated sectors",
+      "region": "GCC",
+      "category": "Agent Execution",
+      "tags": [
+        "GCC",
+        "Agents",
+        "Enterprise Platforms"
+      ],
+      "theme": "gcc-state-capacity",
+      "score": 78,
+      "source": "enterpriseam.com",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOcFlTXzE1aUVRdUhpRFBsR1BjR05QVUhyclRkZGpHNXI3T2dOdW1rVGFWV1ZWS0lHYk5MdTc5ZWxKcFR5d29UQ3NibmVaWmtrd1VHeDAydjd2emkxSGJ4RTU0UTYzSDVtVkMzRUJfQVdEN1lXNHRoc1JBbEpzV2Z4a01LWUJOckFhM0FEcHZQZnNyTUlyR1hZX2cwTWk2WDF6cW5HU0gwUEkyWmUt?oc=5",
+      "whatChanged": "Sapna Jadwani on building AI agents for UAE’s most regulated sectors EnterpriseAM",
+      "whyItMatters": "The model layer is only one part of the story; advantage is moving toward context, control, evaluation, and distribution.",
+      "readThrough": "Test the signal against your own workflows: does it change cost, control, speed, or decision quality?",
+      "freshness": "fresh",
+      "source_type": "company",
+      "sourceGrade": "B",
+      "newsQuality": 82,
+      "desk": "Agentic Systems",
       "evidenceStrength": "High",
       "gccRelevance": "Direct",
       "actionability": "Immediate"

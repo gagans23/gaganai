@@ -1,18 +1,18 @@
 {
-  "generated": "2026-12-17",
+  "generated": "2026-12-18",
   "windowDays": 14,
-  "ledgerRecords": 452,
+  "ledgerRecords": 453,
   "method": "Trajectory compares the last 14 days against the 14 before it. A cluster is called close only when several independent actors repeat the same structural move. Counts are shown so a thin read stays visibly thin.",
   "trajectory": [
     {
       "id": "governance-as-infrastructure",
       "title": "Governance is being poured as foundation, not bolted on after.",
-      "trend": "accelerating",
-      "detail": "2 in the last 14 days vs 1 before.",
-      "recent": 2,
-      "prior": 1,
-      "distinctActors": 2,
-      "distinctRegions": 1,
+      "trend": "cooling",
+      "detail": "0 in the last 14 days vs 3 before.",
+      "recent": 0,
+      "prior": 3,
+      "distinctActors": 0,
+      "distinctRegions": 0,
       "signalCount": 7,
       "whatFollows": "A rule turned from suggested to required. Expect procurement gates, audit demands, and evidence requirements to reach vendors next."
     },
@@ -20,10 +20,10 @@
       "id": "governed-autonomy",
       "title": "The product is governed autonomy — capability and its leash shipped together.",
       "trend": "steady",
-      "detail": "35 in the last 14 days vs 31 before.",
-      "recent": 35,
+      "detail": "33 in the last 14 days vs 31 before.",
+      "recent": 33,
       "prior": 31,
-      "distinctActors": 14,
+      "distinctActors": 12,
       "distinctRegions": 2,
       "signalCount": 4,
       "whatFollows": "A one-off has become an institution. Permanence is the tell: expect standing budget, named owners, and reporting lines to follow."
@@ -32,9 +32,9 @@
       "id": "gulf-industrialising",
       "title": "The Gulf is industrialising AI — ambition hardening into capacity.",
       "trend": "steady",
-      "detail": "15 in the last 14 days vs 22 before.",
-      "recent": 15,
-      "prior": 22,
+      "detail": "16 in the last 14 days vs 19 before.",
+      "recent": 16,
+      "prior": 19,
       "distinctActors": 8,
       "distinctRegions": 1,
       "signalCount": 6,
@@ -43,11 +43,11 @@
     {
       "id": "labor-structural",
       "title": "The labor story turned structural — from 'does AI help' to 'which functions go away.'",
-      "trend": "accelerating",
-      "detail": "21 in the last 14 days vs 13 before.",
-      "recent": 21,
-      "prior": 13,
-      "distinctActors": 10,
+      "trend": "steady",
+      "detail": "17 in the last 14 days vs 15 before.",
+      "recent": 17,
+      "prior": 15,
+      "distinctActors": 7,
       "distinctRegions": 1,
       "signalCount": 2,
       "whatFollows": "What buyers are judged on is changing. Expect roadmaps and RFP language to be rewritten around it within a cycle or two."
@@ -92,7 +92,7 @@
       "id": "enterprise-adoption",
       "label": "Agents moving into core enterprise workflow",
       "count": 37,
-      "recent": 2,
+      "recent": 1,
       "distinctActors": 17,
       "distinctRegions": 2,
       "dominantTest": "Criterion-shift",
@@ -262,7 +262,7 @@
       "id": "regulatory-tightening",
       "label": "Supervisors moving from guidance to expectation",
       "count": 2,
-      "recent": 1,
+      "recent": 0,
       "distinctActors": 2,
       "distinctRegions": 2,
       "dominantTest": "Mandate",
@@ -286,17 +286,17 @@
   "heat": [
     {
       "theme": "workflow-economics",
-      "recent": 21,
-      "prior": 13,
-      "trend": "accelerating",
-      "detail": "21 in the last 14 days vs 13 before."
+      "recent": 17,
+      "prior": 15,
+      "trend": "steady",
+      "detail": "17 in the last 14 days vs 15 before."
     },
     {
       "theme": "gcc-state-capacity",
-      "recent": 12,
-      "prior": 21,
+      "recent": 13,
+      "prior": 18,
       "trend": "steady",
-      "detail": "12 in the last 14 days vs 21 before."
+      "detail": "13 in the last 14 days vs 18 before."
     },
     {
       "theme": "governed-autonomy",
@@ -330,14 +330,14 @@
   "movers": [
     {
       "entity": "Agents",
-      "count": 26
-    },
-    {
-      "entity": "OpenAI",
-      "count": 6
+      "count": 24
     },
     {
       "entity": "UAE",
+      "count": 7
+    },
+    {
+      "entity": "OpenAI",
       "count": 6
     },
     {
