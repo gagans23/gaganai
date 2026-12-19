@@ -1,17 +1,17 @@
 {
-  "generated": "2026-12-18",
+  "generated": "2026-12-19",
   "month": "2026-06",
   "window": {
     "from": "June 15, 2026",
-    "to": "December 18, 2026"
+    "to": "December 19, 2026"
   },
   "stats": {
-    "stimuli": 453,
-    "signal": 396,
+    "stimuli": 454,
+    "signal": 397,
     "mapped": 19,
     "noise": 57,
     "attractors": 4,
-    "unresolved": 377
+    "unresolved": 378
   },
   "attractors": [
     {
@@ -2160,6 +2160,15 @@
       ]
     },
     {
+      "title": "Top 23 Generative AI Finance Use Cases",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBWU2VBNWxybEkxWGd3VWJKaE5yTmRjTHIxNFEtdHF1bEJGREtxQ2V5U3N1eXl4eGcxenlIeW9PSlljVUdXQ05fWFJIWkRQRDZyMUxLcWQ3WQ?oc=5",
+      "layer": 5,
+      "date": "December 19, 2026",
+      "tests": [
+        "Criterion-shift"
+      ]
+    },
+    {
       "title": "An AI-Powered Flash Crash Is Coming. The Market Isn’t Ready.",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNczF3THF1TU0wTHZoTXNHVkFkajhnZEg1bWgwOUt3d3dzVWVBeXQtZXE4QVlWSE91SWlnTkRaWXdyYXhETXhwa0hpdEhwZk9QV0JuZlQyblR2ZGY0bHlfTnBtV0tiRDB0V3hnVk9BRkVFQzBROFl3M240TThGQnUtaF9BNmxlVWdtLUdOSzBoQjNua3I5U3hUaWRFaENpcW9lWWsw?oc=5",
       "layer": 5,
@@ -4176,10 +4185,10 @@
     }
   ],
   "delta": {
-    "asOf": "2026-12-18",
-    "previous": "2026-12-17",
+    "asOf": "2026-12-19",
+    "previous": "2026-12-18",
     "newSignals": [
-      "Sapna Jadwani on building AI agents for UAE’s most regulated sectors"
+      "Top 23 Generative AI Finance Use Cases"
     ],
     "removedSignals": [],
     "changes": []

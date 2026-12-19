@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-18",
+  "generated": "2026-12-19",
   "stats": {
-    "articles": 453,
+    "articles": 454,
     "entities": 49,
     "edges": 97
   },
@@ -9,7 +9,7 @@
     {
       "id": 5,
       "label": "Agents & Applications",
-      "count": 355
+      "count": 356
     },
     {
       "id": 4,
@@ -35,7 +35,7 @@
   "themes": [
     {
       "id": "workflow-economics",
-      "count": 189
+      "count": 190
     },
     {
       "id": "gcc-state-capacity",
@@ -62,8 +62,8 @@
     {
       "id": "Agents",
       "type": "concept",
-      "count": 279,
-      "score": 21151,
+      "count": 280,
+      "score": 21225,
       "layer": 5,
       "themes": [
         "workflow-economics",
