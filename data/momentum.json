@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-19",
+  "generated": "2026-12-20",
   "windowDays": 14,
-  "ledgerRecords": 454,
+  "ledgerRecords": 455,
   "method": "Trajectory compares the last 14 days against the 14 before it. A cluster is called close only when several independent actors repeat the same structural move. Counts are shown so a thin read stays visibly thin.",
   "trajectory": [
     {
@@ -20,9 +20,9 @@
       "id": "governed-autonomy",
       "title": "The product is governed autonomy — capability and its leash shipped together.",
       "trend": "steady",
-      "detail": "32 in the last 14 days vs 32 before.",
-      "recent": 32,
-      "prior": 32,
+      "detail": "29 in the last 14 days vs 34 before.",
+      "recent": 29,
+      "prior": 34,
       "distinctActors": 12,
       "distinctRegions": 2,
       "signalCount": 4,
@@ -32,9 +32,9 @@
       "id": "gulf-industrialising",
       "title": "The Gulf is industrialising AI — ambition hardening into capacity.",
       "trend": "steady",
-      "detail": "14 in the last 14 days vs 19 before.",
-      "recent": 14,
-      "prior": 19,
+      "detail": "12 in the last 14 days vs 20 before.",
+      "recent": 12,
+      "prior": 20,
       "distinctActors": 8,
       "distinctRegions": 1,
       "signalCount": 6,
@@ -44,9 +44,9 @@
       "id": "labor-structural",
       "title": "The labor story turned structural — from 'does AI help' to 'which functions go away.'",
       "trend": "steady",
-      "detail": "17 in the last 14 days vs 16 before.",
-      "recent": 17,
-      "prior": 16,
+      "detail": "18 in the last 14 days vs 15 before.",
+      "recent": 18,
+      "prior": 15,
       "distinctActors": 7,
       "distinctRegions": 1,
       "signalCount": 2,
@@ -58,7 +58,7 @@
       "id": "compute-buildout",
       "label": "Compute capacity being committed ahead of demand",
       "count": 62,
-      "recent": 7,
+      "recent": 6,
       "distinctActors": 17,
       "distinctRegions": 2,
       "dominantTest": "Corroboration",
@@ -125,8 +125,8 @@
     {
       "id": "agent-capital",
       "label": "Capital forming around agent infrastructure",
-      "count": 28,
-      "recent": 3,
+      "count": 29,
+      "recent": 4,
       "distinctActors": 10,
       "distinctRegions": 2,
       "dominantTest": "Money",
@@ -134,6 +134,11 @@
       "gap": "Enough independent actors to bind into a direction — needs an editorial read.",
       "whatFollows": "Capital commits before capability exists. Expect capacity, hiring, and vendor consolidation next — and procurement criteria to move once it lands.",
       "examples": [
+        {
+          "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTGc1eC1lMlF5QTZOQkpvZzJUdllaQW5hNHZlaXNRRi10TUUtc2g3bVZ2LXJCaVR2Smg4OEU3dzAza2lRVi1xbTA5RmZ5enJLRXczN29ETU1Md0hlcG1xV3FHeVY2RmRObUF6Z05MeGVuaTRxcF8xVEo1THFVdm11Z0xTZmplYTJYQzNIZGxGZTM2ZVpIUEp2SE1fMElGYlk?oc=5",
+          "date": "December 20, 2026"
+        },
         {
           "title": "Doppel raises $150M at $1.25B valuation to protect people and AI agents from phishing",
           "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNdmszVDY1bzlUMkItckFnRjI0SzJPS09BYXVlU2hURTBhbHlDUm5PT05KR3dZb1hEX0tLNkxJa1QzUmc1R0xLMURGbmVwa2NuZzNrUkRSMG9QYkY4WEhVM2R1dWltRGUzalUxa09BOEdwanl0N0tYbWtjV0d3di1MNXRXd2NjSzF0SVZiWkc5WC1CV2lTOWVaTUlLajlYdUhkWHBfU3ZfbmVwOTVpNTBheWNGbVNZQmRtVENpLQ?oc=5",
@@ -148,11 +153,6 @@
           "title": "Omantel-led consortium to build $1.5 billion AI data center designed for Nvidia chips",
           "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNdEQ4djFZaG1wbTE1YkxFT0NiWVVnMVpaZ0YtOXp5UkozZXB2NkJCTXA5bjZ5b1BZbzhlSTFZZ2x6VVVYRE93X3Q1Wl9Sdl9DZ1FrZkFoQVYwN3JCb2NQTVZVMVR2UzlNajNUX3RWVzBBa2ltQzFiOEtXU1lOSG5OZEhMc0Q0Sms1N0JWa0thMDE4V1hTNXpqVlBDYWxzRnE1NkVUT182alpmMUdjZXRkbHl4enh5R1BrWDdXWjJyQjh2bjJMRzlN?oc=5",
           "date": "December 14, 2026"
-        },
-        {
-          "title": "Supertake raises $20M to let AI agents turn your market predictions into stock portfolios",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPdlo2b3UxQkYyR3JpVHZaNC0xUXl2T2lIMk4ydlNTVnJzMUItM1BGcTM5TTZXLUxaTE5KY25jcXE2Y21USm5MVHdvSjhUby0tajZmNmVPalRCN3M0RjZYTXBPcWJKSFdiY3JHam9DSks0Und2Vm1FMnB2bTdQWFRQdmV6QkY2eXc1MUktNHdQUUpQNi1JZGQ4dTFrX0ZQblZjYXp6UU5Sa2hxWkZJR0dWOThxQkIxNGZVSzJfa0UtNHQ?oc=5",
-          "date": "November 24, 2026"
         }
       ]
     },
@@ -286,31 +286,31 @@
   "heat": [
     {
       "theme": "workflow-economics",
-      "recent": 17,
-      "prior": 16,
+      "recent": 18,
+      "prior": 15,
       "trend": "steady",
-      "detail": "17 in the last 14 days vs 16 before."
+      "detail": "18 in the last 14 days vs 15 before."
     },
     {
       "theme": "gcc-state-capacity",
-      "recent": 12,
-      "prior": 17,
+      "recent": 10,
+      "prior": 18,
       "trend": "steady",
-      "detail": "12 in the last 14 days vs 17 before."
+      "detail": "10 in the last 14 days vs 18 before."
     },
     {
       "theme": "governed-autonomy",
-      "recent": 7,
-      "prior": 5,
+      "recent": 6,
+      "prior": 6,
       "trend": "steady",
-      "detail": "7 in the last 14 days vs 5 before."
+      "detail": "6 in the last 14 days vs 6 before."
     },
     {
       "theme": "control-plane",
-      "recent": 2,
-      "prior": 0,
-      "trend": "emerging",
-      "detail": "2 in the last 14 days, nothing before it."
+      "recent": 1,
+      "prior": 1,
+      "trend": "steady",
+      "detail": "1 in the last 14 days vs 1 before."
     },
     {
       "theme": "banking-execution",
@@ -330,15 +330,7 @@
   "movers": [
     {
       "entity": "Agents",
-      "count": 23
-    },
-    {
-      "entity": "Google",
-      "count": 6
-    },
-    {
-      "entity": "Gemini",
-      "count": 6
+      "count": 22
     },
     {
       "entity": "UAE",
@@ -350,6 +342,14 @@
     },
     {
       "entity": "OpenAI",
+      "count": 5
+    },
+    {
+      "entity": "Gemini",
+      "count": 5
+    },
+    {
+      "entity": "Google",
       "count": 5
     },
     {

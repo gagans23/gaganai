@@ -1,5 +1,5 @@
 window.GAGANAI_RADAR = {
-  "reviewed": "December 19, 2026",
+  "reviewed": "December 20, 2026",
   "filters": [
     "All",
     "GCC",
@@ -189,47 +189,36 @@ window.GAGANAI_RADAR = {
   "marketChatter": [
     {
       "platform": "Hacker News",
-      "name": "Anthropic Expands Blocks on LLM Research",
-      "handle": "17 points / 3 comments",
+      "name": "Google releases an open-source tool that reduces coding agent token usage",
+      "handle": "104 points / 29 comments",
       "role": "Builder discussion",
       "signal": "Early technical reaction from operators and builders.",
       "text": "Use this as sentiment and technical challenge data, then verify against primary sources before promoting it as news.",
-      "url": "https://news.ycombinator.com/item?id=50961357",
+      "url": "https://news.ycombinator.com/item?id=50967147",
       "published": "2026-12-19",
-      "score": 20
+      "score": 99
     },
     {
       "platform": "Hacker News",
-      "name": "Ask HN: Do frontier labs make their AI more stupid before relaeses? If yes how?",
-      "handle": "2 points / 3 comments",
+      "name": "The AI Party: Britain's First Agentic MPs",
+      "handle": "4 points / 0 comments",
       "role": "Builder discussion",
       "signal": "Early technical reaction from operators and builders.",
       "text": "Use this as sentiment and technical challenge data, then verify against primary sources before promoting it as news.",
-      "url": "https://news.ycombinator.com/item?id=50958895",
-      "published": "2026-12-18",
-      "score": 5
-    },
-    {
-      "platform": "Hacker News",
-      "name": "OpenAI finds researchers often can't tell what its Codex agents decided",
-      "handle": "3 points / 1 comments",
-      "role": "Builder discussion",
-      "signal": "Early technical reaction from operators and builders.",
-      "text": "Use this as sentiment and technical challenge data, then verify against primary sources before promoting it as news.",
-      "url": "https://news.ycombinator.com/item?id=50959690",
+      "url": "https://news.ycombinator.com/item?id=50968625",
       "published": "2026-12-19",
       "score": 4
     },
     {
       "platform": "Hacker News",
-      "name": "Horoscode – find your builder type from your coding-agent sessions",
-      "handle": "2 points / 2 comments",
+      "name": "Show HN: Pkgpls–coding agents fix missing Linux packages without guessing names",
+      "handle": "3 points / 0 comments",
       "role": "Builder discussion",
       "signal": "Early technical reaction from operators and builders.",
       "text": "Use this as sentiment and technical challenge data, then verify against primary sources before promoting it as news.",
-      "url": "https://news.ycombinator.com/item?id=50955080",
-      "published": "2026-12-18",
-      "score": 4
+      "url": "https://news.ycombinator.com/item?id=50967659",
+      "published": "2026-12-19",
+      "score": 3
     },
     {
       "platform": "X",
@@ -239,7 +228,7 @@ window.GAGANAI_RADAR = {
       "signal": "Useful for demos, founder claims, sudden objections, and sentiment shifts.",
       "text": "X is monitored as a live chatter surface. Claims from this stream need confirmation before becoming front-page news.",
       "url": "https://x.com/search?q=AI+agents+enterprise+governance+banking&src=typed_query&f=live",
-      "published": "2026-12-19",
+      "published": "2026-12-20",
       "score": 1
     },
     {
@@ -250,7 +239,7 @@ window.GAGANAI_RADAR = {
       "signal": "Useful for demos, founder claims, sudden objections, and sentiment shifts.",
       "text": "X is monitored as a live chatter surface. Claims from this stream need confirmation before becoming front-page news.",
       "url": "https://x.com/search?q=agentic+AI+deployment+failure+security&src=typed_query&f=live",
-      "published": "2026-12-19",
+      "published": "2026-12-20",
       "score": 1
     },
     {
@@ -261,7 +250,7 @@ window.GAGANAI_RADAR = {
       "signal": "Useful for demos, founder claims, sudden objections, and sentiment shifts.",
       "text": "X is monitored as a live chatter surface. Claims from this stream need confirmation before becoming front-page news.",
       "url": "https://x.com/search?q=GCC+AI+UAE+Saudi+agents+banking&src=typed_query&f=live",
-      "published": "2026-12-19",
+      "published": "2026-12-20",
       "score": 1
     },
     {
@@ -290,6 +279,15 @@ window.GAGANAI_RADAR = {
       "signal": "Useful for seeing what researchers and practitioners think is real versus overclaimed.",
       "text": "Good for checking whether a claimed advance is technically meaningful or just launch language.",
       "url": "https://www.reddit.com/r/MachineLearning/"
+    },
+    {
+      "platform": "GitHub",
+      "name": "GitHub Trending",
+      "handle": "github.com/trending",
+      "role": "Breakout repos, tooling velocity, and infrastructure momentum",
+      "signal": "Useful when a repo starts changing builder behavior before it generates enterprise headlines.",
+      "text": "Watch repos that cluster around agents, MCP, evals, observability, local inference, and deployment control.",
+      "url": "https://github.com/trending"
     }
   ],
   "workforceTracker": {
@@ -372,7 +370,7 @@ window.GAGANAI_RADAR = {
   "deskSummary": [
     {
       "desk": "Agentic Systems",
-      "count": 7
+      "count": 6
     },
     {
       "desk": "Banking AI",
@@ -381,6 +379,10 @@ window.GAGANAI_RADAR = {
     {
       "desk": "Workforce Faultline",
       "count": 2
+    },
+    {
+      "desk": "Frontier Models",
+      "count": 1
     },
     {
       "desk": "GCC Institutions",
@@ -476,8 +478,8 @@ window.GAGANAI_RADAR = {
         },
         {
           "id": "signal-005",
-          "date": "Tue, 15 Dec 2026 22:51:00 GMT",
-          "title": "Doppel raises $150M at $1.25B valuation to protect people and AI agents from phishing",
+          "date": "Wed, 16 Dec 2026 19:13:34 GMT",
+          "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
           "region": "Global",
           "category": "Agent Execution",
           "tags": [
@@ -487,9 +489,9 @@ window.GAGANAI_RADAR = {
           ],
           "theme": "workflow-economics",
           "score": 74,
-          "source": "siliconangle.com",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNdmszVDY1bzlUMkItckFnRjI0SzJPS09BYXVlU2hURTBhbHlDUm5PT05KR3dZb1hEX0tLNkxJa1QzUmc1R0xLMURGbmVwa2NuZzNrUkRSMG9QYkY4WEhVM2R1dWltRGUzalUxa09BOEdwanl0N0tYbWtjV0d3di1MNXRXd2NjSzF0SVZiWkc5WC1CV2lTOWVaTUlLajlYdUhkWHBfU3ZfbmVwOTVpNTBheWNGbVNZQmRtVENpLQ?oc=5",
-          "whatChanged": "Doppel raises $150M at $1.25B valuation to protect people and AI agents from phishing SiliconANGLE",
+          "source": "techcrunch.com",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTGc1eC1lMlF5QTZOQkpvZzJUdllaQW5hNHZlaXNRRi10TUUtc2g3bVZ2LXJCaVR2Smg4OEU3dzAza2lRVi1xbTA5RmZ5enJLRXczN29ETU1Md0hlcG1xV3FHeVY2RmRObUF6Z05MeGVuaTRxcF8xVEo1THFVdm11Z0xTZmplYTJYQzNIZGxGZTM2ZVpIUEp2SE1fMElGYlk?oc=5",
+          "whatChanged": "Cyera, a cybersecurity startup focused on agent safety, raises $1B TechCrunch",
           "whyItMatters": "The model layer is only one part of the story; advantage is moving toward context, control, evaluation, and distribution.",
           "readThrough": "Test the signal against your own workflows: does it change cost, control, speed, or decision quality?",
           "freshness": "fresh",
@@ -645,8 +647,8 @@ window.GAGANAI_RADAR = {
         },
         {
           "id": "signal-005",
-          "date": "Tue, 15 Dec 2026 22:51:00 GMT",
-          "title": "Doppel raises $150M at $1.25B valuation to protect people and AI agents from phishing",
+          "date": "Wed, 16 Dec 2026 19:13:34 GMT",
+          "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
           "region": "Global",
           "category": "Agent Execution",
           "tags": [
@@ -656,9 +658,9 @@ window.GAGANAI_RADAR = {
           ],
           "theme": "workflow-economics",
           "score": 74,
-          "source": "siliconangle.com",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNdmszVDY1bzlUMkItckFnRjI0SzJPS09BYXVlU2hURTBhbHlDUm5PT05KR3dZb1hEX0tLNkxJa1QzUmc1R0xLMURGbmVwa2NuZzNrUkRSMG9QYkY4WEhVM2R1dWltRGUzalUxa09BOEdwanl0N0tYbWtjV0d3di1MNXRXd2NjSzF0SVZiWkc5WC1CV2lTOWVaTUlLajlYdUhkWHBfU3ZfbmVwOTVpNTBheWNGbVNZQmRtVENpLQ?oc=5",
-          "whatChanged": "Doppel raises $150M at $1.25B valuation to protect people and AI agents from phishing SiliconANGLE",
+          "source": "techcrunch.com",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTGc1eC1lMlF5QTZOQkpvZzJUdllaQW5hNHZlaXNRRi10TUUtc2g3bVZ2LXJCaVR2Smg4OEU3dzAza2lRVi1xbTA5RmZ5enJLRXczN29ETU1Md0hlcG1xV3FHeVY2RmRObUF6Z05MeGVuaTRxcF8xVEo1THFVdm11Z0xTZmplYTJYQzNIZGxGZTM2ZVpIUEp2SE1fMElGYlk?oc=5",
+          "whatChanged": "Cyera, a cybersecurity startup focused on agent safety, raises $1B TechCrunch",
           "whyItMatters": "The model layer is only one part of the story; advantage is moving toward context, control, evaluation, and distribution.",
           "readThrough": "Test the signal against your own workflows: does it change cost, control, speed, or decision quality?",
           "freshness": "fresh",
@@ -897,8 +899,8 @@ window.GAGANAI_RADAR = {
     },
     {
       "id": "signal-005",
-      "date": "Tue, 15 Dec 2026 22:51:00 GMT",
-      "title": "Doppel raises $150M at $1.25B valuation to protect people and AI agents from phishing",
+      "date": "Wed, 16 Dec 2026 19:13:34 GMT",
+      "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
       "region": "Global",
       "category": "Agent Execution",
       "tags": [
@@ -908,9 +910,9 @@ window.GAGANAI_RADAR = {
       ],
       "theme": "workflow-economics",
       "score": 74,
-      "source": "siliconangle.com",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNdmszVDY1bzlUMkItckFnRjI0SzJPS09BYXVlU2hURTBhbHlDUm5PT05KR3dZb1hEX0tLNkxJa1QzUmc1R0xLMURGbmVwa2NuZzNrUkRSMG9QYkY4WEhVM2R1dWltRGUzalUxa09BOEdwanl0N0tYbWtjV0d3di1MNXRXd2NjSzF0SVZiWkc5WC1CV2lTOWVaTUlLajlYdUhkWHBfU3ZfbmVwOTVpNTBheWNGbVNZQmRtVENpLQ?oc=5",
-      "whatChanged": "Doppel raises $150M at $1.25B valuation to protect people and AI agents from phishing SiliconANGLE",
+      "source": "techcrunch.com",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTGc1eC1lMlF5QTZOQkpvZzJUdllaQW5hNHZlaXNRRi10TUUtc2g3bVZ2LXJCaVR2Smg4OEU3dzAza2lRVi1xbTA5RmZ5enJLRXczN29ETU1Md0hlcG1xV3FHeVY2RmRObUF6Z05MeGVuaTRxcF8xVEo1THFVdm11Z0xTZmplYTJYQzNIZGxGZTM2ZVpIUEp2SE1fMElGYlk?oc=5",
+      "whatChanged": "Cyera, a cybersecurity startup focused on agent safety, raises $1B TechCrunch",
       "whyItMatters": "The model layer is only one part of the story; advantage is moving toward context, control, evaluation, and distribution.",
       "readThrough": "Test the signal against your own workflows: does it change cost, control, speed, or decision quality?",
       "freshness": "fresh",
@@ -924,8 +926,8 @@ window.GAGANAI_RADAR = {
     },
     {
       "id": "signal-006",
-      "date": "Tue, 15 Dec 2026 19:48:51 GMT",
-      "title": "AI agents are running into a busywork problem",
+      "date": "Mon, 14 Dec 2026 23:43:00 GMT",
+      "title": "Google releases new Gemini agent, major Gemini Live upgrade",
       "region": "Global",
       "category": "Agent Execution",
       "tags": [
@@ -935,16 +937,16 @@ window.GAGANAI_RADAR = {
       ],
       "theme": "workflow-economics",
       "score": 74,
-      "source": "techcrunch.com",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUDRDMmUxUGJON0hWdDl3Q2ptYU9ZNzdqVE53a0JuNHhKTkNxSTIwVG5XSUtmUWZWR1BsUDVic1NUYUJKdk4xZlFjR3ZoZmhRaUlLNTVOSmlNM3pUbTFYOTVOZU5qV2lCSFRVT1pJMVd4RU5GVmZrenAydXQ3R1ZSc1Y3VnQwNmc?oc=5",
-      "whatChanged": "AI agents are running into a busywork problem TechCrunch",
+      "source": "siliconangle.com",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNeVVwcUhMUWQ5djlnMmdRQURBN0ZxMm9tRjU1dEZndTJOTEV1c21jdWxJOW45U0tqdXBlQlVBSk8tM0RLMVNrblkwMUtsUE9qM1Z2TjBVWXFpaS1Nc190S0F5d0ZhWUVoSFdGOTFWZXB3Y2FqLXoxWTVEenV2RmpwcEE5SHJzV1IyVUZwTWFFb2ZaOXhWR0N6bmk1SQ?oc=5",
+      "whatChanged": "Google releases new Gemini agent, major Gemini Live upgrade SiliconANGLE",
       "whyItMatters": "The model layer is only one part of the story; advantage is moving toward context, control, evaluation, and distribution.",
       "readThrough": "Test the signal against your own workflows: does it change cost, control, speed, or decision quality?",
       "freshness": "fresh",
       "source_type": "company",
       "sourceGrade": "B",
       "newsQuality": 82,
-      "desk": "Agentic Systems",
+      "desk": "Frontier Models",
       "evidenceStrength": "Medium",
       "gccRelevance": "Context",
       "actionability": "Immediate"

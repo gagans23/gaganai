@@ -1,17 +1,17 @@
 {
-  "generated": "2026-12-19",
+  "generated": "2026-12-20",
   "month": "2026-06",
   "window": {
     "from": "June 15, 2026",
-    "to": "December 19, 2026"
+    "to": "December 20, 2026"
   },
   "stats": {
-    "stimuli": 454,
-    "signal": 397,
+    "stimuli": 455,
+    "signal": 398,
     "mapped": 19,
     "noise": 57,
     "attractors": 4,
-    "unresolved": 378
+    "unresolved": 379
   },
   "attractors": [
     {
@@ -454,6 +454,17 @@
       "date": "December 18, 2026",
       "tests": [
         "Mandate",
+        "Criterion-shift",
+        "Corroboration"
+      ]
+    },
+    {
+      "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTGc1eC1lMlF5QTZOQkpvZzJUdllaQW5hNHZlaXNRRi10TUUtc2g3bVZ2LXJCaVR2Smg4OEU3dzAza2lRVi1xbTA5RmZ5enJLRXczN29ETU1Md0hlcG1xV3FHeVY2RmRObUF6Z05MeGVuaTRxcF8xVEo1THFVdm11Z0xTZmplYTJYQzNIZGxGZTM2ZVpIUEp2SE1fMElGYlk?oc=5",
+      "layer": 5,
+      "date": "December 20, 2026",
+      "tests": [
+        "Money",
         "Criterion-shift",
         "Corroboration"
       ]
@@ -4185,10 +4196,10 @@
     }
   ],
   "delta": {
-    "asOf": "2026-12-19",
-    "previous": "2026-12-18",
+    "asOf": "2026-12-20",
+    "previous": "2026-12-19",
     "newSignals": [
-      "Top 23 Generative AI Finance Use Cases"
+      "Cyera, a cybersecurity startup focused on agent safety, raises $1B"
     ],
     "removedSignals": [],
     "changes": []
