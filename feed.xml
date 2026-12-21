@@ -6,62 +6,41 @@
     <atom:link href="https://gagansachdeva.com/feed.xml" rel="self" type="application/rss+xml" />
     <description>A daily front page of verified AI and agentic-systems news with the read-through for leaders: banking, governance, GCC, compute and enterprise strategy.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 20 Dec 2026 06:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 06:00:00 GMT</lastBuildDate>
     <item>
-      <title>Edition December 20, 2026: AI in Finance – News on AI in Banking &amp; Payments</title>
-      <link>https://gagansachdeva.com/radar/2026-12-20.html</link>
-      <guid isPermaLink="true">https://gagansachdeva.com/radar/2026-12-20.html</guid>
-      <pubDate>Sun, 20 Dec 2026 06:00:00 GMT</pubDate>
-      <description>AI in Finance – News on AI in Banking &amp; Payments FF News Why it matters: The financial-sector AI race is shifting from assistant adoption to governed workflow execution.</description>
-    </item>
-    <item>
-      <title>Google releases new Gemini agent, major Gemini Live upgrade</title>
-      <link>https://news.google.com/rss/articles/CBMimwFBVV95cUxNeVVwcUhMUWQ5djlnMmdRQURBN0ZxMm9tRjU1dEZndTJOTEV1c21jdWxJOW45U0tqdXBlQlVBSk8tM0RLMVNrblkwMUtsUE9qM1Z2TjBVWXFpaS1Nc190S0F5d0ZhWUVoSFdGOTFWZXB3Y2FqLXoxWTVEenV2RmpwcEE5SHJzV1IyVUZwTWFFb2ZaOXhWR0N6bmk1SQ?oc=5</link>
-      <guid isPermaLink="false">https://news.google.com/rss/articles/CBMimwFBVV95cUxNeVVwcUhMUWQ5djlnMmdRQURBN0ZxMm9tRjU1dEZndTJOTEV1c21jdWxJOW45U0tqdXBlQlVBSk8tM0RLMVNrblkwMUtsUE9qM1Z2TjBVWXFpaS1Nc190S0F5d0ZhWUVoSFdGOTFWZXB3Y2FqLXoxWTVEenV2RmpwcEE5SHJzV1IyVUZwTWFFb2ZaOXhWR0N6bmk1SQ?oc=5</guid>
-      <pubDate>Sun, 20 Dec 2026 07:49:05 GMT</pubDate>
-      <description>Google releases new Gemini agent, major Gemini Live upgrade SiliconANGLE Why it matters: The model layer is only one part of the story; advantage is moving toward context, control, evaluation, and distribution.</description>
-    </item>
-    <item>
-      <title>Sapna Jadwani on building AI agents for UAE’s most regulated sectors</title>
-      <link>https://news.google.com/rss/articles/CBMirAFBVV95cUxOcFlTXzE1aUVRdUhpRFBsR1BjR05QVUhyclRkZGpHNXI3T2dOdW1rVGFWV1ZWS0lHYk5MdTc5ZWxKcFR5d29UQ3NibmVaWmtrd1VHeDAydjd2emkxSGJ4RTU0UTYzSDVtVkMzRUJfQVdEN1lXNHRoc1JBbEpzV2Z4a01LWUJOckFhM0FEcHZQZnNyTUlyR1hZX2cwTWk2WDF6cW5HU0gwUEkyWmUt?oc=5</link>
-      <guid isPermaLink="false">https://news.google.com/rss/articles/CBMirAFBVV95cUxOcFlTXzE1aUVRdUhpRFBsR1BjR05QVUhyclRkZGpHNXI3T2dOdW1rVGFWV1ZWS0lHYk5MdTc5ZWxKcFR5d29UQ3NibmVaWmtrd1VHeDAydjd2emkxSGJ4RTU0UTYzSDVtVkMzRUJfQVdEN1lXNHRoc1JBbEpzV2Z4a01LWUJOckFhM0FEcHZQZnNyTUlyR1hZX2cwTWk2WDF6cW5HU0gwUEkyWmUt?oc=5</guid>
-      <pubDate>Sun, 20 Dec 2026 07:49:05 GMT</pubDate>
-      <description>Sapna Jadwani on building AI agents for UAE’s most regulated sectors EnterpriseAM Why it matters: The model layer is only one part of the story; advantage is moving toward context, control, evaluation, and distribution.</description>
-    </item>
-    <item>
-      <title>Saudi and Kuwaiti banks face funding pressures as Gulf rates rise; Emirates NBD introduces AI agent spending controls</title>
-      <link>https://news.google.com/rss/articles/CBMi_AFBVV95cUxPTVBqNDNtWDZjZnprWEw1bVBBOGRMUFd6MHBuNjRSV01NcWVBNlI3ZHFaTTlzYUJQTkpLZnczR3YtakhoNC02aGNFMHlkbG14NHRSREFiTWkzZjJ1RTVidFkzMFpka1FfMDRLanhaLVh5UWpIQXMtRWxVSmRfZUlDenRNMFQ1eTN5dGJmejRjRWxCNGYzWllkWWhYelNWWTBEZ0FGS3NhSWdnTXhiOUF0M1N2VHNGV1RkLWNaTGNzRzM4UTZyajNkaUpsdXpuMlptVkRGVFFxemVBS2FMT3pRSWFLMUNFWFdJTC1kNER1dE1MNDN1X3FiX2t5U0I?oc=5</link>
-      <guid isPermaLink="false">https://news.google.com/rss/articles/CBMi_AFBVV95cUxPTVBqNDNtWDZjZnprWEw1bVBBOGRMUFd6MHBuNjRSV01NcWVBNlI3ZHFaTTlzYUJQTkpLZnczR3YtakhoNC02aGNFMHlkbG14NHRSREFiTWkzZjJ1RTVidFkzMFpka1FfMDRLanhaLVh5UWpIQXMtRWxVSmRfZUlDenRNMFQ1eTN5dGJmejRjRWxCNGYzWllkWWhYelNWWTBEZ0FGS3NhSWdnTXhiOUF0M1N2VHNGV1RkLWNaTGNzRzM4UTZyajNkaUpsdXpuMlptVkRGVFFxemVBS2FMT3pRSWFLMUNFWFdJTC1kNER1dE1MNDN1X3FiX2t5U0I?oc=5</guid>
-      <pubDate>Sun, 20 Dec 2026 07:49:05 GMT</pubDate>
-      <description>Saudi and Kuwaiti banks face funding pressures as Gulf rates rise; Emirates NBD introduces AI agent spending controls The Asian Banker Why it matters: The model layer is only one part of the story; advantage is moving toward context, control, evaluation, and distribution.</description>
-    </item>
-    <item>
-      <title>Cyera, a cybersecurity startup focused on agent safety, raises $1B</title>
-      <link>https://news.google.com/rss/articles/CBMinwFBVV95cUxOTGc1eC1lMlF5QTZOQkpvZzJUdllaQW5hNHZlaXNRRi10TUUtc2g3bVZ2LXJCaVR2Smg4OEU3dzAza2lRVi1xbTA5RmZ5enJLRXczN29ETU1Md0hlcG1xV3FHeVY2RmRObUF6Z05MeGVuaTRxcF8xVEo1THFVdm11Z0xTZmplYTJYQzNIZGxGZTM2ZVpIUEp2SE1fMElGYlk?oc=5</link>
-      <guid isPermaLink="false">https://news.google.com/rss/articles/CBMinwFBVV95cUxOTGc1eC1lMlF5QTZOQkpvZzJUdllaQW5hNHZlaXNRRi10TUUtc2g3bVZ2LXJCaVR2Smg4OEU3dzAza2lRVi1xbTA5RmZ5enJLRXczN29ETU1Md0hlcG1xV3FHeVY2RmRObUF6Z05MeGVuaTRxcF8xVEo1THFVdm11Z0xTZmplYTJYQzNIZGxGZTM2ZVpIUEp2SE1fMElGYlk?oc=5</guid>
-      <pubDate>Sun, 20 Dec 2026 07:49:05 GMT</pubDate>
-      <description>Cyera, a cybersecurity startup focused on agent safety, raises $1B TechCrunch Why it matters: The model layer is only one part of the story; advantage is moving toward context, control, evaluation, and distribution.</description>
+      <title>Edition December 21, 2026: Why 8 US Banks and Brokers Are Limiting AI Agents</title>
+      <link>https://gagansachdeva.com/radar/2026-12-21.html</link>
+      <guid isPermaLink="true">https://gagansachdeva.com/radar/2026-12-21.html</guid>
+      <pubDate>Mon, 21 Dec 2026 06:00:00 GMT</pubDate>
+      <description>Why 8 US Banks and Brokers Are Limiting AI Agents AIM Media House Why it matters: The model layer is only one part of the story; advantage is moving toward context, control, evaluation, and distribution.</description>
     </item>
     <item>
       <title>AI Models Discontinued in 2026: The Running List</title>
       <link>https://news.google.com/rss/articles/CBMiVkFVX3lxTE15Vnp4eEprZHlRejltZUFIRUxQNk4yQVRqVjNmWVUwbjgyZDREVmJnTHROVklZdDU2bFpJZUtGTW1IcHlVZXZieEctWEluWDNvT2R3d1V3?oc=5</link>
       <guid isPermaLink="false">https://news.google.com/rss/articles/CBMiVkFVX3lxTE15Vnp4eEprZHlRejltZUFIRUxQNk4yQVRqVjNmWVUwbjgyZDREVmJnTHROVklZdDU2bFpJZUtGTW1IcHlVZXZieEctWEluWDNvT2R3d1V3?oc=5</guid>
-      <pubDate>Sun, 20 Dec 2026 07:49:05 GMT</pubDate>
+      <pubDate>Mon, 21 Dec 2026 08:40:00 GMT</pubDate>
       <description>AI Models Discontinued in 2026: The Running List Fello AI Why it matters: Model velocity matters most when it changes cost, capability, deployment architecture, or vendor leverage.</description>
     </item>
     <item>
-      <title>AI use is accelerating. So is the gap between companies.</title>
-      <link>https://news.google.com/rss/articles/CBMiW0FVX3lxTFByZUF2bUktTmlZREZqRzVObzZaME9NNDlNMXk3RWw2bUNqeFZ6SlhmTExFaUlPMFJRVndfTDRIVUYxQTVtTHZxOGVPeUxpdFpDN1ZfSlNYeGlfRFE?oc=5</link>
-      <guid isPermaLink="false">https://news.google.com/rss/articles/CBMiW0FVX3lxTFByZUF2bUktTmlZREZqRzVObzZaME9NNDlNMXk3RWw2bUNqeFZ6SlhmTExFaUlPMFJRVndfTDRIVUYxQTVtTHZxOGVPeUxpdFpDN1ZfSlNYeGlfRFE?oc=5</guid>
-      <pubDate>Sun, 20 Dec 2026 07:49:05 GMT</pubDate>
-      <description>AI use is accelerating. So is the gap between companies. OpenAI Why it matters: The model layer is only one part of the story; advantage is moving toward context, control, evaluation, and distribution.</description>
+      <title>Former Biden Official Says Loophole Lets Big Cloud Giants Rent AI to China - Microsoft (NASDAQ:MSFT)</title>
+      <link>https://news.google.com/rss/articles/CBMiygFBVV95cUxOa0hQYjFtbUs5cTJ2RWRSMng2M1YzbmY0VjIwWGtmMDk4SmRoUXdLeWNIUTZWVk92SnFjNjJTcjRVbUdpeGZLX1FjQUpfdjVQYVNvTllsX2h6Wk12N0p3dDNVWnlPbWxhdUxQY3E0UjRVbWVDR1ltTnVfX1l5bEZDVlpwYUNqMVBteVRzQUMxQUZGX2RDdVh5Q2IyM3RDTXZoQjhYYURKX1B0Y0ZGZDgxVl9sWXQyQzR5QjNSOTV1NUxyWmJ4VGxIc1JB?oc=5</link>
+      <guid isPermaLink="false">https://news.google.com/rss/articles/CBMiygFBVV95cUxOa0hQYjFtbUs5cTJ2RWRSMng2M1YzbmY0VjIwWGtmMDk4SmRoUXdLeWNIUTZWVk92SnFjNjJTcjRVbUdpeGZLX1FjQUpfdjVQYVNvTllsX2h6Wk12N0p3dDNVWnlPbWxhdUxQY3E0UjRVbWVDR1ltTnVfX1l5bEZDVlpwYUNqMVBteVRzQUMxQUZGX2RDdVh5Q2IyM3RDTXZoQjhYYURKX1B0Y0ZGZDgxVl9sWXQyQzR5QjNSOTV1NUxyWmJ4VGxIc1JB?oc=5</guid>
+      <pubDate>Mon, 21 Dec 2026 08:40:00 GMT</pubDate>
+      <description>Former Biden Official Says Loophole Lets Big Cloud Giants Rent AI to China - Microsoft (NASDAQ:MSFT) Benzinga Why it matters: Infrastructure choices are becoming strategy choices: they decide which regulated AI workloads can actually run.</description>
     </item>
     <item>
-      <title>Top 23 Generative AI Finance Use Cases</title>
-      <link>https://news.google.com/rss/articles/CBMiV0FVX3lxTFBWU2VBNWxybEkxWGd3VWJKaE5yTmRjTHIxNFEtdHF1bEJGREtxQ2V5U3N1eXl4eGcxenlIeW9PSlljVUdXQ05fWFJIWkRQRDZyMUxLcWQ3WQ?oc=5</link>
-      <guid isPermaLink="false">https://news.google.com/rss/articles/CBMiV0FVX3lxTFBWU2VBNWxybEkxWGd3VWJKaE5yTmRjTHIxNFEtdHF1bEJGREtxQ2V5U3N1eXl4eGcxenlIeW9PSlljVUdXQ05fWFJIWkRQRDZyMUxLcWQ3WQ?oc=5</guid>
-      <pubDate>Sun, 20 Dec 2026 07:49:05 GMT</pubDate>
-      <description>Top 23 Generative AI Finance Use Cases AIMultiple Why it matters: The model layer is only one part of the story; advantage is moving toward context, control, evaluation, and distribution.</description>
+      <title>Do Microsoft, Amazon, Google Rent AI Chips to China?</title>
+      <link>https://news.google.com/rss/articles/CBMizAFBVV95cUxNOXFiX1BEZEIwR05rbEF5dnllV0w3U0ZybmtrQ1E4Q1dZc1dnVVppUUdoSXo0ZjVRbHlUemZRQV9kWF9GMkJ2cW5FeWhCazdQOWs0ZFZYWFhHcVJlLWVyS3dibEg2UG9mWUNwTWt0YUd4ZUlxUEhkVUt1dVJEeGpaYUtYMU1pNFpvTDN4VXBXOEZXcmsyTVNNRWp6Z3JVOHlpUGxPczNiMjdiMG04akczaUVHbHptcldmVUhsdGZLbnBqRC11QVI4V0ZPVUQ?oc=5</link>
+      <guid isPermaLink="false">https://news.google.com/rss/articles/CBMizAFBVV95cUxNOXFiX1BEZEIwR05rbEF5dnllV0w3U0ZybmtrQ1E4Q1dZc1dnVVppUUdoSXo0ZjVRbHlUemZRQV9kWF9GMkJ2cW5FeWhCazdQOWs0ZFZYWFhHcVJlLWVyS3dibEg2UG9mWUNwTWt0YUd4ZUlxUEhkVUt1dVJEeGpaYUtYMU1pNFpvTDN4VXBXOEZXcmsyTVNNRWp6Z3JVOHlpUGxPczNiMjdiMG04akczaUVHbHptcldmVUhsdGZLbnBqRC11QVI4V0ZPVUQ?oc=5</guid>
+      <pubDate>Mon, 21 Dec 2026 08:40:00 GMT</pubDate>
+      <description>Do Microsoft, Amazon, Google Rent AI Chips to China? explainx.ai Why it matters: Infrastructure choices are becoming strategy choices: they decide which regulated AI workloads can actually run.</description>
+    </item>
+    <item>
+      <title>Google researcher becomes latest to quit over AI fears as he warns of &#x27;Chernobyl&#x27; moment</title>
+      <link>https://news.google.com/rss/articles/CBMizwFBVV95cUxNV2JVQWRfS0hBX1NxaDlYdngxM05kTnR6bDR5UzNBTWpCZndtLWhCMWR6cWlINnVjUjdLOEVDWFd5bWpTdG5BcDhBd3V2d2hQekNRZTlodnF5azgzWXFWNkZlWWpoYVNjWWhOUDVtOF9zOHdHd1k2WkZHc0F2U0JfWGU4WGlMeU5meHYzV2FWZ0N0MWxHTWdEUFhHWER5NklsZFBESWxUQjZaamx2UG13Q0pmU0lQcGVjRjhIVW1NVW1DX2tGRS1UYTZVdTB3Zlk?oc=5</link>
+      <guid isPermaLink="false">https://news.google.com/rss/articles/CBMizwFBVV95cUxNV2JVQWRfS0hBX1NxaDlYdngxM05kTnR6bDR5UzNBTWpCZndtLWhCMWR6cWlINnVjUjdLOEVDWFd5bWpTdG5BcDhBd3V2d2hQekNRZTlodnF5azgzWXFWNkZlWWpoYVNjWWhOUDVtOF9zOHdHd1k2WkZHc0F2U0JfWGU4WGlMeU5meHYzV2FWZ0N0MWxHTWdEUFhHWER5NklsZFBESWxUQjZaamx2UG13Q0pmU0lQcGVjRjhIVW1NVW1DX2tGRS1UYTZVdTB3Zlk?oc=5</guid>
+      <pubDate>Mon, 21 Dec 2026 08:40:00 GMT</pubDate>
+      <description>Google researcher becomes latest to quit over AI fears as he warns of &#x27;Chernobyl&#x27; moment The National Why it matters: Infrastructure choices are becoming strategy choices: they decide which regulated AI workloads can actually run.</description>
     </item>
   </channel>
 </rss>
