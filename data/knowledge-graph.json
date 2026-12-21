@@ -1,15 +1,15 @@
 {
-  "generated": "2026-12-20",
+  "generated": "2026-12-21",
   "stats": {
-    "articles": 455,
+    "articles": 459,
     "entities": 49,
-    "edges": 97
+    "edges": 100
   },
   "layers": [
     {
       "id": 5,
       "label": "Agents & Applications",
-      "count": 357
+      "count": 358
     },
     {
       "id": 4,
@@ -19,12 +19,12 @@
     {
       "id": 3,
       "label": "AI Factories & Cloud",
-      "count": 55
+      "count": 57
     },
     {
       "id": 2,
       "label": "Silicon & Networks",
-      "count": 6
+      "count": 7
     },
     {
       "id": 1,
@@ -35,7 +35,7 @@
   "themes": [
     {
       "id": "workflow-economics",
-      "count": 191
+      "count": 192
     },
     {
       "id": "gcc-state-capacity",
@@ -43,7 +43,7 @@
     },
     {
       "id": "governed-autonomy",
-      "count": 42
+      "count": 45
     },
     {
       "id": "banking-execution",
@@ -62,8 +62,8 @@
     {
       "id": "Agents",
       "type": "concept",
-      "count": 281,
-      "score": 21299,
+      "count": 282,
+      "score": 21373,
       "layer": 5,
       "themes": [
         "workflow-economics",
@@ -108,8 +108,8 @@
     {
       "id": "Google",
       "type": "bigtech",
-      "count": 37,
-      "score": 2918,
+      "count": 39,
+      "score": 3098,
       "layer": 4,
       "themes": [
         "workflow-economics",
@@ -139,8 +139,8 @@
     {
       "id": "Microsoft",
       "type": "bigtech",
-      "count": 25,
-      "score": 2054,
+      "count": 27,
+      "score": 2230,
       "layer": 5,
       "themes": [
         "workflow-economics",
@@ -167,6 +167,22 @@
       "lastSeen": "September 07, 2026"
     },
     {
+      "id": "United States",
+      "type": "place",
+      "count": 18,
+      "score": 1448,
+      "layer": 5,
+      "themes": [
+        "gcc-state-capacity",
+        "workflow-economics",
+        "responsible-ai",
+        "banking-execution",
+        "control-plane"
+      ],
+      "firstSeen": "December 01, 2026",
+      "lastSeen": "September 11, 2026"
+    },
+    {
       "id": "Gemini",
       "type": "model",
       "count": 18,
@@ -178,22 +194,6 @@
       ],
       "firstSeen": "August 10, 2026",
       "lastSeen": "September 22, 2026"
-    },
-    {
-      "id": "United States",
-      "type": "place",
-      "count": 17,
-      "score": 1374,
-      "layer": 5,
-      "themes": [
-        "gcc-state-capacity",
-        "workflow-economics",
-        "responsible-ai",
-        "banking-execution",
-        "control-plane"
-      ],
-      "firstSeen": "December 01, 2026",
-      "lastSeen": "September 11, 2026"
     },
     {
       "id": "Nvidia",
@@ -212,8 +212,8 @@
     {
       "id": "Amazon",
       "type": "bigtech",
-      "count": 12,
-      "score": 986,
+      "count": 13,
+      "score": 1074,
       "layer": 5,
       "themes": [
         "workflow-economics",
@@ -289,6 +289,20 @@
       ],
       "firstSeen": "August 22, 2026",
       "lastSeen": "August 30, 2026"
+    },
+    {
+      "id": "China",
+      "type": "place",
+      "count": 5,
+      "score": 418,
+      "layer": 2,
+      "themes": [
+        "governed-autonomy",
+        "control-plane",
+        "workflow-economics"
+      ],
+      "firstSeen": "December 21, 2026",
+      "lastSeen": "October 11, 2026"
     },
     {
       "id": "HSBC",
@@ -396,20 +410,6 @@
       ],
       "firstSeen": "August 27, 2026",
       "lastSeen": "October 29, 2026"
-    },
-    {
-      "id": "China",
-      "type": "place",
-      "count": 3,
-      "score": 242,
-      "layer": 5,
-      "themes": [
-        "control-plane",
-        "governed-autonomy",
-        "workflow-economics"
-      ],
-      "firstSeen": "June 20, 2026",
-      "lastSeen": "October 11, 2026"
     },
     {
       "id": "Mistral",
@@ -744,12 +744,12 @@
     },
     {
       "source": "Agents",
-      "target": "Nvidia",
-      "weight": 11
+      "target": "United States",
+      "weight": 12
     },
     {
       "source": "Agents",
-      "target": "United States",
+      "target": "Nvidia",
       "weight": 11
     },
     {
@@ -795,7 +795,7 @@
     {
       "source": "Google",
       "target": "Microsoft",
-      "weight": 6
+      "weight": 7
     },
     {
       "source": "Anthropic",
@@ -865,6 +865,21 @@
     {
       "source": "Anthropic",
       "target": "Gemini",
+      "weight": 2
+    },
+    {
+      "source": "Amazon",
+      "target": "Google",
+      "weight": 2
+    },
+    {
+      "source": "Amazon",
+      "target": "Microsoft",
+      "weight": 2
+    },
+    {
+      "source": "China",
+      "target": "Microsoft",
       "weight": 2
     },
     {
@@ -958,6 +973,16 @@
       "weight": 1
     },
     {
+      "source": "Amazon",
+      "target": "China",
+      "weight": 1
+    },
+    {
+      "source": "China",
+      "target": "Google",
+      "weight": 1
+    },
+    {
       "source": "Mistral",
       "target": "OpenAI",
       "weight": 1
@@ -1045,16 +1070,6 @@
     {
       "source": "AMD",
       "target": "Agents",
-      "weight": 1
-    },
-    {
-      "source": "Amazon",
-      "target": "Google",
-      "weight": 1
-    },
-    {
-      "source": "Amazon",
-      "target": "Microsoft",
       "weight": 1
     },
     {

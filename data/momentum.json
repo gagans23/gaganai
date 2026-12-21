@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-20",
+  "generated": "2026-12-21",
   "windowDays": 14,
-  "ledgerRecords": 455,
+  "ledgerRecords": 459,
   "method": "Trajectory compares the last 14 days against the 14 before it. A cluster is called close only when several independent actors repeat the same structural move. Counts are shown so a thin read stays visibly thin.",
   "trajectory": [
     {
@@ -20,10 +20,10 @@
       "id": "governed-autonomy",
       "title": "The product is governed autonomy — capability and its leash shipped together.",
       "trend": "steady",
-      "detail": "29 in the last 14 days vs 34 before.",
-      "recent": 29,
+      "detail": "32 in the last 14 days vs 34 before.",
+      "recent": 32,
       "prior": 34,
-      "distinctActors": 12,
+      "distinctActors": 14,
       "distinctRegions": 2,
       "signalCount": 4,
       "whatFollows": "A one-off has become an institution. Permanence is the tell: expect standing budget, named owners, and reporting lines to follow."
@@ -32,9 +32,9 @@
       "id": "gulf-industrialising",
       "title": "The Gulf is industrialising AI — ambition hardening into capacity.",
       "trend": "steady",
-      "detail": "12 in the last 14 days vs 20 before.",
-      "recent": 12,
-      "prior": 20,
+      "detail": "11 in the last 14 days vs 18 before.",
+      "recent": 11,
+      "prior": 18,
       "distinctActors": 8,
       "distinctRegions": 1,
       "signalCount": 6,
@@ -44,10 +44,10 @@
       "id": "labor-structural",
       "title": "The labor story turned structural — from 'does AI help' to 'which functions go away.'",
       "trend": "steady",
-      "detail": "18 in the last 14 days vs 15 before.",
-      "recent": 18,
+      "detail": "19 in the last 14 days vs 15 before.",
+      "recent": 19,
       "prior": 15,
-      "distinctActors": 7,
+      "distinctActors": 8,
       "distinctRegions": 1,
       "signalCount": 2,
       "whatFollows": "What buyers are judged on is changing. Expect roadmaps and RFP language to be rewritten around it within a cycle or two."
@@ -57,8 +57,8 @@
     {
       "id": "compute-buildout",
       "label": "Compute capacity being committed ahead of demand",
-      "count": 62,
-      "recent": 6,
+      "count": 65,
+      "recent": 9,
       "distinctActors": 17,
       "distinctRegions": 2,
       "dominantTest": "Corroboration",
@@ -67,24 +67,24 @@
       "whatFollows": "Independent actors are repeating the move. This is the signal hardening from anecdote into pattern.",
       "examples": [
         {
+          "title": "Do Microsoft, Amazon, Google Rent AI Chips to China?",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNOXFiX1BEZEIwR05rbEF5dnllV0w3U0ZybmtrQ1E4Q1dZc1dnVVppUUdoSXo0ZjVRbHlUemZRQV9kWF9GMkJ2cW5FeWhCazdQOWs0ZFZYWFhHcVJlLWVyS3dibEg2UG9mWUNwTWt0YUd4ZUlxUEhkVUt1dVJEeGpaYUtYMU1pNFpvTDN4VXBXOEZXcmsyTVNNRWp6Z3JVOHlpUGxPczNiMjdiMG04akczaUVHbHptcldmVUhsdGZLbnBqRC11QVI4V0ZPVUQ?oc=5",
+          "date": "December 21, 2026"
+        },
+        {
+          "title": "Former Biden Official Says Loophole Lets Big Cloud Giants Rent AI to China - Microsoft (NASDAQ:MSFT)",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOa0hQYjFtbUs5cTJ2RWRSMng2M1YzbmY0VjIwWGtmMDk4SmRoUXdLeWNIUTZWVk92SnFjNjJTcjRVbUdpeGZLX1FjQUpfdjVQYVNvTllsX2h6Wk12N0p3dDNVWnlPbWxhdUxQY3E0UjRVbWVDR1ltTnVfX1l5bEZDVlpwYUNqMVBteVRzQUMxQUZGX2RDdVh5Q2IyM3RDTXZoQjhYYURKX1B0Y0ZGZDgxVl9sWXQyQzR5QjNSOTV1NUxyWmJ4VGxIc1JB?oc=5",
+          "date": "December 21, 2026"
+        },
+        {
+          "title": "Google researcher becomes latest to quit over AI fears as he warns of 'Chernobyl' moment",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNV2JVQWRfS0hBX1NxaDlYdngxM05kTnR6bDR5UzNBTWpCZndtLWhCMWR6cWlINnVjUjdLOEVDWFd5bWpTdG5BcDhBd3V2d2hQekNRZTlodnF5azgzWXFWNkZlWWpoYVNjWWhOUDVtOF9zOHdHd1k2WkZHc0F2U0JfWGU4WGlMeU5meHYzV2FWZ0N0MWxHTWdEUFhHWER5NklsZFBESWxUQjZaamx2UG13Q0pmU0lQcGVjRjhIVW1NVW1DX2tGRS1UYTZVdTB3Zlk?oc=5",
+          "date": "December 21, 2026"
+        },
+        {
           "title": "EFG Holding signs AWS enterprise agreement to move to cloud and AI",
           "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOVXFyNm1wVHRsY2hiTlJzaDFOYWZDUzFEV3UydHBlV3ZXZXQtczQwS1dsMEtDUHZxZzF4ckNjdWtFdXRBTEpDZGxCT2RRNnZfei1MdzR1OEFPSWN0cHZQWWxiNHZfVEs5YnF3U2dmNFE5QXJLRWFWeVJQSjNJNnBNZ05mMmFneFB1ekhrajQxY1paRnpCUkl6dDB6RTNvSUFTTUljZzV0QnJ6a21RbWw4OFhJdGxkR2o2b1FsSi1KdTFlVzhjeklpQlFhQ2xsQVE?oc=5",
           "date": "December 15, 2026"
-        },
-        {
-          "title": "Rapyder Opens Dubai Office to Expand Cloud and AI Services Across the UAE and Saudi Arabia",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNQkNCdm51RktZS1ZXMld1RFV5c0w0SWhBclRrWG0xMnA3c2VlOGdfa1FhbFBBYzRIWFVSU0xmYklhR3ZEQWFwUUdTN3hhUmNNbURFVjhWZW5PSzdKcGN4Y1hOcWs0NXdvdjVhUElqY3JLUkFzcW9WM3c3Z0NNck1fSld1X1ZINXdic25WeXBFNUV3ZmlCb0Q1clhTN2pOWUFLQW9Ma2oyY2NQRU9JT3JTb1ZxWndNWk9lNFptR2xXaXhLTDFwei1SbWZR?oc=5",
-          "date": "December 12, 2026"
-        },
-        {
-          "title": "Nvidia, OpenAI, Microsoft join hands to make AI agents interoperable: what it means",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZzBJZjZpdC15NDFDd2VUU0UtMkVOTWhoMkVGeUxmR3pia3VCaHJ4YmFWOVA5SVgyRWFycVdWcGtNUWhLOHI5MGpYQ213TVk0RFZaT2MwUktCUmNHemktZkNMbFczT3g5N3hOMGF5aWtJamoxdmREQWZwVnhIQTZhRFlaRHNpZk1qUjVTQk5SdVBhVlI0cWhGdGpqbUN5Qll2eUdBZ0JvRmFZdUR0VVFoRnJfQmI1WjF1Q0wtbEJhZw?oc=5",
-          "date": "December 12, 2026"
-        },
-        {
-          "title": "DIB partners Microsoft, HCLTech to accelerate banking AI",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPV0xVOTJnbklBVU9kRFpVS201UHRaZk95QzFNM3Jwbm5vY1h0ZG4xTW5rSDM0bDBRTEt5TEhCOVBQdEx5Sks4aVRlQnhJeklpYnNHSlUxZUFfSzhscWx0dlk1bVRrVFIzaDVGREZSZFhFZkJwcm5ZRDdZY05kSjg4TkpLMUxtNzdZWmt3VC1IaEZITWhINnRNcnF5emRwdlFqRG5hTXoyRmQ?oc=5",
-          "date": "December 11, 2026"
         }
       ]
     },
@@ -286,24 +286,24 @@
   "heat": [
     {
       "theme": "workflow-economics",
-      "recent": 18,
+      "recent": 19,
       "prior": 15,
       "trend": "steady",
-      "detail": "18 in the last 14 days vs 15 before."
+      "detail": "19 in the last 14 days vs 15 before."
     },
     {
       "theme": "gcc-state-capacity",
-      "recent": 10,
-      "prior": 18,
+      "recent": 9,
+      "prior": 16,
       "trend": "steady",
-      "detail": "10 in the last 14 days vs 18 before."
+      "detail": "9 in the last 14 days vs 16 before."
     },
     {
       "theme": "governed-autonomy",
-      "recent": 6,
+      "recent": 9,
       "prior": 6,
-      "trend": "steady",
-      "detail": "6 in the last 14 days vs 6 before."
+      "trend": "accelerating",
+      "detail": "9 in the last 14 days vs 6 before."
     },
     {
       "theme": "control-plane",
@@ -333,11 +333,15 @@
       "count": 22
     },
     {
-      "entity": "UAE",
-      "count": 6
+      "entity": "Microsoft",
+      "count": 8
     },
     {
-      "entity": "Microsoft",
+      "entity": "Google",
+      "count": 7
+    },
+    {
+      "entity": "UAE",
       "count": 6
     },
     {
@@ -346,10 +350,6 @@
     },
     {
       "entity": "Gemini",
-      "count": 5
-    },
-    {
-      "entity": "Google",
       "count": 5
     },
     {
