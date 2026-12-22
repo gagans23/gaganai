@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-21",
+  "generated": "2026-12-22",
   "stats": {
-    "articles": 459,
+    "articles": 461,
     "entities": 49,
     "edges": 100
   },
@@ -9,7 +9,7 @@
     {
       "id": 5,
       "label": "Agents & Applications",
-      "count": 358
+      "count": 359
     },
     {
       "id": 4,
@@ -24,7 +24,7 @@
     {
       "id": 2,
       "label": "Silicon & Networks",
-      "count": 7
+      "count": 8
     },
     {
       "id": 1,
@@ -35,7 +35,7 @@
   "themes": [
     {
       "id": "workflow-economics",
-      "count": 192
+      "count": 194
     },
     {
       "id": "gcc-state-capacity",
@@ -62,8 +62,8 @@
     {
       "id": "Agents",
       "type": "concept",
-      "count": 282,
-      "score": 21373,
+      "count": 284,
+      "score": 21521,
       "layer": 5,
       "themes": [
         "workflow-economics",
@@ -78,8 +78,8 @@
     {
       "id": "OpenAI",
       "type": "lab",
-      "count": 62,
-      "score": 4784,
+      "count": 64,
+      "score": 4932,
       "layer": 5,
       "themes": [
         "workflow-economics",
@@ -710,7 +710,7 @@
     {
       "source": "Agents",
       "target": "OpenAI",
-      "weight": 43
+      "weight": 45
     },
     {
       "source": "Agents",

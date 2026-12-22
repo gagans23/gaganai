@@ -1,5 +1,5 @@
 window.GAGANAI_RADAR = {
-  "reviewed": "December 21, 2026",
+  "reviewed": "December 22, 2026",
   "filters": [
     "All",
     "GCC",
@@ -189,36 +189,36 @@ window.GAGANAI_RADAR = {
   "marketChatter": [
     {
       "platform": "Hacker News",
-      "name": "Show HN: Vespin – a Slack style workspace for coding agents",
-      "handle": "12 points / 16 comments",
+      "name": "Ask HN: Where did you move to from Claude Code",
+      "handle": "138 points / 64 comments",
       "role": "Builder discussion",
       "signal": "Early technical reaction from operators and builders.",
       "text": "Use this as sentiment and technical challenge data, then verify against primary sources before promoting it as news.",
-      "url": "https://news.ycombinator.com/item?id=50978303",
-      "published": "2026-12-20",
-      "score": 28
+      "url": "https://news.ycombinator.com/item?id=51002896",
+      "published": "2026-12-22",
+      "score": 99
     },
     {
       "platform": "Hacker News",
-      "name": "Napster – Visible AI Agents with Voice, Video and Memory",
-      "handle": "6 points / 5 comments",
-      "role": "Builder discussion",
-      "signal": "Early technical reaction from operators and builders.",
-      "text": "Use this as sentiment and technical challenge data, then verify against primary sources before promoting it as news.",
-      "url": "https://news.ycombinator.com/item?id=50985821",
-      "published": "2026-12-21",
-      "score": 11
-    },
-    {
-      "platform": "Hacker News",
-      "name": "AI agents can now do our Christmas shopping. But can we trust them?",
+      "name": "Ask HN: What will you use going forward for agentic coding?",
       "handle": "5 points / 1 comments",
       "role": "Builder discussion",
       "signal": "Early technical reaction from operators and builders.",
       "text": "Use this as sentiment and technical challenge data, then verify against primary sources before promoting it as news.",
-      "url": "https://news.ycombinator.com/item?id=50986329",
-      "published": "2026-12-21",
+      "url": "https://news.ycombinator.com/item?id=51002971",
+      "published": "2026-12-22",
       "score": 6
+    },
+    {
+      "platform": "Hacker News",
+      "name": "Show HN: I built an RPG where AI coding agents fight each other over MCP",
+      "handle": "5 points / 0 comments",
+      "role": "Builder discussion",
+      "signal": "Early technical reaction from operators and builders.",
+      "text": "Use this as sentiment and technical challenge data, then verify against primary sources before promoting it as news.",
+      "url": "https://news.ycombinator.com/item?id=50999939",
+      "published": "2026-12-22",
+      "score": 5
     },
     {
       "platform": "X",
@@ -228,7 +228,7 @@ window.GAGANAI_RADAR = {
       "signal": "Useful for demos, founder claims, sudden objections, and sentiment shifts.",
       "text": "X is monitored as a live chatter surface. Claims from this stream need confirmation before becoming front-page news.",
       "url": "https://x.com/search?q=AI+agents+enterprise+governance+banking&src=typed_query&f=live",
-      "published": "2026-12-21",
+      "published": "2026-12-22",
       "score": 1
     },
     {
@@ -239,7 +239,7 @@ window.GAGANAI_RADAR = {
       "signal": "Useful for demos, founder claims, sudden objections, and sentiment shifts.",
       "text": "X is monitored as a live chatter surface. Claims from this stream need confirmation before becoming front-page news.",
       "url": "https://x.com/search?q=agentic+AI+deployment+failure+security&src=typed_query&f=live",
-      "published": "2026-12-21",
+      "published": "2026-12-22",
       "score": 1
     },
     {
@@ -250,7 +250,7 @@ window.GAGANAI_RADAR = {
       "signal": "Useful for demos, founder claims, sudden objections, and sentiment shifts.",
       "text": "X is monitored as a live chatter surface. Claims from this stream need confirmation before becoming front-page news.",
       "url": "https://x.com/search?q=GCC+AI+UAE+Saudi+agents+banking&src=typed_query&f=live",
-      "published": "2026-12-21",
+      "published": "2026-12-22",
       "score": 1
     },
     {
@@ -481,8 +481,8 @@ window.GAGANAI_RADAR = {
         },
         {
           "id": "signal-004",
-          "date": "Fri, 18 Dec 2026 15:00:25 GMT",
-          "title": "Why 8 US Banks and Brokers Are Limiting AI Agents",
+          "date": "Mon, 21 Dec 2026 17:12:35 GMT",
+          "title": "OpenAI Voyager interest form for enterprise teams",
           "region": "Global",
           "category": "Agent Execution",
           "tags": [
@@ -492,17 +492,17 @@ window.GAGANAI_RADAR = {
           ],
           "theme": "workflow-economics",
           "score": 74,
-          "source": "aimmediahouse.com",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTUxJOW9JeEhxRzhnTXZ6V21zem1jOXVlb2VhOVdRdFBFUFc4WTNkdnh4dy1NRnBiaFZLemItR0ZVY1ZsOVBod3BRZVBmVmNpR0dGTE1kZFpPakVMWFJraGRwVUlVR2p4bl9WYmEzR09wNHk4bjl5R09qMEliVV9tWnV1WjBGWGRpRXRseDBBREs3NzNrRy1pdGpB?oc=5",
-          "whatChanged": "Why 8 US Banks and Brokers Are Limiting AI Agents AIM Media House",
+          "source": "openai.com",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE83dmwwUmU1R0I2QjhsYXFVcnhRUjNwX1ZUNFhXUU9oNTRnQnlqZGc0YkY2bi1IaWJLclZCNmNKajFaVFdMUzdn?oc=5",
+          "whatChanged": "OpenAI Voyager interest form for enterprise teams OpenAI",
           "whyItMatters": "The model layer is only one part of the story; advantage is moving toward context, control, evaluation, and distribution.",
           "readThrough": "Test the signal against your own workflows: does it change cost, control, speed, or decision quality?",
           "freshness": "fresh",
           "source_type": "company",
           "sourceGrade": "B",
-          "newsQuality": 82,
+          "newsQuality": 90,
           "desk": "Agentic Systems",
-          "evidenceStrength": "Medium",
+          "evidenceStrength": "High",
           "gccRelevance": "Context",
           "actionability": "Immediate"
         }
@@ -873,8 +873,8 @@ window.GAGANAI_RADAR = {
     },
     {
       "id": "signal-004",
-      "date": "Fri, 18 Dec 2026 15:00:25 GMT",
-      "title": "Why 8 US Banks and Brokers Are Limiting AI Agents",
+      "date": "Mon, 21 Dec 2026 17:12:35 GMT",
+      "title": "OpenAI Voyager interest form for enterprise teams",
       "region": "Global",
       "category": "Agent Execution",
       "tags": [
@@ -884,44 +884,44 @@ window.GAGANAI_RADAR = {
       ],
       "theme": "workflow-economics",
       "score": 74,
-      "source": "aimmediahouse.com",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTUxJOW9JeEhxRzhnTXZ6V21zem1jOXVlb2VhOVdRdFBFUFc4WTNkdnh4dy1NRnBiaFZLemItR0ZVY1ZsOVBod3BRZVBmVmNpR0dGTE1kZFpPakVMWFJraGRwVUlVR2p4bl9WYmEzR09wNHk4bjl5R09qMEliVV9tWnV1WjBGWGRpRXRseDBBREs3NzNrRy1pdGpB?oc=5",
-      "whatChanged": "Why 8 US Banks and Brokers Are Limiting AI Agents AIM Media House",
+      "source": "openai.com",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE83dmwwUmU1R0I2QjhsYXFVcnhRUjNwX1ZUNFhXUU9oNTRnQnlqZGc0YkY2bi1IaWJLclZCNmNKajFaVFdMUzdn?oc=5",
+      "whatChanged": "OpenAI Voyager interest form for enterprise teams OpenAI",
       "whyItMatters": "The model layer is only one part of the story; advantage is moving toward context, control, evaluation, and distribution.",
       "readThrough": "Test the signal against your own workflows: does it change cost, control, speed, or decision quality?",
       "freshness": "fresh",
       "source_type": "company",
       "sourceGrade": "B",
-      "newsQuality": 82,
+      "newsQuality": 90,
       "desk": "Agentic Systems",
-      "evidenceStrength": "Medium",
+      "evidenceStrength": "High",
       "gccRelevance": "Context",
       "actionability": "Immediate"
     },
     {
       "id": "signal-005",
-      "date": "Sat, 19 Dec 2026 01:26:35 GMT",
-      "title": "AI Models Discontinued in 2026: The Running List",
+      "date": "Mon, 21 Dec 2026 16:42:11 GMT",
+      "title": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
       "region": "Global",
-      "category": "Model Intelligence",
+      "category": "Agent Execution",
       "tags": [
         "Global",
-        "Models",
+        "Agents",
         "Enterprise Platforms"
       ],
-      "theme": "control-plane",
-      "score": 72,
-      "source": "felloai.com",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE15Vnp4eEprZHlRejltZUFIRUxQNk4yQVRqVjNmWVUwbjgyZDREVmJnTHROVklZdDU2bFpJZUtGTW1IcHlVZXZieEctWEluWDNvT2R3d1V3?oc=5",
-      "whatChanged": "AI Models Discontinued in 2026: The Running List Fello AI",
-      "whyItMatters": "Model velocity matters most when it changes cost, capability, deployment architecture, or vendor leverage.",
-      "readThrough": "Evaluate whether the update changes a real workflow, not only benchmark posture.",
+      "theme": "workflow-economics",
+      "score": 74,
+      "source": "techcrunch.com",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNmo1d1BIcXc3U2h5VnBpRjU0ZXBPTlFQWElRejROdW8xWnpqazNaRGJkX19nUVRFQ1ZMZFZSem5LVUkxTE9IekRzbFlJaF9ZMmJFRmVQX19HT3dJTVo1enN5OVpOM0QyZVpOMmowY2Z2MHBtOU9SVkxWblJ2aDdkWXloUlRpdWtTQ25kTzY1SXlkdTdmUGFiMDFtb01uWGd4VEZTVmk1UWY3WkNxc2RzZDJMN3lyMjlNczcteU1RRVE?oc=5",
+      "whatChanged": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence TechCrunch",
+      "whyItMatters": "The model layer is only one part of the story; advantage is moving toward context, control, evaluation, and distribution.",
+      "readThrough": "Test the signal against your own workflows: does it change cost, control, speed, or decision quality?",
       "freshness": "fresh",
       "source_type": "company",
       "sourceGrade": "B",
-      "newsQuality": 86,
+      "newsQuality": 90,
       "desk": "Agentic Systems",
-      "evidenceStrength": "Medium",
+      "evidenceStrength": "High",
       "gccRelevance": "Context",
       "actionability": "Immediate"
     },

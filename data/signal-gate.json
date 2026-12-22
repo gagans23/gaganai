@@ -1,17 +1,17 @@
 {
-  "generated": "2026-12-21",
+  "generated": "2026-12-22",
   "month": "2026-06",
   "window": {
     "from": "June 15, 2026",
-    "to": "December 21, 2026"
+    "to": "December 22, 2026"
   },
   "stats": {
-    "stimuli": 459,
-    "signal": 402,
+    "stimuli": 461,
+    "signal": 404,
     "mapped": 19,
     "noise": 57,
     "attractors": 4,
-    "unresolved": 383
+    "unresolved": 385
   },
   "attractors": [
     {
@@ -2219,6 +2219,24 @@
       ]
     },
     {
+      "title": "OpenAI Voyager interest form for enterprise teams",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE83dmwwUmU1R0I2QjhsYXFVcnhRUjNwX1ZUNFhXUU9oNTRnQnlqZGc0YkY2bi1IaWJLclZCNmNKajFaVFdMUzdn?oc=5",
+      "layer": 5,
+      "date": "December 22, 2026",
+      "tests": [
+        "Criterion-shift"
+      ]
+    },
+    {
+      "title": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNmo1d1BIcXc3U2h5VnBpRjU0ZXBPTlFQWElRejROdW8xWnpqazNaRGJkX19nUVRFQ1ZMZFZSem5LVUkxTE9IekRzbFlJaF9ZMmJFRmVQX19HT3dJTVo1enN5OVpOM0QyZVpOMmowY2Z2MHBtOU9SVkxWblJ2aDdkWXloUlRpdWtTQ25kTzY1SXlkdTdmUGFiMDFtb01uWGd4VEZTVmk1UWY3WkNxc2RzZDJMN3lyMjlNczcteU1RRVE?oc=5",
+      "layer": 2,
+      "date": "December 22, 2026",
+      "tests": [
+        "Criterion-shift"
+      ]
+    },
+    {
       "title": "An AI-Powered Flash Crash Is Coming. The Market Isn’t Ready.",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNczF3THF1TU0wTHZoTXNHVkFkajhnZEg1bWgwOUt3d3dzVWVBeXQtZXE4QVlWSE91SWlnTkRaWXdyYXhETXhwa0hpdEhwZk9QV0JuZlQyblR2ZGY0bHlfTnBtV0tiRDB0V3hnVk9BRkVFQzBROFl3M240TThGQnUtaF9BNmxlVWdtLUdOSzBoQjNua3I5U3hUaWRFaENpcW9lWWsw?oc=5",
       "layer": 5,
@@ -4235,13 +4253,11 @@
     }
   ],
   "delta": {
-    "asOf": "2026-12-21",
-    "previous": "2026-12-20",
+    "asOf": "2026-12-22",
+    "previous": "2026-12-21",
     "newSignals": [
-      "Do Microsoft, Amazon, Google Rent AI Chips to China?",
-      "Former Biden Official Says Loophole Lets Big Cloud Giants Rent AI to China - Microsoft (NASDAQ:MSFT)",
-      "Google researcher becomes latest to quit over AI fears as he warns of 'Chernobyl' moment",
-      "Why 8 US Banks and Brokers Are Limiting AI Agents"
+      "OpenAI Voyager interest form for enterprise teams",
+      "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence"
     ],
     "removedSignals": [],
     "changes": []

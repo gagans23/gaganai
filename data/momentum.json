@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-21",
+  "generated": "2026-12-22",
   "windowDays": 14,
-  "ledgerRecords": 459,
+  "ledgerRecords": 461,
   "method": "Trajectory compares the last 14 days against the 14 before it. A cluster is called close only when several independent actors repeat the same structural move. Counts are shown so a thin read stays visibly thin.",
   "trajectory": [
     {
@@ -20,9 +20,9 @@
       "id": "governed-autonomy",
       "title": "The product is governed autonomy — capability and its leash shipped together.",
       "trend": "steady",
-      "detail": "32 in the last 14 days vs 34 before.",
-      "recent": 32,
-      "prior": 34,
+      "detail": "31 in the last 14 days vs 33 before.",
+      "recent": 31,
+      "prior": 33,
       "distinctActors": 14,
       "distinctRegions": 2,
       "signalCount": 4,
@@ -31,9 +31,9 @@
     {
       "id": "gulf-industrialising",
       "title": "The Gulf is industrialising AI — ambition hardening into capacity.",
-      "trend": "steady",
-      "detail": "11 in the last 14 days vs 18 before.",
-      "recent": 11,
+      "trend": "cooling",
+      "detail": "9 in the last 14 days vs 18 before.",
+      "recent": 9,
       "prior": 18,
       "distinctActors": 8,
       "distinctRegions": 1,
@@ -57,7 +57,7 @@
     {
       "id": "compute-buildout",
       "label": "Compute capacity being committed ahead of demand",
-      "count": 65,
+      "count": 66,
       "recent": 9,
       "distinctActors": 17,
       "distinctRegions": 2,
@@ -66,6 +66,11 @@
       "gap": "Enough independent actors to bind into a direction — needs an editorial read.",
       "whatFollows": "Independent actors are repeating the move. This is the signal hardening from anecdote into pattern.",
       "examples": [
+        {
+          "title": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNmo1d1BIcXc3U2h5VnBpRjU0ZXBPTlFQWElRejROdW8xWnpqazNaRGJkX19nUVRFQ1ZMZFZSem5LVUkxTE9IekRzbFlJaF9ZMmJFRmVQX19HT3dJTVo1enN5OVpOM0QyZVpOMmowY2Z2MHBtOU9SVkxWblJ2aDdkWXloUlRpdWtTQ25kTzY1SXlkdTdmUGFiMDFtb01uWGd4VEZTVmk1UWY3WkNxc2RzZDJMN3lyMjlNczcteU1RRVE?oc=5",
+          "date": "December 22, 2026"
+        },
         {
           "title": "Do Microsoft, Amazon, Google Rent AI Chips to China?",
           "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNOXFiX1BEZEIwR05rbEF5dnllV0w3U0ZybmtrQ1E4Q1dZc1dnVVppUUdoSXo0ZjVRbHlUemZRQV9kWF9GMkJ2cW5FeWhCazdQOWs0ZFZYWFhHcVJlLWVyS3dibEg2UG9mWUNwTWt0YUd4ZUlxUEhkVUt1dVJEeGpaYUtYMU1pNFpvTDN4VXBXOEZXcmsyTVNNRWp6Z3JVOHlpUGxPczNiMjdiMG04akczaUVHbHptcldmVUhsdGZLbnBqRC11QVI4V0ZPVUQ?oc=5",
@@ -80,19 +85,14 @@
           "title": "Google researcher becomes latest to quit over AI fears as he warns of 'Chernobyl' moment",
           "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNV2JVQWRfS0hBX1NxaDlYdngxM05kTnR6bDR5UzNBTWpCZndtLWhCMWR6cWlINnVjUjdLOEVDWFd5bWpTdG5BcDhBd3V2d2hQekNRZTlodnF5azgzWXFWNkZlWWpoYVNjWWhOUDVtOF9zOHdHd1k2WkZHc0F2U0JfWGU4WGlMeU5meHYzV2FWZ0N0MWxHTWdEUFhHWER5NklsZFBESWxUQjZaamx2UG13Q0pmU0lQcGVjRjhIVW1NVW1DX2tGRS1UYTZVdTB3Zlk?oc=5",
           "date": "December 21, 2026"
-        },
-        {
-          "title": "EFG Holding signs AWS enterprise agreement to move to cloud and AI",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOVXFyNm1wVHRsY2hiTlJzaDFOYWZDUzFEV3UydHBlV3ZXZXQtczQwS1dsMEtDUHZxZzF4ckNjdWtFdXRBTEpDZGxCT2RRNnZfei1MdzR1OEFPSWN0cHZQWWxiNHZfVEs5YnF3U2dmNFE5QXJLRWFWeVJQSjNJNnBNZ05mMmFneFB1ekhrajQxY1paRnpCUkl6dDB6RTNvSUFTTUljZzV0QnJ6a21RbWw4OFhJdGxkR2o2b1FsSi1KdTFlVzhjeklpQlFhQ2xsQVE?oc=5",
-          "date": "December 15, 2026"
         }
       ]
     },
     {
       "id": "enterprise-adoption",
       "label": "Agents moving into core enterprise workflow",
-      "count": 37,
-      "recent": 1,
+      "count": 38,
+      "recent": 2,
       "distinctActors": 17,
       "distinctRegions": 2,
       "dominantTest": "Criterion-shift",
@@ -100,6 +100,11 @@
       "gap": "Enough independent actors to bind into a direction — needs an editorial read.",
       "whatFollows": "What buyers are judged on is changing. Expect roadmaps and RFP language to be rewritten around it within a cycle or two.",
       "examples": [
+        {
+          "title": "OpenAI Voyager interest form for enterprise teams",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE83dmwwUmU1R0I2QjhsYXFVcnhRUjNwX1ZUNFhXUU9oNTRnQnlqZGc0YkY2bi1IaWJLclZCNmNKajFaVFdMUzdn?oc=5",
+          "date": "December 22, 2026"
+        },
         {
           "title": "AI-Driven Exploits, Agent Config Poisoning, and Unemployment System Outages Test Enterprise Defenses + Video",
           "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBqemlmV21GMEQydG5KZndrU3hYcUVuZUEtQlMwM1prckVpbDQ0VXdGSV9ZTl9faV9UQ1k4?oc=5",
@@ -114,11 +119,6 @@
           "title": "Stitch launches Stitch AI with agents for banking operations",
           "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNeEIzX21pTm5VLXBOZkY1UjVhQmRMWnVXYzdGMlE4YVVsZi1XbHJDM240Q0FDUkliS1ljOVBhRFRJNVY2OVdzeEdqVHQtdDBrUGVoYjBpTlFnT2NfeXpsM1ZZSVN2YzF4SkNaVWpjblVRZnEyendGWEhsbXI4b1JLUXpQTi1sSmVvWmM5eXpCMGlrNWk1WFVlTTUwMDc?oc=5",
           "date": "November 19, 2026"
-        },
-        {
-          "title": "Microsoft and organizations across industries launch AI Transparency Initiative to strengthen enterprise trust in AI models and agents",
-          "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPNm14ZjRrTW93dFpEX3FpMzhVcGNZQ0dGMm0tc2dxcGhxQ1Y0WjN6T0YtbkxlYjh1YTFHVHJ3R3NrbG56anItWjh2bTRpcktQYTdmLWdTUUI3aGRBVzZ5UDlEWGJXMlhLTDYyeDdiWFZUbDVMOHAtMUZzbm5zTzEzcUpERTlLbG5CNmlTbnNZcTNPTXE5Zk9Mc1I0QjF5bjJDcWdvUVNzQjRZRmtqX2Z6NW4teE11dGZGN2ZCd2JaUXR3X00tQlZvaVhLSG45QzlwZ2JLeXRMTlgtSFRNdnRieXd1Sklwc0U3dk5fc0pxQTlmTWlnTUlSUDVhWlF6WkxLVDhqMmVVa1dnY21t?oc=5",
-          "date": "November 18, 2026"
         }
       ]
     },
@@ -293,17 +293,17 @@
     },
     {
       "theme": "gcc-state-capacity",
-      "recent": 9,
-      "prior": 16,
+      "recent": 8,
+      "prior": 15,
       "trend": "steady",
-      "detail": "9 in the last 14 days vs 16 before."
+      "detail": "8 in the last 14 days vs 15 before."
     },
     {
       "theme": "governed-autonomy",
-      "recent": 9,
-      "prior": 6,
-      "trend": "accelerating",
-      "detail": "9 in the last 14 days vs 6 before."
+      "recent": 8,
+      "prior": 7,
+      "trend": "steady",
+      "detail": "8 in the last 14 days vs 7 before."
     },
     {
       "theme": "control-plane",
@@ -337,15 +337,15 @@
       "count": 8
     },
     {
+      "entity": "OpenAI",
+      "count": 7
+    },
+    {
       "entity": "Google",
       "count": 7
     },
     {
       "entity": "UAE",
-      "count": 6
-    },
-    {
-      "entity": "OpenAI",
       "count": 5
     },
     {
