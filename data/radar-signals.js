@@ -1,5 +1,5 @@
 window.GAGANAI_RADAR = {
-  "reviewed": "December 22, 2026",
+  "reviewed": "December 23, 2026",
   "filters": [
     "All",
     "GCC",
@@ -189,36 +189,36 @@ window.GAGANAI_RADAR = {
   "marketChatter": [
     {
       "platform": "Hacker News",
-      "name": "Ask HN: Where did you move to from Claude Code",
-      "handle": "138 points / 64 comments",
+      "name": "Ask HN: AI Labs, are there adults in the room?",
+      "handle": "77 points / 103 comments",
       "role": "Builder discussion",
       "signal": "Early technical reaction from operators and builders.",
       "text": "Use this as sentiment and technical challenge data, then verify against primary sources before promoting it as news.",
-      "url": "https://news.ycombinator.com/item?id=51002896",
-      "published": "2026-12-22",
+      "url": "https://news.ycombinator.com/item?id=51017485",
+      "published": "2026-12-23",
       "score": 99
     },
     {
       "platform": "Hacker News",
-      "name": "Ask HN: What will you use going forward for agentic coding?",
-      "handle": "5 points / 1 comments",
+      "name": "\"I Know Better Than You\": Evaluating Silent Instruction Overrides Across 15 LLMs",
+      "handle": "19 points / 1 comments",
       "role": "Builder discussion",
       "signal": "Early technical reaction from operators and builders.",
       "text": "Use this as sentiment and technical challenge data, then verify against primary sources before promoting it as news.",
-      "url": "https://news.ycombinator.com/item?id=51002971",
+      "url": "https://news.ycombinator.com/item?id=51015097",
       "published": "2026-12-22",
-      "score": 6
+      "score": 20
     },
     {
       "platform": "Hacker News",
-      "name": "Show HN: I built an RPG where AI coding agents fight each other over MCP",
-      "handle": "5 points / 0 comments",
+      "name": "Workhorses: The Harness Fights Back for Low-Cost Coding Agents",
+      "handle": "11 points / 2 comments",
       "role": "Builder discussion",
       "signal": "Early technical reaction from operators and builders.",
       "text": "Use this as sentiment and technical challenge data, then verify against primary sources before promoting it as news.",
-      "url": "https://news.ycombinator.com/item?id=50999939",
+      "url": "https://news.ycombinator.com/item?id=51011093",
       "published": "2026-12-22",
-      "score": 5
+      "score": 13
     },
     {
       "platform": "X",
@@ -228,7 +228,7 @@ window.GAGANAI_RADAR = {
       "signal": "Useful for demos, founder claims, sudden objections, and sentiment shifts.",
       "text": "X is monitored as a live chatter surface. Claims from this stream need confirmation before becoming front-page news.",
       "url": "https://x.com/search?q=AI+agents+enterprise+governance+banking&src=typed_query&f=live",
-      "published": "2026-12-22",
+      "published": "2026-12-23",
       "score": 1
     },
     {
@@ -239,7 +239,7 @@ window.GAGANAI_RADAR = {
       "signal": "Useful for demos, founder claims, sudden objections, and sentiment shifts.",
       "text": "X is monitored as a live chatter surface. Claims from this stream need confirmation before becoming front-page news.",
       "url": "https://x.com/search?q=agentic+AI+deployment+failure+security&src=typed_query&f=live",
-      "published": "2026-12-22",
+      "published": "2026-12-23",
       "score": 1
     },
     {
@@ -250,7 +250,7 @@ window.GAGANAI_RADAR = {
       "signal": "Useful for demos, founder claims, sudden objections, and sentiment shifts.",
       "text": "X is monitored as a live chatter surface. Claims from this stream need confirmation before becoming front-page news.",
       "url": "https://x.com/search?q=GCC+AI+UAE+Saudi+agents+banking&src=typed_query&f=live",
-      "published": "2026-12-22",
+      "published": "2026-12-23",
       "score": 1
     },
     {
@@ -369,24 +369,20 @@ window.GAGANAI_RADAR = {
   },
   "deskSummary": [
     {
+      "desk": "Agentic Systems",
+      "count": 4
+    },
+    {
       "desk": "Compute & Infrastructure",
       "count": 3
     },
     {
-      "desk": "Workforce Faultline",
-      "count": 3
-    },
-    {
-      "desk": "Agentic Systems",
-      "count": 2
-    },
-    {
-      "desk": "Enterprise Strategy",
-      "count": 2
-    },
-    {
       "desk": "Banking AI",
-      "count": 1
+      "count": 2
+    },
+    {
+      "desk": "Workforce Faultline",
+      "count": 2
     },
     {
       "desk": "GCC Institutions",
@@ -427,7 +423,7 @@ window.GAGANAI_RADAR = {
         },
         {
           "id": "signal-002",
-          "date": "Mon, 21 Dec 2026 07:30:38 GMT",
+          "date": "Mon, 21 Dec 2026 06:17:27 GMT",
           "title": "Former Biden Official Says Loophole Lets Big Cloud Giants Rent AI to China - Microsoft (NASDAQ:MSFT)",
           "region": "Global",
           "category": "Compute & Chips",
@@ -480,30 +476,31 @@ window.GAGANAI_RADAR = {
           "actionability": "Immediate"
         },
         {
-          "id": "signal-004",
-          "date": "Mon, 21 Dec 2026 17:12:35 GMT",
-          "title": "OpenAI Voyager interest form for enterprise teams",
+          "id": "signal-005",
+          "date": "Tue, 22 Dec 2026 05:35:09 GMT",
+          "title": "CBK Tightens AI Rules For Payment Providers Over Identity Fraud",
           "region": "Global",
-          "category": "Agent Execution",
+          "category": "Financial Services AI",
           "tags": [
             "Global",
-            "Agents",
+            "Financial Services",
+            "Banks",
             "Enterprise Platforms"
           ],
-          "theme": "workflow-economics",
-          "score": 74,
-          "source": "openai.com",
-          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE83dmwwUmU1R0I2QjhsYXFVcnhRUjNwX1ZUNFhXUU9oNTRnQnlqZGc0YkY2bi1IaWJLclZCNmNKajFaVFdMUzdn?oc=5",
-          "whatChanged": "OpenAI Voyager interest form for enterprise teams OpenAI",
-          "whyItMatters": "The model layer is only one part of the story; advantage is moving toward context, control, evaluation, and distribution.",
-          "readThrough": "Test the signal against your own workflows: does it change cost, control, speed, or decision quality?",
+          "theme": "banking-execution",
+          "score": 78,
+          "source": "cioafrica.co",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPRGpQTVpteVhEOGNWUHhkeXh6cVZISHZ1ZDc1dE9XVGNSdGFydWVUeGdPZkFmWngwRUlvTFphWVdENXJ4LXN6YzVUOUhlaEpfdHZ6QkQySDBuMEFJclhqb1AzcHM1RWRfZ3ViSnB2dGZPVndWUkhCSWRjT0dXcnJtSFBJSE80dE1RTXJsaHVB?oc=5",
+          "whatChanged": "CBK Tightens AI Rules For Payment Providers Over Identity Fraud CIO Africa",
+          "whyItMatters": "Payments, onboarding, fraud, and compliance workflows are becoming early tests for AI-native operating leverage.",
+          "readThrough": "Watch where AI reduces onboarding friction, fraud loss, compliance cost, or transaction handling time.",
           "freshness": "fresh",
           "source_type": "company",
           "sourceGrade": "B",
-          "newsQuality": 90,
-          "desk": "Agentic Systems",
-          "evidenceStrength": "High",
-          "gccRelevance": "Context",
+          "newsQuality": 82,
+          "desk": "Banking AI",
+          "evidenceStrength": "Medium",
+          "gccRelevance": "High read-through",
           "actionability": "Immediate"
         }
       ]
@@ -514,7 +511,7 @@ window.GAGANAI_RADAR = {
       "signals": [
         {
           "id": "signal-002",
-          "date": "Mon, 21 Dec 2026 07:30:38 GMT",
+          "date": "Mon, 21 Dec 2026 06:17:27 GMT",
           "title": "Former Biden Official Says Loophole Lets Big Cloud Giants Rent AI to China - Microsoft (NASDAQ:MSFT)",
           "region": "Global",
           "category": "Compute & Chips",
@@ -567,7 +564,7 @@ window.GAGANAI_RADAR = {
           "actionability": "Immediate"
         },
         {
-          "id": "signal-006",
+          "id": "signal-009",
           "date": "Fri, 24 Jul 2026 03:29:27 GMT",
           "title": "No, AI does not have 'free will'",
           "region": "GCC",
@@ -593,7 +590,122 @@ window.GAGANAI_RADAR = {
           "actionability": "Near-term"
         },
         {
-          "id": "signal-007",
+          "id": "signal-010",
+          "date": "Fri, 24 Jul 2026 15:27:05 GMT",
+          "title": "The Quiet Transformation of Risk Management Through AI",
+          "region": "Global",
+          "category": "Financial Services AI",
+          "tags": [
+            "Global",
+            "Financial Services",
+            "Banks",
+            "Enterprise Platforms"
+          ],
+          "theme": "banking-execution",
+          "score": 86,
+          "source": "globalbankingandfinance.com",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNd3l5OUFycG9XWEtYVUZlVjlsVHBUM0NSYkQ1bFI1Uk1qaHF4RXNoRllVZ0xjTVVRNkV4NUw2R0FLNHZwOWlEQjNNX1NuRzJTelRzVGJNRVlORU9pQTcyOW9lQU5Yem11VFQ1Rmo1N1dlbVlHcWY0UFpqUzhrcVlCZEZwTGh0SVVxVDNpTVdBeW1GMjNFTXhud3c0NA?oc=5",
+          "whatChanged": "The Quiet Transformation of Risk Management Through AI Global Banking & Finance Review",
+          "whyItMatters": "The financial-sector AI race is shifting from assistant adoption to governed workflow execution.",
+          "readThrough": "Pick one high-value workflow and move it from copilot assistance to measured, governed action.",
+          "freshness": "carry-forward",
+          "source_type": "company",
+          "sourceGrade": "B",
+          "newsQuality": 82,
+          "desk": "Banking AI",
+          "evidenceStrength": "Medium",
+          "gccRelevance": "High read-through",
+          "actionability": "Near-term"
+        },
+        {
+          "id": "signal-005",
+          "date": "Tue, 22 Dec 2026 05:35:09 GMT",
+          "title": "CBK Tightens AI Rules For Payment Providers Over Identity Fraud",
+          "region": "Global",
+          "category": "Financial Services AI",
+          "tags": [
+            "Global",
+            "Financial Services",
+            "Banks",
+            "Enterprise Platforms"
+          ],
+          "theme": "banking-execution",
+          "score": 78,
+          "source": "cioafrica.co",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPRGpQTVpteVhEOGNWUHhkeXh6cVZISHZ1ZDc1dE9XVGNSdGFydWVUeGdPZkFmWngwRUlvTFphWVdENXJ4LXN6YzVUOUhlaEpfdHZ6QkQySDBuMEFJclhqb1AzcHM1RWRfZ3ViSnB2dGZPVndWUkhCSWRjT0dXcnJtSFBJSE80dE1RTXJsaHVB?oc=5",
+          "whatChanged": "CBK Tightens AI Rules For Payment Providers Over Identity Fraud CIO Africa",
+          "whyItMatters": "Payments, onboarding, fraud, and compliance workflows are becoming early tests for AI-native operating leverage.",
+          "readThrough": "Watch where AI reduces onboarding friction, fraud loss, compliance cost, or transaction handling time.",
+          "freshness": "fresh",
+          "source_type": "company",
+          "sourceGrade": "B",
+          "newsQuality": 82,
+          "desk": "Banking AI",
+          "evidenceStrength": "Medium",
+          "gccRelevance": "High read-through",
+          "actionability": "Immediate"
+        },
+        {
+          "id": "signal-004",
+          "date": "Mon, 21 Dec 2026 17:07:43 GMT",
+          "title": "US shale deals to top $100 billion in 12-18 months as AI and LNG spur bets",
+          "region": "GCC",
+          "category": "Agent Execution",
+          "tags": [
+            "GCC",
+            "Agents",
+            "Enterprise Platforms"
+          ],
+          "theme": "gcc-state-capacity",
+          "score": 78,
+          "source": "reuters.com",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdDJkZnNqLVhLMmNNQUM2dWRkZEY3WUpiNW81M2VVcnA2QU9obmU0QmF3RjRzWTFld0NQTEpkcVhVQzZmNkVUcFZxZWhuWG81Mlo0Rk14WjFBUENxNFY4UVh5c1BRTVhKTzZEdlk3eG9JRXY5ejctUXZfbXdIQ1dzdHFZckp3QjIxXzZrYmVZR2NjenBtOFM5WTNTQ09iYncxNTNDU2VaNWZsLXdVRkplUzhVbw?oc=5",
+          "whatChanged": "US shale deals to top $100 billion in 12-18 months as AI and LNG spur bets Reuters",
+          "whyItMatters": "The model layer is only one part of the story; advantage is moving toward context, control, evaluation, and distribution.",
+          "readThrough": "Test the signal against your own workflows: does it change cost, control, speed, or decision quality?",
+          "freshness": "fresh",
+          "source_type": "company",
+          "sourceGrade": "B",
+          "newsQuality": 72,
+          "desk": "Agentic Systems",
+          "evidenceStrength": "High",
+          "gccRelevance": "Direct",
+          "actionability": "Immediate"
+        }
+      ]
+    },
+    "strategicCarry": {
+      "label": "Strategic carry-forwards",
+      "description": "Still-important signals worth carrying until something stronger displaces them. This keeps the radar honest on thin-news days.",
+      "signals": [
+        {
+          "id": "signal-009",
+          "date": "Fri, 24 Jul 2026 03:29:27 GMT",
+          "title": "No, AI does not have 'free will'",
+          "region": "GCC",
+          "category": "GCC / Middle East",
+          "tags": [
+            "GCC",
+            "Enterprise Platforms"
+          ],
+          "theme": "gcc-state-capacity",
+          "score": 88,
+          "source": "thenationalnews.com",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPRC0wSVZmb2JIRTJCZ1VUZjNjWkFnbWRhRjdGNElhZEYxT2RraWNFd3h0N2dnNVJkMFJJQW9LMTFob01tVzIxaGt6S0JpcTJLU2diM0t1Z1JmM3FXLUtTUVNoLTNSd2JNOFVnakRBSXJmUDEtRlhXb3NlRzlBME9iVjZ6YVBzU1dXTDRzYkFTd09yeTJOZnNlTmxVWQ?oc=5",
+          "whatChanged": "No, AI does not have 'free will' thenationalnews.com",
+          "whyItMatters": "Public-sector AI programs are turning national ambition into procurement, infrastructure, and delivery pressure.",
+          "readThrough": "Track which announcements become funded platforms, procurement vehicles, and cross-agency operating capacity.",
+          "freshness": "carry-forward",
+          "source_type": "company",
+          "sourceGrade": "B",
+          "newsQuality": 82,
+          "desk": "GCC Institutions",
+          "evidenceStrength": "High",
+          "gccRelevance": "Direct",
+          "actionability": "Near-term"
+        },
+        {
+          "id": "signal-010",
           "date": "Fri, 24 Jul 2026 15:27:05 GMT",
           "title": "The Quiet Transformation of Risk Management Through AI",
           "region": "Global",
@@ -622,120 +734,6 @@ window.GAGANAI_RADAR = {
         },
         {
           "id": "signal-011",
-          "date": "Wed, 22 Jul 2026 08:00:00 GMT",
-          "title": "Synthesia’s AI training platform is moving beyond videos into live coaching",
-          "region": "Global",
-          "category": "Enterprise Memory",
-          "tags": [
-            "Global",
-            "Consulting",
-            "Enterprise Platforms"
-          ],
-          "theme": "workflow-economics",
-          "score": 82,
-          "source": "techcrunch.com",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOd1A0bFYxenc3QmNyQUpaYWU0YXdRMDRpbERmWThqN1U0Q2libHd5ZU1nUDhOX01kWWFpS0VTRndudmRnRUk3T3lya1g2YTZxXzhEVlhtby1jUUtvaUFUMUVwMmhpS2huZWp1NmxQdUI4THZFby1EWDRoUi1NOUU2R3RWdzRPNTY0UVFTWmIweW1hX2JQR0tfRlYxalNDUXhYUU15bHVfYnQxcGJ0YlE?oc=5",
-          "whatChanged": "Synthesia’s AI training platform is moving beyond videos into live coaching TechCrunch",
-          "whyItMatters": "Consulting signals matter when they show how large enterprises are packaging AI into operating-model change, controls, and sector-specific transformation programs.",
-          "readThrough": "Separate generic AI messaging from repeatable delivery patterns that regulated institutions could actually adopt this year.",
-          "freshness": "carry-forward",
-          "source_type": "company",
-          "sourceGrade": "B",
-          "newsQuality": 89,
-          "desk": "Enterprise Strategy",
-          "evidenceStrength": "High",
-          "gccRelevance": "Context",
-          "actionability": "Watchlist"
-        },
-        {
-          "id": "signal-012",
-          "date": "Tue, 21 Jul 2026 12:38:22 GMT",
-          "title": "Microsoft and Mistral expand strategic partnership to give enterprises and regulated industries frontier AI they can control",
-          "region": "Global",
-          "category": "Enterprise Memory",
-          "tags": [
-            "Global",
-            "Consulting",
-            "Enterprise Platforms"
-          ],
-          "theme": "workflow-economics",
-          "score": 82,
-          "source": "news.microsoft.com",
-          "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOYXY2QVMzcXpqZGY5T3NmRl9BX3FQdWkybktodjNVQWxxTTFFSjhfcHFWdUVNRVlRUkNlWFNFT1hUa2pIQks0ek9DNGp5WFJ3VXROeVZDS1BMU3JGd0JNc3U3LTBJcUNIRHBELUM1UFBGcHdRWGNxdkJJbnU2bk5ZUFlLODFaY2xNaDhrMDFxUy02S3dCWFhtb2VxazZVdERlN3lDX1l6ZjdfVkwtUXM2N0JaaWQ4cGRtbkNWRXVqUEJEdS1WbVRBalZVeWZLLUVMZms2am5mdDBDYnJoNThMUTZwbWUyUUdMRUhMM0tPNUIzN3pXc2s2eTNZWWtjeDA?oc=5",
-          "whatChanged": "Microsoft and Mistral expand strategic partnership to give enterprises and regulated industries frontier AI they can control Microsoft Source",
-          "whyItMatters": "Consulting signals matter when they show how large enterprises are packaging AI into operating-model change, controls, and sector-specific transformation programs.",
-          "readThrough": "Separate generic AI messaging from repeatable delivery patterns that regulated institutions could actually adopt this year.",
-          "freshness": "carry-forward",
-          "source_type": "company",
-          "sourceGrade": "B",
-          "newsQuality": 100,
-          "desk": "Enterprise Strategy",
-          "evidenceStrength": "High",
-          "gccRelevance": "Context",
-          "actionability": "Watchlist"
-        }
-      ]
-    },
-    "strategicCarry": {
-      "label": "Strategic carry-forwards",
-      "description": "Still-important signals worth carrying until something stronger displaces them. This keeps the radar honest on thin-news days.",
-      "signals": [
-        {
-          "id": "signal-006",
-          "date": "Fri, 24 Jul 2026 03:29:27 GMT",
-          "title": "No, AI does not have 'free will'",
-          "region": "GCC",
-          "category": "GCC / Middle East",
-          "tags": [
-            "GCC",
-            "Enterprise Platforms"
-          ],
-          "theme": "gcc-state-capacity",
-          "score": 88,
-          "source": "thenationalnews.com",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPRC0wSVZmb2JIRTJCZ1VUZjNjWkFnbWRhRjdGNElhZEYxT2RraWNFd3h0N2dnNVJkMFJJQW9LMTFob01tVzIxaGt6S0JpcTJLU2diM0t1Z1JmM3FXLUtTUVNoLTNSd2JNOFVnakRBSXJmUDEtRlhXb3NlRzlBME9iVjZ6YVBzU1dXTDRzYkFTd09yeTJOZnNlTmxVWQ?oc=5",
-          "whatChanged": "No, AI does not have 'free will' thenationalnews.com",
-          "whyItMatters": "Public-sector AI programs are turning national ambition into procurement, infrastructure, and delivery pressure.",
-          "readThrough": "Track which announcements become funded platforms, procurement vehicles, and cross-agency operating capacity.",
-          "freshness": "carry-forward",
-          "source_type": "company",
-          "sourceGrade": "B",
-          "newsQuality": 82,
-          "desk": "GCC Institutions",
-          "evidenceStrength": "High",
-          "gccRelevance": "Direct",
-          "actionability": "Near-term"
-        },
-        {
-          "id": "signal-007",
-          "date": "Fri, 24 Jul 2026 15:27:05 GMT",
-          "title": "The Quiet Transformation of Risk Management Through AI",
-          "region": "Global",
-          "category": "Financial Services AI",
-          "tags": [
-            "Global",
-            "Financial Services",
-            "Banks",
-            "Enterprise Platforms"
-          ],
-          "theme": "banking-execution",
-          "score": 86,
-          "source": "globalbankingandfinance.com",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNd3l5OUFycG9XWEtYVUZlVjlsVHBUM0NSYkQ1bFI1Uk1qaHF4RXNoRllVZ0xjTVVRNkV4NUw2R0FLNHZwOWlEQjNNX1NuRzJTelRzVGJNRVlORU9pQTcyOW9lQU5Yem11VFQ1Rmo1N1dlbVlHcWY0UFpqUzhrcVlCZEZwTGh0SVVxVDNpTVdBeW1GMjNFTXhud3c0NA?oc=5",
-          "whatChanged": "The Quiet Transformation of Risk Management Through AI Global Banking & Finance Review",
-          "whyItMatters": "The financial-sector AI race is shifting from assistant adoption to governed workflow execution.",
-          "readThrough": "Pick one high-value workflow and move it from copilot assistance to measured, governed action.",
-          "freshness": "carry-forward",
-          "source_type": "company",
-          "sourceGrade": "B",
-          "newsQuality": 82,
-          "desk": "Banking AI",
-          "evidenceStrength": "Medium",
-          "gccRelevance": "High read-through",
-          "actionability": "Near-term"
-        },
-        {
-          "id": "signal-008",
           "date": "Thu, 23 Jul 2026 10:48:59 GMT",
           "title": "Amazon Cuts AGI Jobs While Pouring $200 Billion Into AI Infrastructure",
           "region": "Global",
@@ -761,7 +759,7 @@ window.GAGANAI_RADAR = {
           "actionability": "Near-term"
         },
         {
-          "id": "signal-009",
+          "id": "signal-012",
           "date": "Sun, 26 Jul 2026 18:00:00 GMT",
           "title": "Remote AI Deployment Strategist Roles: Skills and Hiring Guide",
           "region": "Global",
@@ -819,7 +817,7 @@ window.GAGANAI_RADAR = {
     },
     {
       "id": "signal-002",
-      "date": "Mon, 21 Dec 2026 07:30:38 GMT",
+      "date": "Mon, 21 Dec 2026 06:17:27 GMT",
       "title": "Former Biden Official Says Loophole Lets Big Cloud Giants Rent AI to China - Microsoft (NASDAQ:MSFT)",
       "region": "Global",
       "category": "Compute & Chips",
@@ -873,6 +871,61 @@ window.GAGANAI_RADAR = {
     },
     {
       "id": "signal-004",
+      "date": "Mon, 21 Dec 2026 17:07:43 GMT",
+      "title": "US shale deals to top $100 billion in 12-18 months as AI and LNG spur bets",
+      "region": "GCC",
+      "category": "Agent Execution",
+      "tags": [
+        "GCC",
+        "Agents",
+        "Enterprise Platforms"
+      ],
+      "theme": "gcc-state-capacity",
+      "score": 78,
+      "source": "reuters.com",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdDJkZnNqLVhLMmNNQUM2dWRkZEY3WUpiNW81M2VVcnA2QU9obmU0QmF3RjRzWTFld0NQTEpkcVhVQzZmNkVUcFZxZWhuWG81Mlo0Rk14WjFBUENxNFY4UVh5c1BRTVhKTzZEdlk3eG9JRXY5ejctUXZfbXdIQ1dzdHFZckp3QjIxXzZrYmVZR2NjenBtOFM5WTNTQ09iYncxNTNDU2VaNWZsLXdVRkplUzhVbw?oc=5",
+      "whatChanged": "US shale deals to top $100 billion in 12-18 months as AI and LNG spur bets Reuters",
+      "whyItMatters": "The model layer is only one part of the story; advantage is moving toward context, control, evaluation, and distribution.",
+      "readThrough": "Test the signal against your own workflows: does it change cost, control, speed, or decision quality?",
+      "freshness": "fresh",
+      "source_type": "company",
+      "sourceGrade": "B",
+      "newsQuality": 72,
+      "desk": "Agentic Systems",
+      "evidenceStrength": "High",
+      "gccRelevance": "Direct",
+      "actionability": "Immediate"
+    },
+    {
+      "id": "signal-005",
+      "date": "Tue, 22 Dec 2026 05:35:09 GMT",
+      "title": "CBK Tightens AI Rules For Payment Providers Over Identity Fraud",
+      "region": "Global",
+      "category": "Financial Services AI",
+      "tags": [
+        "Global",
+        "Financial Services",
+        "Banks",
+        "Enterprise Platforms"
+      ],
+      "theme": "banking-execution",
+      "score": 78,
+      "source": "cioafrica.co",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPRGpQTVpteVhEOGNWUHhkeXh6cVZISHZ1ZDc1dE9XVGNSdGFydWVUeGdPZkFmWngwRUlvTFphWVdENXJ4LXN6YzVUOUhlaEpfdHZ6QkQySDBuMEFJclhqb1AzcHM1RWRfZ3ViSnB2dGZPVndWUkhCSWRjT0dXcnJtSFBJSE80dE1RTXJsaHVB?oc=5",
+      "whatChanged": "CBK Tightens AI Rules For Payment Providers Over Identity Fraud CIO Africa",
+      "whyItMatters": "Payments, onboarding, fraud, and compliance workflows are becoming early tests for AI-native operating leverage.",
+      "readThrough": "Watch where AI reduces onboarding friction, fraud loss, compliance cost, or transaction handling time.",
+      "freshness": "fresh",
+      "source_type": "company",
+      "sourceGrade": "B",
+      "newsQuality": 82,
+      "desk": "Banking AI",
+      "evidenceStrength": "Medium",
+      "gccRelevance": "High read-through",
+      "actionability": "Immediate"
+    },
+    {
+      "id": "signal-006",
       "date": "Mon, 21 Dec 2026 17:12:35 GMT",
       "title": "OpenAI Voyager interest form for enterprise teams",
       "region": "Global",
@@ -899,7 +952,7 @@ window.GAGANAI_RADAR = {
       "actionability": "Immediate"
     },
     {
-      "id": "signal-005",
+      "id": "signal-007",
       "date": "Mon, 21 Dec 2026 16:42:11 GMT",
       "title": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
       "region": "Global",
@@ -926,7 +979,34 @@ window.GAGANAI_RADAR = {
       "actionability": "Immediate"
     },
     {
-      "id": "signal-006",
+      "id": "signal-008",
+      "date": "Tue, 22 Dec 2026 05:21:00 GMT",
+      "title": "The outcome era of AI belongs to the specialists: 10 vertical AI companies to know",
+      "region": "Global",
+      "category": "Agent Execution",
+      "tags": [
+        "Global",
+        "Agents",
+        "Enterprise Platforms"
+      ],
+      "theme": "workflow-economics",
+      "score": 74,
+      "source": "siliconangle.com",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQOFZpUzhnb0d0Yi1xQ0hid3ZkZU5HaTY2UGw5bUl3Tmp0b2c5T1pKNk9JbVdmXzNxTV8waXJMQ1lCdGo5aENvVmdnOVE1MmE3cVhwclNhclNBMnJWRzVMUU83RDRXZ0JJVjVIQko0bFNjZ1NvQjVXVDNJbDRDQ25fWHBGUzVOTURwbUVGNkFKMGoyTkhrdjQ2cGJGem11TDFpVFpSb2V1SFBiY0VBSklqYlpJUEdYbHcxZ2c?oc=5",
+      "whatChanged": "The outcome era of AI belongs to the specialists: 10 vertical AI companies to know SiliconANGLE",
+      "whyItMatters": "The model layer is only one part of the story; advantage is moving toward context, control, evaluation, and distribution.",
+      "readThrough": "Test the signal against your own workflows: does it change cost, control, speed, or decision quality?",
+      "freshness": "fresh",
+      "source_type": "company",
+      "sourceGrade": "B",
+      "newsQuality": 82,
+      "desk": "Agentic Systems",
+      "evidenceStrength": "Medium",
+      "gccRelevance": "Context",
+      "actionability": "Immediate"
+    },
+    {
+      "id": "signal-009",
       "date": "Fri, 24 Jul 2026 03:29:27 GMT",
       "title": "No, AI does not have 'free will'",
       "region": "GCC",
@@ -952,7 +1032,7 @@ window.GAGANAI_RADAR = {
       "actionability": "Near-term"
     },
     {
-      "id": "signal-007",
+      "id": "signal-010",
       "date": "Fri, 24 Jul 2026 15:27:05 GMT",
       "title": "The Quiet Transformation of Risk Management Through AI",
       "region": "Global",
@@ -980,7 +1060,7 @@ window.GAGANAI_RADAR = {
       "actionability": "Near-term"
     },
     {
-      "id": "signal-008",
+      "id": "signal-011",
       "date": "Thu, 23 Jul 2026 10:48:59 GMT",
       "title": "Amazon Cuts AGI Jobs While Pouring $200 Billion Into AI Infrastructure",
       "region": "Global",
@@ -1006,7 +1086,7 @@ window.GAGANAI_RADAR = {
       "actionability": "Near-term"
     },
     {
-      "id": "signal-009",
+      "id": "signal-012",
       "date": "Sun, 26 Jul 2026 18:00:00 GMT",
       "title": "Remote AI Deployment Strategist Roles: Skills and Hiring Guide",
       "region": "Global",
@@ -1030,86 +1110,6 @@ window.GAGANAI_RADAR = {
       "evidenceStrength": "High",
       "gccRelevance": "Context",
       "actionability": "Near-term"
-    },
-    {
-      "id": "signal-010",
-      "date": "Fri, 24 Jul 2026 07:00:00 GMT",
-      "title": "Top 20+ Predictions from Experts on AI Job Loss",
-      "region": "Global",
-      "category": "Enterprise Memory",
-      "tags": [
-        "Global",
-        "Enterprise Platforms"
-      ],
-      "theme": "workflow-economics",
-      "score": 84,
-      "source": "aimultiple.com",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1LckFPekg2eWZXd2JuN19Bam5tNWV2WmtqOWVTbDJFT0lMNF9MSVpQUjZzZkkwaEJrZ0lmaHhYZ3FZRFVUcTJuVWx3?oc=5",
-      "whatChanged": "Top 20+ Predictions from Experts on AI Job Loss AIMultiple",
-      "whyItMatters": "The labor signal is shifting from headline layoffs to which functions are being redesigned and which control-heavy roles are being funded.",
-      "readThrough": "Track which roles are disappearing, which AI control or deployment roles are opening, and whether your workforce plan matches that shift.",
-      "freshness": "carry-forward",
-      "source_type": "company",
-      "sourceGrade": "B",
-      "newsQuality": 64,
-      "desk": "Workforce Faultline",
-      "evidenceStrength": "Medium",
-      "gccRelevance": "Context",
-      "actionability": "Near-term"
-    },
-    {
-      "id": "signal-011",
-      "date": "Wed, 22 Jul 2026 08:00:00 GMT",
-      "title": "Synthesia’s AI training platform is moving beyond videos into live coaching",
-      "region": "Global",
-      "category": "Enterprise Memory",
-      "tags": [
-        "Global",
-        "Consulting",
-        "Enterprise Platforms"
-      ],
-      "theme": "workflow-economics",
-      "score": 82,
-      "source": "techcrunch.com",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOd1A0bFYxenc3QmNyQUpaYWU0YXdRMDRpbERmWThqN1U0Q2libHd5ZU1nUDhOX01kWWFpS0VTRndudmRnRUk3T3lya1g2YTZxXzhEVlhtby1jUUtvaUFUMUVwMmhpS2huZWp1NmxQdUI4THZFby1EWDRoUi1NOUU2R3RWdzRPNTY0UVFTWmIweW1hX2JQR0tfRlYxalNDUXhYUU15bHVfYnQxcGJ0YlE?oc=5",
-      "whatChanged": "Synthesia’s AI training platform is moving beyond videos into live coaching TechCrunch",
-      "whyItMatters": "Consulting signals matter when they show how large enterprises are packaging AI into operating-model change, controls, and sector-specific transformation programs.",
-      "readThrough": "Separate generic AI messaging from repeatable delivery patterns that regulated institutions could actually adopt this year.",
-      "freshness": "carry-forward",
-      "source_type": "company",
-      "sourceGrade": "B",
-      "newsQuality": 89,
-      "desk": "Enterprise Strategy",
-      "evidenceStrength": "High",
-      "gccRelevance": "Context",
-      "actionability": "Watchlist"
-    },
-    {
-      "id": "signal-012",
-      "date": "Tue, 21 Jul 2026 12:38:22 GMT",
-      "title": "Microsoft and Mistral expand strategic partnership to give enterprises and regulated industries frontier AI they can control",
-      "region": "Global",
-      "category": "Enterprise Memory",
-      "tags": [
-        "Global",
-        "Consulting",
-        "Enterprise Platforms"
-      ],
-      "theme": "workflow-economics",
-      "score": 82,
-      "source": "news.microsoft.com",
-      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOYXY2QVMzcXpqZGY5T3NmRl9BX3FQdWkybktodjNVQWxxTTFFSjhfcHFWdUVNRVlRUkNlWFNFT1hUa2pIQks0ek9DNGp5WFJ3VXROeVZDS1BMU3JGd0JNc3U3LTBJcUNIRHBELUM1UFBGcHdRWGNxdkJJbnU2bk5ZUFlLODFaY2xNaDhrMDFxUy02S3dCWFhtb2VxazZVdERlN3lDX1l6ZjdfVkwtUXM2N0JaaWQ4cGRtbkNWRXVqUEJEdS1WbVRBalZVeWZLLUVMZms2am5mdDBDYnJoNThMUTZwbWUyUUdMRUhMM0tPNUIzN3pXc2s2eTNZWWtjeDA?oc=5",
-      "whatChanged": "Microsoft and Mistral expand strategic partnership to give enterprises and regulated industries frontier AI they can control Microsoft Source",
-      "whyItMatters": "Consulting signals matter when they show how large enterprises are packaging AI into operating-model change, controls, and sector-specific transformation programs.",
-      "readThrough": "Separate generic AI messaging from repeatable delivery patterns that regulated institutions could actually adopt this year.",
-      "freshness": "carry-forward",
-      "source_type": "company",
-      "sourceGrade": "B",
-      "newsQuality": 100,
-      "desk": "Enterprise Strategy",
-      "evidenceStrength": "High",
-      "gccRelevance": "Context",
-      "actionability": "Watchlist"
     }
   ]
 };

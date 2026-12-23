@@ -1,5 +1,5 @@
 window.GAGANAI_PODCASTS = {
-  "reviewed": "December 22, 2026",
+  "reviewed": "December 23, 2026",
   "filters": [
     "All",
     "Agents",
@@ -246,9 +246,9 @@ window.GAGANAI_PODCASTS = {
     }
   ],
   "radarReadThrough": {
-    "reviewed": "December 22, 2026",
-    "freshSignalCount": 5,
-    "gccSignalCount": 1,
-    "carryForwardSignalCount": 7
+    "reviewed": "December 23, 2026",
+    "freshSignalCount": 8,
+    "gccSignalCount": 2,
+    "carryForwardSignalCount": 4
   }
 };

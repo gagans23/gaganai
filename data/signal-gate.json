@@ -1,17 +1,17 @@
 {
-  "generated": "2026-12-22",
+  "generated": "2026-12-23",
   "month": "2026-06",
   "window": {
     "from": "June 15, 2026",
-    "to": "December 22, 2026"
+    "to": "December 23, 2026"
   },
   "stats": {
-    "stimuli": 461,
-    "signal": 404,
+    "stimuli": 464,
+    "signal": 407,
     "mapped": 19,
     "noise": 57,
     "attractors": 4,
-    "unresolved": 385
+    "unresolved": 388
   },
   "attractors": [
     {
@@ -463,6 +463,17 @@
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTGc1eC1lMlF5QTZOQkpvZzJUdllaQW5hNHZlaXNRRi10TUUtc2g3bVZ2LXJCaVR2Smg4OEU3dzAza2lRVi1xbTA5RmZ5enJLRXczN29ETU1Md0hlcG1xV3FHeVY2RmRObUF6Z05MeGVuaTRxcF8xVEo1THFVdm11Z0xTZmplYTJYQzNIZGxGZTM2ZVpIUEp2SE1fMElGYlk?oc=5",
       "layer": 5,
       "date": "December 20, 2026",
+      "tests": [
+        "Money",
+        "Criterion-shift",
+        "Corroboration"
+      ]
+    },
+    {
+      "title": "US shale deals to top $100 billion in 12-18 months as AI and LNG spur bets",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdDJkZnNqLVhLMmNNQUM2dWRkZEY3WUpiNW81M2VVcnA2QU9obmU0QmF3RjRzWTFld0NQTEpkcVhVQzZmNkVUcFZxZWhuWG81Mlo0Rk14WjFBUENxNFY4UVh5c1BRTVhKTzZEdlk3eG9JRXY5ejctUXZfbXdIQ1dzdHFZckp3QjIxXzZrYmVZR2NjenBtOFM5WTNTQ09iYncxNTNDU2VaNWZsLXdVRkplUzhVbw?oc=5",
+      "layer": 5,
+      "date": "December 23, 2026",
       "tests": [
         "Money",
         "Criterion-shift",
@@ -1203,6 +1214,16 @@
       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNV2JVQWRfS0hBX1NxaDlYdngxM05kTnR6bDR5UzNBTWpCZndtLWhCMWR6cWlINnVjUjdLOEVDWFd5bWpTdG5BcDhBd3V2d2hQekNRZTlodnF5azgzWXFWNkZlWWpoYVNjWWhOUDVtOF9zOHdHd1k2WkZHc0F2U0JfWGU4WGlMeU5meHYzV2FWZ0N0MWxHTWdEUFhHWER5NklsZFBESWxUQjZaamx2UG13Q0pmU0lQcGVjRjhIVW1NVW1DX2tGRS1UYTZVdTB3Zlk?oc=5",
       "layer": 3,
       "date": "December 21, 2026",
+      "tests": [
+        "Mandate",
+        "Corroboration"
+      ]
+    },
+    {
+      "title": "CBK Tightens AI Rules For Payment Providers Over Identity Fraud",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPRGpQTVpteVhEOGNWUHhkeXh6cVZISHZ1ZDc1dE9XVGNSdGFydWVUeGdPZkFmWngwRUlvTFphWVdENXJ4LXN6YzVUOUhlaEpfdHZ6QkQySDBuMEFJclhqb1AzcHM1RWRfZ3ViSnB2dGZPVndWUkhCSWRjT0dXcnJtSFBJSE80dE1RTXJsaHVB?oc=5",
+      "layer": 5,
+      "date": "December 23, 2026",
       "tests": [
         "Mandate",
         "Corroboration"
@@ -2232,6 +2253,15 @@
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNmo1d1BIcXc3U2h5VnBpRjU0ZXBPTlFQWElRejROdW8xWnpqazNaRGJkX19nUVRFQ1ZMZFZSem5LVUkxTE9IekRzbFlJaF9ZMmJFRmVQX19HT3dJTVo1enN5OVpOM0QyZVpOMmowY2Z2MHBtOU9SVkxWblJ2aDdkWXloUlRpdWtTQ25kTzY1SXlkdTdmUGFiMDFtb01uWGd4VEZTVmk1UWY3WkNxc2RzZDJMN3lyMjlNczcteU1RRVE?oc=5",
       "layer": 2,
       "date": "December 22, 2026",
+      "tests": [
+        "Criterion-shift"
+      ]
+    },
+    {
+      "title": "The outcome era of AI belongs to the specialists: 10 vertical AI companies to know",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQOFZpUzhnb0d0Yi1xQ0hid3ZkZU5HaTY2UGw5bUl3Tmp0b2c5T1pKNk9JbVdmXzNxTV8waXJMQ1lCdGo5aENvVmdnOVE1MmE3cVhwclNhclNBMnJWRzVMUU83RDRXZ0JJVjVIQko0bFNjZ1NvQjVXVDNJbDRDQ25fWHBGUzVOTURwbUVGNkFKMGoyTkhrdjQ2cGJGem11TDFpVFpSb2V1SFBiY0VBSklqYlpJUEdYbHcxZ2c?oc=5",
+      "layer": 5,
+      "date": "December 23, 2026",
       "tests": [
         "Criterion-shift"
       ]
@@ -4253,11 +4283,12 @@
     }
   ],
   "delta": {
-    "asOf": "2026-12-22",
-    "previous": "2026-12-21",
+    "asOf": "2026-12-23",
+    "previous": "2026-12-22",
     "newSignals": [
-      "OpenAI Voyager interest form for enterprise teams",
-      "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence"
+      "CBK Tightens AI Rules For Payment Providers Over Identity Fraud",
+      "The outcome era of AI belongs to the specialists: 10 vertical AI companies to know",
+      "US shale deals to top $100 billion in 12-18 months as AI and LNG spur bets"
     ],
     "removedSignals": [],
     "changes": []

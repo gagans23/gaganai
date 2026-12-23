@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-22",
+  "generated": "2026-12-23",
   "stats": {
-    "articles": 461,
+    "articles": 464,
     "entities": 49,
     "edges": 100
   },
@@ -9,7 +9,7 @@
     {
       "id": 5,
       "label": "Agents & Applications",
-      "count": 359
+      "count": 362
     },
     {
       "id": 4,
@@ -35,11 +35,11 @@
   "themes": [
     {
       "id": "workflow-economics",
-      "count": 194
+      "count": 195
     },
     {
       "id": "gcc-state-capacity",
-      "count": 139
+      "count": 140
     },
     {
       "id": "governed-autonomy",
@@ -47,7 +47,7 @@
     },
     {
       "id": "banking-execution",
-      "count": 40
+      "count": 41
     },
     {
       "id": "control-plane",
@@ -62,8 +62,8 @@
     {
       "id": "Agents",
       "type": "concept",
-      "count": 284,
-      "score": 21521,
+      "count": 286,
+      "score": 21673,
       "layer": 5,
       "themes": [
         "workflow-economics",
@@ -169,8 +169,8 @@
     {
       "id": "United States",
       "type": "place",
-      "count": 18,
-      "score": 1448,
+      "count": 19,
+      "score": 1526,
       "layer": 5,
       "themes": [
         "gcc-state-capacity",
@@ -739,12 +739,12 @@
     },
     {
       "source": "Agents",
-      "target": "UAE",
-      "weight": 12
+      "target": "United States",
+      "weight": 13
     },
     {
       "source": "Agents",
-      "target": "United States",
+      "target": "UAE",
       "weight": 12
     },
     {
