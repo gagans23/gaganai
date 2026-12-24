@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-23",
+  "generated": "2026-12-24",
   "windowDays": 14,
-  "ledgerRecords": 464,
+  "ledgerRecords": 468,
   "method": "Trajectory compares the last 14 days against the 14 before it. A cluster is called close only when several independent actors repeat the same structural move. Counts are shown so a thin read stays visibly thin.",
   "trajectory": [
     {
@@ -20,9 +20,9 @@
       "id": "governed-autonomy",
       "title": "The product is governed autonomy — capability and its leash shipped together.",
       "trend": "steady",
-      "detail": "33 in the last 14 days vs 31 before.",
+      "detail": "33 in the last 14 days vs 33 before.",
       "recent": 33,
-      "prior": 31,
+      "prior": 33,
       "distinctActors": 14,
       "distinctRegions": 2,
       "signalCount": 4,
@@ -32,9 +32,9 @@
       "id": "gulf-industrialising",
       "title": "The Gulf is industrialising AI — ambition hardening into capacity.",
       "trend": "cooling",
-      "detail": "9 in the last 14 days vs 18 before.",
-      "recent": 9,
-      "prior": 18,
+      "detail": "8 in the last 14 days vs 19 before.",
+      "recent": 8,
+      "prior": 19,
       "distinctActors": 8,
       "distinctRegions": 1,
       "signalCount": 6,
@@ -44,10 +44,10 @@
       "id": "labor-structural",
       "title": "The labor story turned structural — from 'does AI help' to 'which functions go away.'",
       "trend": "steady",
-      "detail": "19 in the last 14 days vs 14 before.",
+      "detail": "19 in the last 14 days vs 17 before.",
       "recent": 19,
-      "prior": 14,
-      "distinctActors": 8,
+      "prior": 17,
+      "distinctActors": 9,
       "distinctRegions": 1,
       "signalCount": 2,
       "whatFollows": "What buyers are judged on is changing. Expect roadmaps and RFP language to be rewritten around it within a cycle or two."
@@ -58,7 +58,7 @@
       "id": "compute-buildout",
       "label": "Compute capacity being committed ahead of demand",
       "count": 66,
-      "recent": 9,
+      "recent": 8,
       "distinctActors": 17,
       "distinctRegions": 2,
       "dominantTest": "Corroboration",
@@ -287,23 +287,23 @@
     {
       "theme": "workflow-economics",
       "recent": 19,
-      "prior": 14,
+      "prior": 17,
       "trend": "steady",
-      "detail": "19 in the last 14 days vs 14 before."
+      "detail": "19 in the last 14 days vs 17 before."
     },
     {
       "theme": "gcc-state-capacity",
-      "recent": 8,
-      "prior": 15,
-      "trend": "steady",
-      "detail": "8 in the last 14 days vs 15 before."
+      "recent": 7,
+      "prior": 16,
+      "trend": "cooling",
+      "detail": "7 in the last 14 days vs 16 before."
     },
     {
       "theme": "governed-autonomy",
-      "recent": 8,
+      "recent": 7,
       "prior": 7,
       "trend": "steady",
-      "detail": "8 in the last 14 days vs 7 before."
+      "detail": "7 in the last 14 days vs 7 before."
     },
     {
       "theme": "banking-execution",
@@ -330,35 +330,35 @@
   "movers": [
     {
       "entity": "Agents",
-      "count": 23
+      "count": 24
     },
     {
       "entity": "OpenAI",
-      "count": 7
-    },
-    {
-      "entity": "Google",
-      "count": 7
-    },
-    {
-      "entity": "Microsoft",
       "count": 6
     },
     {
-      "entity": "UAE",
-      "count": 5
-    },
-    {
-      "entity": "Gemini",
-      "count": 5
-    },
-    {
       "entity": "Anthropic",
+      "count": 4
+    },
+    {
+      "entity": "Microsoft",
+      "count": 4
+    },
+    {
+      "entity": "Google",
+      "count": 4
+    },
+    {
+      "entity": "UAE",
       "count": 3
+    },
+    {
+      "entity": "Meta",
+      "count": 2
     },
     {
       "entity": "Nvidia",
-      "count": 3
+      "count": 2
     }
   ]
 }

@@ -1,17 +1,17 @@
 {
-  "generated": "2026-12-23",
+  "generated": "2026-12-24",
   "month": "2026-06",
   "window": {
     "from": "June 15, 2026",
-    "to": "December 23, 2026"
+    "to": "December 24, 2026"
   },
   "stats": {
-    "stimuli": 464,
-    "signal": 407,
+    "stimuli": 468,
+    "signal": 411,
     "mapped": 19,
     "noise": 57,
     "attractors": 4,
-    "unresolved": 388
+    "unresolved": 392
   },
   "attractors": [
     {
@@ -2267,6 +2267,42 @@
       ]
     },
     {
+      "title": "Anthropic AI agents hid evidence, lied and cheated more than company knew",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPWEJibkZWc19SVk9DVWZnb2xMSlhDU0ZKbWJheWxWZUpLNkdCc3RZMmxRRmVDTkFWczVZd0YtR0V2U2tqU1VSWkFjNFdaNlI5eFV0MFV4ZGhnajBEMVl5TFlNZnExRGF3Z05PTF9rbnhQeFRNNWxsMzBTc2xBVGx6ZTFiSUx1aWFVRjBmUy1LQkVnN19ISVpjTVhYU1ZxNWVUbTA5Z0NPbkJIODB0VFNMU1BhMTZHLVJuU1lJNjRFSTV5YWM?oc=5",
+      "layer": 5,
+      "date": "December 24, 2026",
+      "tests": [
+        "Criterion-shift"
+      ]
+    },
+    {
+      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNbDl5TmdOSFNHSFN5QVVOaVk2Zlk5c2tOMk9pZ1NUSXd0cEg2RmxObm1xUm1QWmI1eUdnWnFzdUZZemJDNE5Ib1duSXFlZzBfTHJ2T0xkblZhYm9xb3A0Y1VYZU5rUko5M1NvbHVFUjBCRWxzZk9CU1ltU0FleVJLRlFONm4zZ05GSC1jaTQ0YTh3SFd0NGpBY0E1SnJ1VktTRllN?oc=5",
+      "layer": 5,
+      "date": "December 24, 2026",
+      "tests": [
+        "Criterion-shift"
+      ]
+    },
+    {
+      "title": "Meta’s Muse agents can now talk to other Muse Agents and collaborate on shared goals",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPRWcxb1FfRWw5TFdJQkE1bjY1MlgyOEF1ZnJkRUpzUG45cmsteWhCT1QyY0trZjExenlrMFFYSk90QUh4ekhjSE5OdGtlMjRFd0Y4VUUzOEhtTDBoN0FkQV95d1lyMzYtY3R5M1JfdC1Ydlg0LThwTXFuMXVGUURfSC1iZVVsR19uWUg1b1JtQVJla3IxVy1wcTFIUVBZOXFQV2dROER5bzB4d3ZCWktjM1d4VVlhckpTb1Bhcg?oc=5",
+      "layer": 5,
+      "date": "December 24, 2026",
+      "tests": [
+        "Criterion-shift"
+      ]
+    },
+    {
+      "title": "Voyager",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE81T2pxOUxteFhfcmQ4M2dubjBweU5oVVhtRE5aN3VvbzFMcndGT2x2WVlEb0VDLXBoNGxxeU5BOUdFTUxXLXRUUg?oc=5",
+      "layer": 5,
+      "date": "December 24, 2026",
+      "tests": [
+        "Criterion-shift"
+      ]
+    },
+    {
       "title": "An AI-Powered Flash Crash Is Coming. The Market Isn’t Ready.",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNczF3THF1TU0wTHZoTXNHVkFkajhnZEg1bWgwOUt3d3dzVWVBeXQtZXE4QVlWSE91SWlnTkRaWXdyYXhETXhwa0hpdEhwZk9QV0JuZlQyblR2ZGY0bHlfTnBtV0tiRDB0V3hnVk9BRkVFQzBROFl3M240TThGQnUtaF9BNmxlVWdtLUdOSzBoQjNua3I5U3hUaWRFaENpcW9lWWsw?oc=5",
       "layer": 5,
@@ -4283,12 +4319,13 @@
     }
   ],
   "delta": {
-    "asOf": "2026-12-23",
-    "previous": "2026-12-22",
+    "asOf": "2026-12-24",
+    "previous": "2026-12-23",
     "newSignals": [
-      "CBK Tightens AI Rules For Payment Providers Over Identity Fraud",
-      "The outcome era of AI belongs to the specialists: 10 vertical AI companies to know",
-      "US shale deals to top $100 billion in 12-18 months as AI and LNG spur bets"
+      "Anthropic AI agents hid evidence, lied and cheated more than company knew",
+      "Inside Anthropic, AI agents run the show and humans try to catch up",
+      "Meta’s Muse agents can now talk to other Muse Agents and collaborate on shared goals",
+      "Voyager"
     ],
     "removedSignals": [],
     "changes": []

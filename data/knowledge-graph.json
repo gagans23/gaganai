@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-23",
+  "generated": "2026-12-24",
   "stats": {
-    "articles": 464,
+    "articles": 468,
     "entities": 49,
     "edges": 100
   },
@@ -9,7 +9,7 @@
     {
       "id": 5,
       "label": "Agents & Applications",
-      "count": 362
+      "count": 366
     },
     {
       "id": 4,
@@ -35,11 +35,11 @@
   "themes": [
     {
       "id": "workflow-economics",
-      "count": 195
+      "count": 198
     },
     {
       "id": "gcc-state-capacity",
-      "count": 140
+      "count": 141
     },
     {
       "id": "governed-autonomy",
@@ -62,8 +62,8 @@
     {
       "id": "Agents",
       "type": "concept",
-      "count": 286,
-      "score": 21673,
+      "count": 290,
+      "score": 21973,
       "layer": 5,
       "themes": [
         "workflow-economics",
@@ -78,8 +78,8 @@
     {
       "id": "OpenAI",
       "type": "lab",
-      "count": 64,
-      "score": 4932,
+      "count": 65,
+      "score": 5006,
       "layer": 5,
       "themes": [
         "workflow-economics",
@@ -123,8 +123,8 @@
     {
       "id": "Anthropic",
       "type": "lab",
-      "count": 35,
-      "score": 2721,
+      "count": 37,
+      "score": 2873,
       "layer": 5,
       "themes": [
         "workflow-economics",
@@ -254,8 +254,8 @@
     {
       "id": "Meta",
       "type": "bigtech",
-      "count": 9,
-      "score": 686,
+      "count": 10,
+      "score": 760,
       "layer": 5,
       "themes": [
         "workflow-economics",
@@ -710,12 +710,12 @@
     {
       "source": "Agents",
       "target": "OpenAI",
-      "weight": 45
+      "weight": 46
     },
     {
       "source": "Agents",
       "target": "Anthropic",
-      "weight": 26
+      "weight": 28
     },
     {
       "source": "Agents",
@@ -755,7 +755,7 @@
     {
       "source": "Agents",
       "target": "Meta",
-      "weight": 9
+      "weight": 10
     },
     {
       "source": "Agents",
