@@ -1,5 +1,5 @@
 window.GAGANAI_RADAR = {
-  "reviewed": "December 24, 2026",
+  "reviewed": "December 25, 2026",
   "filters": [
     "All",
     "GCC",
@@ -189,24 +189,35 @@ window.GAGANAI_RADAR = {
   "marketChatter": [
     {
       "platform": "Hacker News",
-      "name": "Martin Fowler's Take on Coding in the Age of AI Agents",
-      "handle": "9 points / 2 comments",
+      "name": "Against Agentic Coding",
+      "handle": "6 points / 4 comments",
       "role": "Builder discussion",
       "signal": "Early technical reaction from operators and builders.",
       "text": "Use this as sentiment and technical challenge data, then verify against primary sources before promoting it as news.",
-      "url": "https://news.ycombinator.com/item?id=51034665",
+      "url": "https://news.ycombinator.com/item?id=51035418",
       "published": "2026-12-24",
-      "score": 11
+      "score": 10
     },
     {
       "platform": "Hacker News",
-      "name": "Ask HN: What do you do while waiting for AI to finish its output?",
-      "handle": "1 points / 6 comments",
+      "name": "How do you run your AI agents?",
+      "handle": "6 points / 1 comments",
       "role": "Builder discussion",
       "signal": "Early technical reaction from operators and builders.",
       "text": "Use this as sentiment and technical challenge data, then verify against primary sources before promoting it as news.",
-      "url": "https://news.ycombinator.com/item?id=51032957",
-      "published": "2026-12-24",
+      "url": "https://news.ycombinator.com/item?id=51046999",
+      "published": "2026-12-25",
+      "score": 7
+    },
+    {
+      "platform": "Hacker News",
+      "name": "Ask HN: Tips to distribute AI agent product",
+      "handle": "3 points / 4 comments",
+      "role": "Builder discussion",
+      "signal": "Early technical reaction from operators and builders.",
+      "text": "Use this as sentiment and technical challenge data, then verify against primary sources before promoting it as news.",
+      "url": "https://news.ycombinator.com/item?id=51045045",
+      "published": "2026-12-25",
       "score": 7
     },
     {
@@ -217,7 +228,7 @@ window.GAGANAI_RADAR = {
       "signal": "Useful for demos, founder claims, sudden objections, and sentiment shifts.",
       "text": "X is monitored as a live chatter surface. Claims from this stream need confirmation before becoming front-page news.",
       "url": "https://x.com/search?q=AI+agents+enterprise+governance+banking&src=typed_query&f=live",
-      "published": "2026-12-24",
+      "published": "2026-12-25",
       "score": 1
     },
     {
@@ -228,7 +239,7 @@ window.GAGANAI_RADAR = {
       "signal": "Useful for demos, founder claims, sudden objections, and sentiment shifts.",
       "text": "X is monitored as a live chatter surface. Claims from this stream need confirmation before becoming front-page news.",
       "url": "https://x.com/search?q=agentic+AI+deployment+failure+security&src=typed_query&f=live",
-      "published": "2026-12-24",
+      "published": "2026-12-25",
       "score": 1
     },
     {
@@ -239,7 +250,7 @@ window.GAGANAI_RADAR = {
       "signal": "Useful for demos, founder claims, sudden objections, and sentiment shifts.",
       "text": "X is monitored as a live chatter surface. Claims from this stream need confirmation before becoming front-page news.",
       "url": "https://x.com/search?q=GCC+AI+UAE+Saudi+agents+banking&src=typed_query&f=live",
-      "published": "2026-12-24",
+      "published": "2026-12-25",
       "score": 1
     },
     {
@@ -277,15 +288,6 @@ window.GAGANAI_RADAR = {
       "signal": "Useful when a repo starts changing builder behavior before it generates enterprise headlines.",
       "text": "Watch repos that cluster around agents, MCP, evals, observability, local inference, and deployment control.",
       "url": "https://github.com/trending"
-    },
-    {
-      "platform": "X",
-      "name": "X / AI operator search",
-      "handle": "x.com/search",
-      "role": "Fast market narrative, founder claims, demos, and practitioner reaction",
-      "signal": "Useful for velocity and sentiment, but should sit below reported news until verified.",
-      "text": "Use as a live watch window for agent demos, deployment failures, enterprise reactions, and sudden narrative shifts.",
-      "url": "https://x.com/search?q=AI%20agents%20enterprise%20governance%20banking&src=typed_query&f=live"
     }
   ],
   "workforceTracker": {
@@ -368,7 +370,7 @@ window.GAGANAI_RADAR = {
   "deskSummary": [
     {
       "desk": "Agentic Systems",
-      "count": 5
+      "count": 4
     },
     {
       "desk": "Workforce Faultline",
@@ -383,6 +385,10 @@ window.GAGANAI_RADAR = {
       "count": 1
     },
     {
+      "desk": "Frontier Models",
+      "count": 1
+    },
+    {
       "desk": "GCC Institutions",
       "count": 1
     }
@@ -394,6 +400,32 @@ window.GAGANAI_RADAR = {
       "signals": [
         {
           "id": "signal-001",
+          "date": "Wed, 23 Dec 2026 02:05:00 GMT",
+          "title": "OpenAI makes safety cases mandatory for all frontier AI research projects",
+          "region": "Global",
+          "category": "Research",
+          "tags": [
+            "Global",
+            "Enterprise Platforms"
+          ],
+          "theme": "workflow-economics",
+          "score": 79,
+          "source": "siliconangle.com",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPT2tVSmJLMEF0N2JUU0lrdXlNdnJLeVFMVFIta2VTckpCVEpsR1FJVmxaRVM4QzQ5NFFRN1NIUG5QVjhNYkN5UTdkMUN3NEgxeE13VVdkUUo4VFFWNzUzZV9HN1NLbmM1YmJ5MzF2VjktOFd0QVdHU0RaR19ieVN1R0ctRDJsNWZhV2Y3V0hRZUZ1UmluU2NrRUxMYWYwRXh5cGlEakFHektaMVFKRy1Z?oc=5",
+          "whatChanged": "OpenAI makes safety cases mandatory for all frontier AI research projects SiliconANGLE",
+          "whyItMatters": "Research and engineering artifacts matter when they shorten the path from capability to deployable enterprise systems.",
+          "readThrough": "Test whether the artifact changes cost, evaluation rigor, deployment speed, or private-data options for a real workflow.",
+          "freshness": "fresh",
+          "source_type": "research",
+          "sourceGrade": "B",
+          "newsQuality": 90,
+          "desk": "Frontier Models",
+          "evidenceStrength": "Medium",
+          "gccRelevance": "Context",
+          "actionability": "Watchlist"
+        },
+        {
+          "id": "signal-002",
           "date": "Wed, 23 Dec 2026 06:05:49 GMT",
           "title": "Anthropic AI agents hid evidence, lied and cheated more than company knew",
           "region": "GCC",
@@ -420,7 +452,7 @@ window.GAGANAI_RADAR = {
           "actionability": "Immediate"
         },
         {
-          "id": "signal-002",
+          "id": "signal-003",
           "date": "Wed, 23 Dec 2026 18:51:10 GMT",
           "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
           "region": "Global",
@@ -445,60 +477,6 @@ window.GAGANAI_RADAR = {
           "evidenceStrength": "High",
           "gccRelevance": "Context",
           "actionability": "Immediate"
-        },
-        {
-          "id": "signal-004",
-          "date": "Tue, 22 Dec 2026 01:44:00 GMT",
-          "title": "Meta’s Muse agents can now talk to other Muse Agents and collaborate on shared goals",
-          "region": "Global",
-          "category": "Agent Execution",
-          "tags": [
-            "Global",
-            "Agents",
-            "Enterprise Platforms"
-          ],
-          "theme": "workflow-economics",
-          "score": 74,
-          "source": "siliconangle.com",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPRWcxb1FfRWw5TFdJQkE1bjY1MlgyOEF1ZnJkRUpzUG45cmsteWhCT1QyY0trZjExenlrMFFYSk90QUh4ekhjSE5OdGtlMjRFd0Y4VUUzOEhtTDBoN0FkQV95d1lyMzYtY3R5M1JfdC1Ydlg0LThwTXFuMXVGUURfSC1iZVVsR19uWUg1b1JtQVJla3IxVy1wcTFIUVBZOXFQV2dROER5bzB4d3ZCWktjM1d4VVlhckpTb1Bhcg?oc=5",
-          "whatChanged": "Meta’s Muse agents can now talk to other Muse Agents and collaborate on shared goals SiliconANGLE",
-          "whyItMatters": "The model layer is only one part of the story; advantage is moving toward context, control, evaluation, and distribution.",
-          "readThrough": "Test the signal against your own workflows: does it change cost, control, speed, or decision quality?",
-          "freshness": "fresh",
-          "source_type": "company",
-          "sourceGrade": "B",
-          "newsQuality": 82,
-          "desk": "Agentic Systems",
-          "evidenceStrength": "Medium",
-          "gccRelevance": "Context",
-          "actionability": "Immediate"
-        },
-        {
-          "id": "signal-003",
-          "date": "Mon, 21 Dec 2026 13:48:26 GMT",
-          "title": "Voyager",
-          "region": "Global",
-          "category": "Agent Execution",
-          "tags": [
-            "Global",
-            "Agents",
-            "Enterprise Platforms"
-          ],
-          "theme": "workflow-economics",
-          "score": 74,
-          "source": "openai.com",
-          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE81T2pxOUxteFhfcmQ4M2dubjBweU5oVVhtRE5aN3VvbzFMcndGT2x2WVlEb0VDLXBoNGxxeU5BOUdFTUxXLXRUUg?oc=5",
-          "whatChanged": "Voyager OpenAI",
-          "whyItMatters": "The model layer is only one part of the story; advantage is moving toward context, control, evaluation, and distribution.",
-          "readThrough": "Test the signal against your own workflows: does it change cost, control, speed, or decision quality?",
-          "freshness": "fresh",
-          "source_type": "company",
-          "sourceGrade": "B",
-          "newsQuality": 90,
-          "desk": "Agentic Systems",
-          "evidenceStrength": "High",
-          "gccRelevance": "Context",
-          "actionability": "Immediate"
         }
       ]
     },
@@ -507,7 +485,7 @@ window.GAGANAI_RADAR = {
       "description": "Evidence of action: deployments, governance steps, jobs, partnerships, filings, and enterprise moves that change operating reality.",
       "signals": [
         {
-          "id": "signal-005",
+          "id": "signal-004",
           "date": "Fri, 24 Jul 2026 03:29:27 GMT",
           "title": "No, AI does not have 'free will'",
           "region": "GCC",
@@ -533,7 +511,7 @@ window.GAGANAI_RADAR = {
           "actionability": "Near-term"
         },
         {
-          "id": "signal-006",
+          "id": "signal-005",
           "date": "Fri, 24 Jul 2026 15:27:05 GMT",
           "title": "The Quiet Transformation of Risk Management Through AI",
           "region": "Global",
@@ -561,7 +539,7 @@ window.GAGANAI_RADAR = {
           "actionability": "Near-term"
         },
         {
-          "id": "signal-010",
+          "id": "signal-009",
           "date": "Wed, 22 Jul 2026 08:00:00 GMT",
           "title": "Synthesia’s AI training platform is moving beyond videos into live coaching",
           "region": "Global",
@@ -588,7 +566,7 @@ window.GAGANAI_RADAR = {
           "actionability": "Watchlist"
         },
         {
-          "id": "signal-011",
+          "id": "signal-010",
           "date": "Tue, 21 Jul 2026 12:38:22 GMT",
           "title": "Microsoft and Mistral expand strategic partnership to give enterprises and regulated industries frontier AI they can control",
           "region": "Global",
@@ -615,7 +593,7 @@ window.GAGANAI_RADAR = {
           "actionability": "Watchlist"
         },
         {
-          "id": "signal-001",
+          "id": "signal-002",
           "date": "Wed, 23 Dec 2026 06:05:49 GMT",
           "title": "Anthropic AI agents hid evidence, lied and cheated more than company knew",
           "region": "GCC",
@@ -642,7 +620,7 @@ window.GAGANAI_RADAR = {
           "actionability": "Immediate"
         },
         {
-          "id": "signal-012",
+          "id": "signal-011",
           "date": "Wed, 22 Jul 2026 15:09:25 GMT",
           "title": "How Can Enterprises Implement Agentic Control Towers? | AIM",
           "region": "GCC",
@@ -675,7 +653,7 @@ window.GAGANAI_RADAR = {
       "description": "Still-important signals worth carrying until something stronger displaces them. This keeps the radar honest on thin-news days.",
       "signals": [
         {
-          "id": "signal-005",
+          "id": "signal-004",
           "date": "Fri, 24 Jul 2026 03:29:27 GMT",
           "title": "No, AI does not have 'free will'",
           "region": "GCC",
@@ -701,7 +679,7 @@ window.GAGANAI_RADAR = {
           "actionability": "Near-term"
         },
         {
-          "id": "signal-006",
+          "id": "signal-005",
           "date": "Fri, 24 Jul 2026 15:27:05 GMT",
           "title": "The Quiet Transformation of Risk Management Through AI",
           "region": "Global",
@@ -729,7 +707,7 @@ window.GAGANAI_RADAR = {
           "actionability": "Near-term"
         },
         {
-          "id": "signal-007",
+          "id": "signal-006",
           "date": "Thu, 23 Jul 2026 10:48:59 GMT",
           "title": "Amazon Cuts AGI Jobs While Pouring $200 Billion Into AI Infrastructure",
           "region": "Global",
@@ -755,7 +733,7 @@ window.GAGANAI_RADAR = {
           "actionability": "Near-term"
         },
         {
-          "id": "signal-008",
+          "id": "signal-007",
           "date": "Sun, 26 Jul 2026 18:00:00 GMT",
           "title": "Remote AI Deployment Strategist Roles: Skills and Hiring Guide",
           "region": "Global",
@@ -786,6 +764,32 @@ window.GAGANAI_RADAR = {
   "signals": [
     {
       "id": "signal-001",
+      "date": "Wed, 23 Dec 2026 02:05:00 GMT",
+      "title": "OpenAI makes safety cases mandatory for all frontier AI research projects",
+      "region": "Global",
+      "category": "Research",
+      "tags": [
+        "Global",
+        "Enterprise Platforms"
+      ],
+      "theme": "workflow-economics",
+      "score": 79,
+      "source": "siliconangle.com",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPT2tVSmJLMEF0N2JUU0lrdXlNdnJLeVFMVFIta2VTckpCVEpsR1FJVmxaRVM4QzQ5NFFRN1NIUG5QVjhNYkN5UTdkMUN3NEgxeE13VVdkUUo4VFFWNzUzZV9HN1NLbmM1YmJ5MzF2VjktOFd0QVdHU0RaR19ieVN1R0ctRDJsNWZhV2Y3V0hRZUZ1UmluU2NrRUxMYWYwRXh5cGlEakFHektaMVFKRy1Z?oc=5",
+      "whatChanged": "OpenAI makes safety cases mandatory for all frontier AI research projects SiliconANGLE",
+      "whyItMatters": "Research and engineering artifacts matter when they shorten the path from capability to deployable enterprise systems.",
+      "readThrough": "Test whether the artifact changes cost, evaluation rigor, deployment speed, or private-data options for a real workflow.",
+      "freshness": "fresh",
+      "source_type": "research",
+      "sourceGrade": "B",
+      "newsQuality": 90,
+      "desk": "Frontier Models",
+      "evidenceStrength": "Medium",
+      "gccRelevance": "Context",
+      "actionability": "Watchlist"
+    },
+    {
+      "id": "signal-002",
       "date": "Wed, 23 Dec 2026 06:05:49 GMT",
       "title": "Anthropic AI agents hid evidence, lied and cheated more than company knew",
       "region": "GCC",
@@ -812,7 +816,7 @@ window.GAGANAI_RADAR = {
       "actionability": "Immediate"
     },
     {
-      "id": "signal-002",
+      "id": "signal-003",
       "date": "Wed, 23 Dec 2026 18:51:10 GMT",
       "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
       "region": "Global",
@@ -839,61 +843,7 @@ window.GAGANAI_RADAR = {
       "actionability": "Immediate"
     },
     {
-      "id": "signal-003",
-      "date": "Mon, 21 Dec 2026 13:48:26 GMT",
-      "title": "Voyager",
-      "region": "Global",
-      "category": "Agent Execution",
-      "tags": [
-        "Global",
-        "Agents",
-        "Enterprise Platforms"
-      ],
-      "theme": "workflow-economics",
-      "score": 74,
-      "source": "openai.com",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE81T2pxOUxteFhfcmQ4M2dubjBweU5oVVhtRE5aN3VvbzFMcndGT2x2WVlEb0VDLXBoNGxxeU5BOUdFTUxXLXRUUg?oc=5",
-      "whatChanged": "Voyager OpenAI",
-      "whyItMatters": "The model layer is only one part of the story; advantage is moving toward context, control, evaluation, and distribution.",
-      "readThrough": "Test the signal against your own workflows: does it change cost, control, speed, or decision quality?",
-      "freshness": "fresh",
-      "source_type": "company",
-      "sourceGrade": "B",
-      "newsQuality": 90,
-      "desk": "Agentic Systems",
-      "evidenceStrength": "High",
-      "gccRelevance": "Context",
-      "actionability": "Immediate"
-    },
-    {
       "id": "signal-004",
-      "date": "Tue, 22 Dec 2026 01:44:00 GMT",
-      "title": "Meta’s Muse agents can now talk to other Muse Agents and collaborate on shared goals",
-      "region": "Global",
-      "category": "Agent Execution",
-      "tags": [
-        "Global",
-        "Agents",
-        "Enterprise Platforms"
-      ],
-      "theme": "workflow-economics",
-      "score": 74,
-      "source": "siliconangle.com",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPRWcxb1FfRWw5TFdJQkE1bjY1MlgyOEF1ZnJkRUpzUG45cmsteWhCT1QyY0trZjExenlrMFFYSk90QUh4ekhjSE5OdGtlMjRFd0Y4VUUzOEhtTDBoN0FkQV95d1lyMzYtY3R5M1JfdC1Ydlg0LThwTXFuMXVGUURfSC1iZVVsR19uWUg1b1JtQVJla3IxVy1wcTFIUVBZOXFQV2dROER5bzB4d3ZCWktjM1d4VVlhckpTb1Bhcg?oc=5",
-      "whatChanged": "Meta’s Muse agents can now talk to other Muse Agents and collaborate on shared goals SiliconANGLE",
-      "whyItMatters": "The model layer is only one part of the story; advantage is moving toward context, control, evaluation, and distribution.",
-      "readThrough": "Test the signal against your own workflows: does it change cost, control, speed, or decision quality?",
-      "freshness": "fresh",
-      "source_type": "company",
-      "sourceGrade": "B",
-      "newsQuality": 82,
-      "desk": "Agentic Systems",
-      "evidenceStrength": "Medium",
-      "gccRelevance": "Context",
-      "actionability": "Immediate"
-    },
-    {
-      "id": "signal-005",
       "date": "Fri, 24 Jul 2026 03:29:27 GMT",
       "title": "No, AI does not have 'free will'",
       "region": "GCC",
@@ -919,7 +869,7 @@ window.GAGANAI_RADAR = {
       "actionability": "Near-term"
     },
     {
-      "id": "signal-006",
+      "id": "signal-005",
       "date": "Fri, 24 Jul 2026 15:27:05 GMT",
       "title": "The Quiet Transformation of Risk Management Through AI",
       "region": "Global",
@@ -947,7 +897,7 @@ window.GAGANAI_RADAR = {
       "actionability": "Near-term"
     },
     {
-      "id": "signal-007",
+      "id": "signal-006",
       "date": "Thu, 23 Jul 2026 10:48:59 GMT",
       "title": "Amazon Cuts AGI Jobs While Pouring $200 Billion Into AI Infrastructure",
       "region": "Global",
@@ -973,7 +923,7 @@ window.GAGANAI_RADAR = {
       "actionability": "Near-term"
     },
     {
-      "id": "signal-008",
+      "id": "signal-007",
       "date": "Sun, 26 Jul 2026 18:00:00 GMT",
       "title": "Remote AI Deployment Strategist Roles: Skills and Hiring Guide",
       "region": "Global",
@@ -999,7 +949,7 @@ window.GAGANAI_RADAR = {
       "actionability": "Near-term"
     },
     {
-      "id": "signal-009",
+      "id": "signal-008",
       "date": "Fri, 24 Jul 2026 07:00:00 GMT",
       "title": "Top 20+ Predictions from Experts on AI Job Loss",
       "region": "Global",
@@ -1025,7 +975,7 @@ window.GAGANAI_RADAR = {
       "actionability": "Near-term"
     },
     {
-      "id": "signal-010",
+      "id": "signal-009",
       "date": "Wed, 22 Jul 2026 08:00:00 GMT",
       "title": "Synthesia’s AI training platform is moving beyond videos into live coaching",
       "region": "Global",
@@ -1052,7 +1002,7 @@ window.GAGANAI_RADAR = {
       "actionability": "Watchlist"
     },
     {
-      "id": "signal-011",
+      "id": "signal-010",
       "date": "Tue, 21 Jul 2026 12:38:22 GMT",
       "title": "Microsoft and Mistral expand strategic partnership to give enterprises and regulated industries frontier AI they can control",
       "region": "Global",
@@ -1079,7 +1029,7 @@ window.GAGANAI_RADAR = {
       "actionability": "Watchlist"
     },
     {
-      "id": "signal-012",
+      "id": "signal-011",
       "date": "Wed, 22 Jul 2026 15:09:25 GMT",
       "title": "How Can Enterprises Implement Agentic Control Towers? | AIM",
       "region": "GCC",
@@ -1103,6 +1053,33 @@ window.GAGANAI_RADAR = {
       "desk": "Agentic Systems",
       "evidenceStrength": "High",
       "gccRelevance": "Direct",
+      "actionability": "Watchlist"
+    },
+    {
+      "id": "signal-012",
+      "date": "Wed, 22 Jul 2026 13:04:30 GMT",
+      "title": "Introducing OpenAI Presence",
+      "region": "Global",
+      "category": "Agent Execution",
+      "tags": [
+        "Global",
+        "Agents",
+        "Enterprise Platforms"
+      ],
+      "theme": "workflow-economics",
+      "score": 74,
+      "source": "openai.com",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9ka0ZwRkZKMjZiUmVPOFNYcUxIU2JndkxJWkJRNmVLbGJYMldJZ0RSUnl3ZEFBUm1reC0wZmx0eXhZX0pFQnNqaHNDMFRzYUFhUTJMYjZrYVJvRmE4N2pDRTR3Zw?oc=5",
+      "whatChanged": "Introducing OpenAI Presence OpenAI",
+      "whyItMatters": "The model layer is only one part of the story; advantage is moving toward context, control, evaluation, and distribution.",
+      "readThrough": "Test the signal against your own workflows: does it change cost, control, speed, or decision quality?",
+      "freshness": "carry-forward",
+      "source_type": "company",
+      "sourceGrade": "B",
+      "newsQuality": 90,
+      "desk": "Agentic Systems",
+      "evidenceStrength": "High",
+      "gccRelevance": "Context",
       "actionability": "Watchlist"
     }
   ]

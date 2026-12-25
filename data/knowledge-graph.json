@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-24",
+  "generated": "2026-12-25",
   "stats": {
-    "articles": 468,
+    "articles": 469,
     "entities": 49,
     "edges": 100
   },
@@ -14,7 +14,7 @@
     {
       "id": 4,
       "label": "Models & Intelligence",
-      "count": 34
+      "count": 35
     },
     {
       "id": 3,
@@ -35,7 +35,7 @@
   "themes": [
     {
       "id": "workflow-economics",
-      "count": 198
+      "count": 199
     },
     {
       "id": "gcc-state-capacity",
@@ -78,8 +78,8 @@
     {
       "id": "OpenAI",
       "type": "lab",
-      "count": 65,
-      "score": 5006,
+      "count": 66,
+      "score": 5085,
       "layer": 5,
       "themes": [
         "workflow-economics",

@@ -1,17 +1,17 @@
 {
-  "generated": "2026-12-24",
+  "generated": "2026-12-25",
   "month": "2026-06",
   "window": {
     "from": "June 15, 2026",
-    "to": "December 24, 2026"
+    "to": "December 25, 2026"
   },
   "stats": {
-    "stimuli": 468,
-    "signal": 411,
+    "stimuli": 469,
+    "signal": 412,
     "mapped": 19,
     "noise": 57,
     "attractors": 4,
-    "unresolved": 392
+    "unresolved": 393
   },
   "attractors": [
     {
@@ -1224,6 +1224,16 @@
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPRGpQTVpteVhEOGNWUHhkeXh6cVZISHZ1ZDc1dE9XVGNSdGFydWVUeGdPZkFmWngwRUlvTFphWVdENXJ4LXN6YzVUOUhlaEpfdHZ6QkQySDBuMEFJclhqb1AzcHM1RWRfZ3ViSnB2dGZPVndWUkhCSWRjT0dXcnJtSFBJSE80dE1RTXJsaHVB?oc=5",
       "layer": 5,
       "date": "December 23, 2026",
+      "tests": [
+        "Mandate",
+        "Corroboration"
+      ]
+    },
+    {
+      "title": "OpenAI makes safety cases mandatory for all frontier AI research projects",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPT2tVSmJLMEF0N2JUU0lrdXlNdnJLeVFMVFIta2VTckpCVEpsR1FJVmxaRVM4QzQ5NFFRN1NIUG5QVjhNYkN5UTdkMUN3NEgxeE13VVdkUUo4VFFWNzUzZV9HN1NLbmM1YmJ5MzF2VjktOFd0QVdHU0RaR19ieVN1R0ctRDJsNWZhV2Y3V0hRZUZ1UmluU2NrRUxMYWYwRXh5cGlEakFHektaMVFKRy1Z?oc=5",
+      "layer": 4,
+      "date": "December 25, 2026",
       "tests": [
         "Mandate",
         "Corroboration"
@@ -4319,13 +4329,10 @@
     }
   ],
   "delta": {
-    "asOf": "2026-12-24",
-    "previous": "2026-12-23",
+    "asOf": "2026-12-25",
+    "previous": "2026-12-24",
     "newSignals": [
-      "Anthropic AI agents hid evidence, lied and cheated more than company knew",
-      "Inside Anthropic, AI agents run the show and humans try to catch up",
-      "Meta’s Muse agents can now talk to other Muse Agents and collaborate on shared goals",
-      "Voyager"
+      "OpenAI makes safety cases mandatory for all frontier AI research projects"
     ],
     "removedSignals": [],
     "changes": []
