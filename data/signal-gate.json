@@ -1,17 +1,17 @@
 {
-  "generated": "2026-12-25",
+  "generated": "2026-12-26",
   "month": "2026-06",
   "window": {
     "from": "June 15, 2026",
-    "to": "December 25, 2026"
+    "to": "December 26, 2026"
   },
   "stats": {
-    "stimuli": 469,
-    "signal": 412,
+    "stimuli": 470,
+    "signal": 413,
     "mapped": 19,
     "noise": 57,
     "attractors": 4,
-    "unresolved": 393
+    "unresolved": 394
   },
   "attractors": [
     {
@@ -2313,6 +2313,15 @@
       ]
     },
     {
+      "title": "OpenAI resumes use of AI model where agents planned wedding and created 'daughter'",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOQjVNb2NGM25MZFIzam85MFEyZXFJTnoxUkR2TkhLX3lhelFsa2hnNmc5UWVTbnlpRzFoa2F2LWJTT2RoY3NIV2p3M1VoNzdORjV1TFkxVlVJTUVHYzZIMWcyRENkVGlGc1ExS2JVdlJlZjJHbUszRU04MFZYZnh5bHhTZHFlRTFtTjk2QmczZHVoTUNIeEFEUEZWR0xyQXFEaWpTdlh1U3N2bjQ2ZU1tWGtvSnRncWVnU0c1M1NOZnJocjlTVGVkeGFJSXF1a3VnS3FfbjhWOUk2QQ?oc=5",
+      "layer": 5,
+      "date": "December 26, 2026",
+      "tests": [
+        "Criterion-shift"
+      ]
+    },
+    {
       "title": "An AI-Powered Flash Crash Is Coming. The Market Isn’t Ready.",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNczF3THF1TU0wTHZoTXNHVkFkajhnZEg1bWgwOUt3d3dzVWVBeXQtZXE4QVlWSE91SWlnTkRaWXdyYXhETXhwa0hpdEhwZk9QV0JuZlQyblR2ZGY0bHlfTnBtV0tiRDB0V3hnVk9BRkVFQzBROFl3M240TThGQnUtaF9BNmxlVWdtLUdOSzBoQjNua3I5U3hUaWRFaENpcW9lWWsw?oc=5",
       "layer": 5,
@@ -4329,10 +4338,10 @@
     }
   ],
   "delta": {
-    "asOf": "2026-12-25",
-    "previous": "2026-12-24",
+    "asOf": "2026-12-26",
+    "previous": "2026-12-25",
     "newSignals": [
-      "OpenAI makes safety cases mandatory for all frontier AI research projects"
+      "OpenAI resumes use of AI model where agents planned wedding and created 'daughter'"
     ],
     "removedSignals": [],
     "changes": []

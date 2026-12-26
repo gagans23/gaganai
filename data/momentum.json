@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-25",
+  "generated": "2026-12-26",
   "windowDays": 14,
-  "ledgerRecords": 469,
+  "ledgerRecords": 470,
   "method": "Trajectory compares the last 14 days against the 14 before it. A cluster is called close only when several independent actors repeat the same structural move. Counts are shown so a thin read stays visibly thin.",
   "trajectory": [
     {
@@ -20,10 +20,10 @@
       "id": "governed-autonomy",
       "title": "The product is governed autonomy — capability and its leash shipped together.",
       "trend": "steady",
-      "detail": "30 in the last 14 days vs 34 before.",
-      "recent": 30,
-      "prior": 34,
-      "distinctActors": 14,
+      "detail": "27 in the last 14 days vs 36 before.",
+      "recent": 27,
+      "prior": 36,
+      "distinctActors": 13,
       "distinctRegions": 2,
       "signalCount": 4,
       "whatFollows": "A one-off has become an institution. Permanence is the tell: expect standing budget, named owners, and reporting lines to follow."
@@ -32,10 +32,10 @@
       "id": "gulf-industrialising",
       "title": "The Gulf is industrialising AI — ambition hardening into capacity.",
       "trend": "cooling",
-      "detail": "7 in the last 14 days vs 20 before.",
-      "recent": 7,
-      "prior": 20,
-      "distinctActors": 7,
+      "detail": "6 in the last 14 days vs 21 before.",
+      "recent": 6,
+      "prior": 21,
+      "distinctActors": 6,
       "distinctRegions": 1,
       "signalCount": 6,
       "whatFollows": "Capital commits before capability exists. Expect capacity, hiring, and vendor consolidation next — and procurement criteria to move once it lands."
@@ -44,10 +44,10 @@
       "id": "labor-structural",
       "title": "The labor story turned structural — from 'does AI help' to 'which functions go away.'",
       "trend": "steady",
-      "detail": "19 in the last 14 days vs 16 before.",
-      "recent": 19,
-      "prior": 16,
-      "distinctActors": 9,
+      "detail": "16 in the last 14 days vs 18 before.",
+      "recent": 16,
+      "prior": 18,
+      "distinctActors": 7,
       "distinctRegions": 1,
       "signalCount": 2,
       "whatFollows": "What buyers are judged on is changing. Expect roadmaps and RFP language to be rewritten around it within a cycle or two."
@@ -58,7 +58,7 @@
       "id": "compute-buildout",
       "label": "Compute capacity being committed ahead of demand",
       "count": 66,
-      "recent": 7,
+      "recent": 5,
       "distinctActors": 17,
       "distinctRegions": 2,
       "dominantTest": "Corroboration",
@@ -286,10 +286,10 @@
   "heat": [
     {
       "theme": "workflow-economics",
-      "recent": 19,
-      "prior": 16,
+      "recent": 16,
+      "prior": 18,
       "trend": "steady",
-      "detail": "19 in the last 14 days vs 16 before."
+      "detail": "16 in the last 14 days vs 18 before."
     },
     {
       "theme": "gcc-state-capacity",
@@ -300,10 +300,10 @@
     },
     {
       "theme": "governed-autonomy",
-      "recent": 6,
-      "prior": 8,
+      "recent": 5,
+      "prior": 9,
       "trend": "steady",
-      "detail": "6 in the last 14 days vs 8 before."
+      "detail": "5 in the last 14 days vs 9 before."
     },
     {
       "theme": "banking-execution",
@@ -323,7 +323,7 @@
   "movers": [
     {
       "entity": "Agents",
-      "count": 22
+      "count": 20
     },
     {
       "entity": "OpenAI",
@@ -334,23 +334,23 @@
       "count": 4
     },
     {
-      "entity": "Microsoft",
-      "count": 3
-    },
-    {
       "entity": "Anthropic",
       "count": 3
     },
     {
-      "entity": "Nvidia",
-      "count": 2
-    },
-    {
-      "entity": "UAE",
-      "count": 2
-    },
-    {
       "entity": "Gemini",
+      "count": 2
+    },
+    {
+      "entity": "Amazon",
+      "count": 2
+    },
+    {
+      "entity": "Microsoft",
+      "count": 2
+    },
+    {
+      "entity": "China",
       "count": 2
     }
   ]

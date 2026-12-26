@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-25",
+  "generated": "2026-12-26",
   "stats": {
-    "articles": 469,
+    "articles": 470,
     "entities": 49,
     "edges": 100
   },
@@ -9,7 +9,7 @@
     {
       "id": 5,
       "label": "Agents & Applications",
-      "count": 366
+      "count": 367
     },
     {
       "id": 4,
@@ -39,7 +39,7 @@
     },
     {
       "id": "gcc-state-capacity",
-      "count": 141
+      "count": 142
     },
     {
       "id": "governed-autonomy",
@@ -62,8 +62,8 @@
     {
       "id": "Agents",
       "type": "concept",
-      "count": 290,
-      "score": 21973,
+      "count": 291,
+      "score": 22051,
       "layer": 5,
       "themes": [
         "workflow-economics",
@@ -78,14 +78,14 @@
     {
       "id": "OpenAI",
       "type": "lab",
-      "count": 66,
-      "score": 5085,
+      "count": 67,
+      "score": 5163,
       "layer": 5,
       "themes": [
         "workflow-economics",
         "control-plane",
-        "governed-autonomy",
         "gcc-state-capacity",
+        "governed-autonomy",
         "responsible-ai"
       ],
       "firstSeen": "August 02, 2026",
@@ -710,7 +710,7 @@
     {
       "source": "Agents",
       "target": "OpenAI",
-      "weight": 46
+      "weight": 47
     },
     {
       "source": "Agents",
