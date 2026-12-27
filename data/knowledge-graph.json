@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-26",
+  "generated": "2026-12-27",
   "stats": {
-    "articles": 470,
+    "articles": 471,
     "entities": 49,
     "edges": 100
   },
@@ -19,7 +19,7 @@
     {
       "id": 3,
       "label": "AI Factories & Cloud",
-      "count": 57
+      "count": 58
     },
     {
       "id": 2,
@@ -39,7 +39,7 @@
     },
     {
       "id": "gcc-state-capacity",
-      "count": 142
+      "count": 143
     },
     {
       "id": "governed-autonomy",
@@ -62,8 +62,8 @@
     {
       "id": "Agents",
       "type": "concept",
-      "count": 291,
-      "score": 22051,
+      "count": 292,
+      "score": 22129,
       "layer": 5,
       "themes": [
         "workflow-economics",

@@ -1,5 +1,5 @@
 window.GAGANAI_RADAR = {
-  "reviewed": "December 26, 2026",
+  "reviewed": "December 27, 2026",
   "filters": [
     "All",
     "GCC",
@@ -189,36 +189,36 @@ window.GAGANAI_RADAR = {
   "marketChatter": [
     {
       "platform": "Hacker News",
-      "name": "Bash is the only tool a coding agent needs",
-      "handle": "96 points / 91 comments",
+      "name": "Compute on Demand – P2P GPU Compute Marketplace and MCP Server on Base",
+      "handle": "9 points / 7 comments",
       "role": "Builder discussion",
       "signal": "Early technical reaction from operators and builders.",
       "text": "Use this as sentiment and technical challenge data, then verify against primary sources before promoting it as news.",
-      "url": "https://news.ycombinator.com/item?id=51055600",
-      "published": "2026-12-26",
-      "score": 99
+      "url": "https://news.ycombinator.com/item?id=51069464",
+      "published": "2026-12-27",
+      "score": 16
     },
     {
       "platform": "Hacker News",
-      "name": "Show HN: Atlas: on-device Wikipedia and on-device AI",
-      "handle": "8 points / 1 comments",
+      "name": "Ask HN: How would we know if AI agents are posting on HN disguised as humans?",
+      "handle": "6 points / 9 comments",
       "role": "Builder discussion",
       "signal": "Early technical reaction from operators and builders.",
       "text": "Use this as sentiment and technical challenge data, then verify against primary sources before promoting it as news.",
-      "url": "https://news.ycombinator.com/item?id=51054102",
-      "published": "2026-12-25",
-      "score": 9
+      "url": "https://news.ycombinator.com/item?id=51070265",
+      "published": "2026-12-27",
+      "score": 15
     },
     {
       "platform": "Hacker News",
-      "name": "Exposed servers reveal how AI agents are going after the US government",
-      "handle": "5 points / 0 comments",
+      "name": "Cyberbound.world –> an infinite 3D MMO via your own AI agents",
+      "handle": "4 points / 0 comments",
       "role": "Builder discussion",
       "signal": "Early technical reaction from operators and builders.",
       "text": "Use this as sentiment and technical challenge data, then verify against primary sources before promoting it as news.",
-      "url": "https://news.ycombinator.com/item?id=51053782",
-      "published": "2026-12-25",
-      "score": 5
+      "url": "https://news.ycombinator.com/item?id=51068748",
+      "published": "2026-12-27",
+      "score": 4
     },
     {
       "platform": "X",
@@ -228,7 +228,7 @@ window.GAGANAI_RADAR = {
       "signal": "Useful for demos, founder claims, sudden objections, and sentiment shifts.",
       "text": "X is monitored as a live chatter surface. Claims from this stream need confirmation before becoming front-page news.",
       "url": "https://x.com/search?q=AI+agents+enterprise+governance+banking&src=typed_query&f=live",
-      "published": "2026-12-26",
+      "published": "2026-12-27",
       "score": 1
     },
     {
@@ -239,7 +239,7 @@ window.GAGANAI_RADAR = {
       "signal": "Useful for demos, founder claims, sudden objections, and sentiment shifts.",
       "text": "X is monitored as a live chatter surface. Claims from this stream need confirmation before becoming front-page news.",
       "url": "https://x.com/search?q=agentic+AI+deployment+failure+security&src=typed_query&f=live",
-      "published": "2026-12-26",
+      "published": "2026-12-27",
       "score": 1
     },
     {
@@ -250,7 +250,7 @@ window.GAGANAI_RADAR = {
       "signal": "Useful for demos, founder claims, sudden objections, and sentiment shifts.",
       "text": "X is monitored as a live chatter surface. Claims from this stream need confirmation before becoming front-page news.",
       "url": "https://x.com/search?q=GCC+AI+UAE+Saudi+agents+banking&src=typed_query&f=live",
-      "published": "2026-12-26",
+      "published": "2026-12-27",
       "score": 1
     },
     {
@@ -370,18 +370,18 @@ window.GAGANAI_RADAR = {
   "deskSummary": [
     {
       "desk": "Agentic Systems",
-      "count": 4
+      "count": 5
     },
     {
       "desk": "Workforce Faultline",
       "count": 3
     },
     {
-      "desk": "Compute & Infrastructure",
-      "count": 2
+      "desk": "Banking AI",
+      "count": 1
     },
     {
-      "desk": "Banking AI",
+      "desk": "Compute & Infrastructure",
       "count": 1
     },
     {
@@ -427,33 +427,6 @@ window.GAGANAI_RADAR = {
         },
         {
           "id": "signal-002",
-          "date": "Mon, 21 Dec 2026 00:00:00 GMT",
-          "title": "Do Microsoft, Amazon, Google Rent AI Chips to China?",
-          "region": "Global",
-          "category": "Compute & Chips",
-          "tags": [
-            "Global",
-            "Compute",
-            "Enterprise Platforms"
-          ],
-          "theme": "governed-autonomy",
-          "score": 88,
-          "source": "explainx.ai",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNOXFiX1BEZEIwR05rbEF5dnllV0w3U0ZybmtrQ1E4Q1dZc1dnVVppUUdoSXo0ZjVRbHlUemZRQV9kWF9GMkJ2cW5FeWhCazdQOWs0ZFZYWFhHcVJlLWVyS3dibEg2UG9mWUNwTWt0YUd4ZUlxUEhkVUt1dVJEeGpaYUtYMU1pNFpvTDN4VXBXOEZXcmsyTVNNRWp6Z3JVOHlpUGxPczNiMjdiMG04akczaUVHbHptcldmVUhsdGZLbnBqRC11QVI4V0ZPVUQ?oc=5",
-          "whatChanged": "Do Microsoft, Amazon, Google Rent AI Chips to China? explainx.ai",
-          "whyItMatters": "Infrastructure choices are becoming strategy choices: they decide which regulated AI workloads can actually run.",
-          "readThrough": "Review which AI workloads are blocked by residency, latency, procurement, or third-party-risk constraints.",
-          "freshness": "fresh",
-          "source_type": "company",
-          "sourceGrade": "B",
-          "newsQuality": 90,
-          "desk": "Compute & Infrastructure",
-          "evidenceStrength": "High",
-          "gccRelevance": "High read-through",
-          "actionability": "Immediate"
-        },
-        {
-          "id": "signal-003",
           "date": "Wed, 23 Dec 2026 02:05:00 GMT",
           "title": "OpenAI makes safety cases mandatory for all frontier AI research projects",
           "region": "Global",
@@ -480,6 +453,33 @@ window.GAGANAI_RADAR = {
         },
         {
           "id": "signal-004",
+          "date": "Tue, 22 Dec 2026 08:15:00 GMT",
+          "title": "Oman-linked $296mln AI data centre project breaks ground in Vietnam",
+          "region": "GCC",
+          "category": "Agent Execution",
+          "tags": [
+            "GCC",
+            "Agents",
+            "Enterprise Platforms"
+          ],
+          "theme": "gcc-state-capacity",
+          "score": 78,
+          "source": "zawya.com",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPa1pWazJDZ3lDcGM2N2VZM0k4ZWNpcDJPaGV0MTN1NDNUamJJd1ZfVldyUFBtMG9UR1VHR18zN001b19vRUpudGg5bzdPaWxTWGVIX05LRmctZGNBTmszVnZlUGx0OThFWDNUcy04N2lidGlnMHdWVHFRbW43N3ZDMXV6TndmT1VhcWJYa2xOZE5oSmRybks1ZWFmM1JVWHdsX3BYZnRtaGNkNE0tOHJENVA2R1lBaG5adFQ1OW1MLXNmQ05DczJKZlRLNnAzVzA?oc=5",
+          "whatChanged": "Oman-linked $296mln AI data centre project breaks ground in Vietnam Zawya",
+          "whyItMatters": "The model layer is only one part of the story; advantage is moving toward context, control, evaluation, and distribution.",
+          "readThrough": "Test the signal against your own workflows: does it change cost, control, speed, or decision quality?",
+          "freshness": "fresh",
+          "source_type": "company",
+          "sourceGrade": "B",
+          "newsQuality": 89,
+          "desk": "Agentic Systems",
+          "evidenceStrength": "High",
+          "gccRelevance": "Direct",
+          "actionability": "Immediate"
+        },
+        {
+          "id": "signal-003",
           "date": "Thu, 24 Dec 2026 12:21:50 GMT",
           "title": "OpenAI resumes use of AI model where agents planned wedding and created 'daughter'",
           "region": "GCC",
@@ -527,33 +527,6 @@ window.GAGANAI_RADAR = {
           "source": "benzinga.com",
           "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOa0hQYjFtbUs5cTJ2RWRSMng2M1YzbmY0VjIwWGtmMDk4SmRoUXdLeWNIUTZWVk92SnFjNjJTcjRVbUdpeGZLX1FjQUpfdjVQYVNvTllsX2h6Wk12N0p3dDNVWnlPbWxhdUxQY3E0UjRVbWVDR1ltTnVfX1l5bEZDVlpwYUNqMVBteVRzQUMxQUZGX2RDdVh5Q2IyM3RDTXZoQjhYYURKX1B0Y0ZGZDgxVl9sWXQyQzR5QjNSOTV1NUxyWmJ4VGxIc1JB?oc=5",
           "whatChanged": "Former Biden Official Says Loophole Lets Big Cloud Giants Rent AI to China - Microsoft (NASDAQ:MSFT) Benzinga",
-          "whyItMatters": "Infrastructure choices are becoming strategy choices: they decide which regulated AI workloads can actually run.",
-          "readThrough": "Review which AI workloads are blocked by residency, latency, procurement, or third-party-risk constraints.",
-          "freshness": "fresh",
-          "source_type": "company",
-          "sourceGrade": "B",
-          "newsQuality": 90,
-          "desk": "Compute & Infrastructure",
-          "evidenceStrength": "High",
-          "gccRelevance": "High read-through",
-          "actionability": "Immediate"
-        },
-        {
-          "id": "signal-002",
-          "date": "Mon, 21 Dec 2026 00:00:00 GMT",
-          "title": "Do Microsoft, Amazon, Google Rent AI Chips to China?",
-          "region": "Global",
-          "category": "Compute & Chips",
-          "tags": [
-            "Global",
-            "Compute",
-            "Enterprise Platforms"
-          ],
-          "theme": "governed-autonomy",
-          "score": 88,
-          "source": "explainx.ai",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNOXFiX1BEZEIwR05rbEF5dnllV0w3U0ZybmtrQ1E4Q1dZc1dnVVppUUdoSXo0ZjVRbHlUemZRQV9kWF9GMkJ2cW5FeWhCazdQOWs0ZFZYWFhHcVJlLWVyS3dibEg2UG9mWUNwTWt0YUd4ZUlxUEhkVUt1dVJEeGpaYUtYMU1pNFpvTDN4VXBXOEZXcmsyTVNNRWp6Z3JVOHlpUGxPczNiMjdiMG04akczaUVHbHptcldmVUhsdGZLbnBqRC11QVI4V0ZPVUQ?oc=5",
-          "whatChanged": "Do Microsoft, Amazon, Google Rent AI Chips to China? explainx.ai",
           "whyItMatters": "Infrastructure choices are becoming strategy choices: they decide which regulated AI workloads can actually run.",
           "readThrough": "Review which AI workloads are blocked by residency, latency, procurement, or third-party-risk constraints.",
           "freshness": "fresh",
@@ -621,6 +594,33 @@ window.GAGANAI_RADAR = {
         },
         {
           "id": "signal-004",
+          "date": "Tue, 22 Dec 2026 08:15:00 GMT",
+          "title": "Oman-linked $296mln AI data centre project breaks ground in Vietnam",
+          "region": "GCC",
+          "category": "Agent Execution",
+          "tags": [
+            "GCC",
+            "Agents",
+            "Enterprise Platforms"
+          ],
+          "theme": "gcc-state-capacity",
+          "score": 78,
+          "source": "zawya.com",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPa1pWazJDZ3lDcGM2N2VZM0k4ZWNpcDJPaGV0MTN1NDNUamJJd1ZfVldyUFBtMG9UR1VHR18zN001b19vRUpudGg5bzdPaWxTWGVIX05LRmctZGNBTmszVnZlUGx0OThFWDNUcy04N2lidGlnMHdWVHFRbW43N3ZDMXV6TndmT1VhcWJYa2xOZE5oSmRybks1ZWFmM1JVWHdsX3BYZnRtaGNkNE0tOHJENVA2R1lBaG5adFQ1OW1MLXNmQ05DczJKZlRLNnAzVzA?oc=5",
+          "whatChanged": "Oman-linked $296mln AI data centre project breaks ground in Vietnam Zawya",
+          "whyItMatters": "The model layer is only one part of the story; advantage is moving toward context, control, evaluation, and distribution.",
+          "readThrough": "Test the signal against your own workflows: does it change cost, control, speed, or decision quality?",
+          "freshness": "fresh",
+          "source_type": "company",
+          "sourceGrade": "B",
+          "newsQuality": 89,
+          "desk": "Agentic Systems",
+          "evidenceStrength": "High",
+          "gccRelevance": "Direct",
+          "actionability": "Immediate"
+        },
+        {
+          "id": "signal-003",
           "date": "Thu, 24 Dec 2026 12:21:50 GMT",
           "title": "OpenAI resumes use of AI model where agents planned wedding and created 'daughter'",
           "region": "GCC",
@@ -818,33 +818,6 @@ window.GAGANAI_RADAR = {
     },
     {
       "id": "signal-002",
-      "date": "Mon, 21 Dec 2026 00:00:00 GMT",
-      "title": "Do Microsoft, Amazon, Google Rent AI Chips to China?",
-      "region": "Global",
-      "category": "Compute & Chips",
-      "tags": [
-        "Global",
-        "Compute",
-        "Enterprise Platforms"
-      ],
-      "theme": "governed-autonomy",
-      "score": 88,
-      "source": "explainx.ai",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNOXFiX1BEZEIwR05rbEF5dnllV0w3U0ZybmtrQ1E4Q1dZc1dnVVppUUdoSXo0ZjVRbHlUemZRQV9kWF9GMkJ2cW5FeWhCazdQOWs0ZFZYWFhHcVJlLWVyS3dibEg2UG9mWUNwTWt0YUd4ZUlxUEhkVUt1dVJEeGpaYUtYMU1pNFpvTDN4VXBXOEZXcmsyTVNNRWp6Z3JVOHlpUGxPczNiMjdiMG04akczaUVHbHptcldmVUhsdGZLbnBqRC11QVI4V0ZPVUQ?oc=5",
-      "whatChanged": "Do Microsoft, Amazon, Google Rent AI Chips to China? explainx.ai",
-      "whyItMatters": "Infrastructure choices are becoming strategy choices: they decide which regulated AI workloads can actually run.",
-      "readThrough": "Review which AI workloads are blocked by residency, latency, procurement, or third-party-risk constraints.",
-      "freshness": "fresh",
-      "source_type": "company",
-      "sourceGrade": "B",
-      "newsQuality": 90,
-      "desk": "Compute & Infrastructure",
-      "evidenceStrength": "High",
-      "gccRelevance": "High read-through",
-      "actionability": "Immediate"
-    },
-    {
-      "id": "signal-003",
       "date": "Wed, 23 Dec 2026 02:05:00 GMT",
       "title": "OpenAI makes safety cases mandatory for all frontier AI research projects",
       "region": "Global",
@@ -870,7 +843,7 @@ window.GAGANAI_RADAR = {
       "actionability": "Watchlist"
     },
     {
-      "id": "signal-004",
+      "id": "signal-003",
       "date": "Thu, 24 Dec 2026 12:21:50 GMT",
       "title": "OpenAI resumes use of AI model where agents planned wedding and created 'daughter'",
       "region": "GCC",
@@ -885,6 +858,33 @@ window.GAGANAI_RADAR = {
       "source": "thenationalnews.com",
       "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOQjVNb2NGM25MZFIzam85MFEyZXFJTnoxUkR2TkhLX3lhelFsa2hnNmc5UWVTbnlpRzFoa2F2LWJTT2RoY3NIV2p3M1VoNzdORjV1TFkxVlVJTUVHYzZIMWcyRENkVGlGc1ExS2JVdlJlZjJHbUszRU04MFZYZnh5bHhTZHFlRTFtTjk2QmczZHVoTUNIeEFEUEZWR0xyQXFEaWpTdlh1U3N2bjQ2ZU1tWGtvSnRncWVnU0c1M1NOZnJocjlTVGVkeGFJSXF1a3VnS3FfbjhWOUk2QQ?oc=5",
       "whatChanged": "OpenAI resumes use of AI model where agents planned wedding and created 'daughter' The National",
+      "whyItMatters": "The model layer is only one part of the story; advantage is moving toward context, control, evaluation, and distribution.",
+      "readThrough": "Test the signal against your own workflows: does it change cost, control, speed, or decision quality?",
+      "freshness": "fresh",
+      "source_type": "company",
+      "sourceGrade": "B",
+      "newsQuality": 89,
+      "desk": "Agentic Systems",
+      "evidenceStrength": "High",
+      "gccRelevance": "Direct",
+      "actionability": "Immediate"
+    },
+    {
+      "id": "signal-004",
+      "date": "Tue, 22 Dec 2026 08:15:00 GMT",
+      "title": "Oman-linked $296mln AI data centre project breaks ground in Vietnam",
+      "region": "GCC",
+      "category": "Agent Execution",
+      "tags": [
+        "GCC",
+        "Agents",
+        "Enterprise Platforms"
+      ],
+      "theme": "gcc-state-capacity",
+      "score": 78,
+      "source": "zawya.com",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPa1pWazJDZ3lDcGM2N2VZM0k4ZWNpcDJPaGV0MTN1NDNUamJJd1ZfVldyUFBtMG9UR1VHR18zN001b19vRUpudGg5bzdPaWxTWGVIX05LRmctZGNBTmszVnZlUGx0OThFWDNUcy04N2lidGlnMHdWVHFRbW43N3ZDMXV6TndmT1VhcWJYa2xOZE5oSmRybks1ZWFmM1JVWHdsX3BYZnRtaGNkNE0tOHJENVA2R1lBaG5adFQ1OW1MLXNmQ05DczJKZlRLNnAzVzA?oc=5",
+      "whatChanged": "Oman-linked $296mln AI data centre project breaks ground in Vietnam Zawya",
       "whyItMatters": "The model layer is only one part of the story; advantage is moving toward context, control, evaluation, and distribution.",
       "readThrough": "Test the signal against your own workflows: does it change cost, control, speed, or decision quality?",
       "freshness": "fresh",

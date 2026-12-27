@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-26",
+  "generated": "2026-12-27",
   "windowDays": 14,
-  "ledgerRecords": 470,
+  "ledgerRecords": 471,
   "method": "Trajectory compares the last 14 days against the 14 before it. A cluster is called close only when several independent actors repeat the same structural move. Counts are shown so a thin read stays visibly thin.",
   "trajectory": [
     {
@@ -20,9 +20,9 @@
       "id": "governed-autonomy",
       "title": "The product is governed autonomy — capability and its leash shipped together.",
       "trend": "steady",
-      "detail": "27 in the last 14 days vs 36 before.",
-      "recent": 27,
-      "prior": 36,
+      "detail": "28 in the last 14 days vs 35 before.",
+      "recent": 28,
+      "prior": 35,
       "distinctActors": 13,
       "distinctRegions": 2,
       "signalCount": 4,
@@ -32,8 +32,8 @@
       "id": "gulf-industrialising",
       "title": "The Gulf is industrialising AI — ambition hardening into capacity.",
       "trend": "cooling",
-      "detail": "6 in the last 14 days vs 21 before.",
-      "recent": 6,
+      "detail": "7 in the last 14 days vs 21 before.",
+      "recent": 7,
       "prior": 21,
       "distinctActors": 6,
       "distinctRegions": 1,
@@ -44,9 +44,9 @@
       "id": "labor-structural",
       "title": "The labor story turned structural — from 'does AI help' to 'which functions go away.'",
       "trend": "steady",
-      "detail": "16 in the last 14 days vs 18 before.",
+      "detail": "16 in the last 14 days vs 17 before.",
       "recent": 16,
-      "prior": 18,
+      "prior": 17,
       "distinctActors": 7,
       "distinctRegions": 1,
       "signalCount": 2,
@@ -57,8 +57,8 @@
     {
       "id": "compute-buildout",
       "label": "Compute capacity being committed ahead of demand",
-      "count": 66,
-      "recent": 5,
+      "count": 67,
+      "recent": 6,
       "distinctActors": 17,
       "distinctRegions": 2,
       "dominantTest": "Corroboration",
@@ -66,6 +66,11 @@
       "gap": "Enough independent actors to bind into a direction — needs an editorial read.",
       "whatFollows": "Independent actors are repeating the move. This is the signal hardening from anecdote into pattern.",
       "examples": [
+        {
+          "title": "Oman-linked $296mln AI data centre project breaks ground in Vietnam",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPa1pWazJDZ3lDcGM2N2VZM0k4ZWNpcDJPaGV0MTN1NDNUamJJd1ZfVldyUFBtMG9UR1VHR18zN001b19vRUpudGg5bzdPaWxTWGVIX05LRmctZGNBTmszVnZlUGx0OThFWDNUcy04N2lidGlnMHdWVHFRbW43N3ZDMXV6TndmT1VhcWJYa2xOZE5oSmRybks1ZWFmM1JVWHdsX3BYZnRtaGNkNE0tOHJENVA2R1lBaG5adFQ1OW1MLXNmQ05DczJKZlRLNnAzVzA?oc=5",
+          "date": "December 27, 2026"
+        },
         {
           "title": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
           "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNmo1d1BIcXc3U2h5VnBpRjU0ZXBPTlFQWElRejROdW8xWnpqazNaRGJkX19nUVRFQ1ZMZFZSem5LVUkxTE9IekRzbFlJaF9ZMmJFRmVQX19HT3dJTVo1enN5OVpOM0QyZVpOMmowY2Z2MHBtOU9SVkxWblJ2aDdkWXloUlRpdWtTQ25kTzY1SXlkdTdmUGFiMDFtb01uWGd4VEZTVmk1UWY3WkNxc2RzZDJMN3lyMjlNczcteU1RRVE?oc=5",
@@ -79,11 +84,6 @@
         {
           "title": "Former Biden Official Says Loophole Lets Big Cloud Giants Rent AI to China - Microsoft (NASDAQ:MSFT)",
           "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOa0hQYjFtbUs5cTJ2RWRSMng2M1YzbmY0VjIwWGtmMDk4SmRoUXdLeWNIUTZWVk92SnFjNjJTcjRVbUdpeGZLX1FjQUpfdjVQYVNvTllsX2h6Wk12N0p3dDNVWnlPbWxhdUxQY3E0UjRVbWVDR1ltTnVfX1l5bEZDVlpwYUNqMVBteVRzQUMxQUZGX2RDdVh5Q2IyM3RDTXZoQjhYYURKX1B0Y0ZGZDgxVl9sWXQyQzR5QjNSOTV1NUxyWmJ4VGxIc1JB?oc=5",
-          "date": "December 21, 2026"
-        },
-        {
-          "title": "Google researcher becomes latest to quit over AI fears as he warns of 'Chernobyl' moment",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNV2JVQWRfS0hBX1NxaDlYdngxM05kTnR6bDR5UzNBTWpCZndtLWhCMWR6cWlINnVjUjdLOEVDWFd5bWpTdG5BcDhBd3V2d2hQekNRZTlodnF5azgzWXFWNkZlWWpoYVNjWWhOUDVtOF9zOHdHd1k2WkZHc0F2U0JfWGU4WGlMeU5meHYzV2FWZ0N0MWxHTWdEUFhHWER5NklsZFBESWxUQjZaamx2UG13Q0pmU0lQcGVjRjhIVW1NVW1DX2tGRS1UYTZVdTB3Zlk?oc=5",
           "date": "December 21, 2026"
         }
       ]
@@ -287,16 +287,16 @@
     {
       "theme": "workflow-economics",
       "recent": 16,
-      "prior": 18,
+      "prior": 17,
       "trend": "steady",
-      "detail": "16 in the last 14 days vs 18 before."
+      "detail": "16 in the last 14 days vs 17 before."
     },
     {
       "theme": "gcc-state-capacity",
-      "recent": 6,
+      "recent": 7,
       "prior": 17,
       "trend": "cooling",
-      "detail": "6 in the last 14 days vs 17 before."
+      "detail": "7 in the last 14 days vs 17 before."
     },
     {
       "theme": "governed-autonomy",
@@ -308,9 +308,9 @@
     {
       "theme": "banking-execution",
       "recent": 1,
-      "prior": 1,
-      "trend": "steady",
-      "detail": "1 in the last 14 days vs 1 before."
+      "prior": 0,
+      "trend": "emerging",
+      "detail": "1 in the last 14 days, nothing before it."
     },
     {
       "theme": "control-plane",
@@ -323,7 +323,7 @@
   "movers": [
     {
       "entity": "Agents",
-      "count": 20
+      "count": 21
     },
     {
       "entity": "OpenAI",

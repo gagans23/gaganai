@@ -1,17 +1,17 @@
 {
-  "generated": "2026-12-26",
+  "generated": "2026-12-27",
   "month": "2026-06",
   "window": {
     "from": "June 15, 2026",
-    "to": "December 26, 2026"
+    "to": "December 27, 2026"
   },
   "stats": {
-    "stimuli": 470,
-    "signal": 413,
+    "stimuli": 471,
+    "signal": 414,
     "mapped": 19,
     "noise": 57,
     "attractors": 4,
-    "unresolved": 394
+    "unresolved": 395
   },
   "attractors": [
     {
@@ -474,6 +474,17 @@
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdDJkZnNqLVhLMmNNQUM2dWRkZEY3WUpiNW81M2VVcnA2QU9obmU0QmF3RjRzWTFld0NQTEpkcVhVQzZmNkVUcFZxZWhuWG81Mlo0Rk14WjFBUENxNFY4UVh5c1BRTVhKTzZEdlk3eG9JRXY5ejctUXZfbXdIQ1dzdHFZckp3QjIxXzZrYmVZR2NjenBtOFM5WTNTQ09iYncxNTNDU2VaNWZsLXdVRkplUzhVbw?oc=5",
       "layer": 5,
       "date": "December 23, 2026",
+      "tests": [
+        "Money",
+        "Criterion-shift",
+        "Corroboration"
+      ]
+    },
+    {
+      "title": "Oman-linked $296mln AI data centre project breaks ground in Vietnam",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPa1pWazJDZ3lDcGM2N2VZM0k4ZWNpcDJPaGV0MTN1NDNUamJJd1ZfVldyUFBtMG9UR1VHR18zN001b19vRUpudGg5bzdPaWxTWGVIX05LRmctZGNBTmszVnZlUGx0OThFWDNUcy04N2lidGlnMHdWVHFRbW43N3ZDMXV6TndmT1VhcWJYa2xOZE5oSmRybks1ZWFmM1JVWHdsX3BYZnRtaGNkNE0tOHJENVA2R1lBaG5adFQ1OW1MLXNmQ05DczJKZlRLNnAzVzA?oc=5",
+      "layer": 3,
+      "date": "December 27, 2026",
       "tests": [
         "Money",
         "Criterion-shift",
@@ -4338,10 +4349,10 @@
     }
   ],
   "delta": {
-    "asOf": "2026-12-26",
-    "previous": "2026-12-25",
+    "asOf": "2026-12-27",
+    "previous": "2026-12-26",
     "newSignals": [
-      "OpenAI resumes use of AI model where agents planned wedding and created 'daughter'"
+      "Oman-linked $296mln AI data centre project breaks ground in Vietnam"
     ],
     "removedSignals": [],
     "changes": []
