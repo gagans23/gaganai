@@ -1,5 +1,5 @@
 window.GAGANAI_RADAR = {
-  "reviewed": "December 27, 2026",
+  "reviewed": "December 28, 2026",
   "filters": [
     "All",
     "GCC",
@@ -189,36 +189,36 @@ window.GAGANAI_RADAR = {
   "marketChatter": [
     {
       "platform": "Hacker News",
-      "name": "Compute on Demand – P2P GPU Compute Marketplace and MCP Server on Base",
-      "handle": "9 points / 7 comments",
+      "name": "Meredith Whittaker explains risks of Agentic AI [video]",
+      "handle": "6 points / 1 comments",
       "role": "Builder discussion",
       "signal": "Early technical reaction from operators and builders.",
       "text": "Use this as sentiment and technical challenge data, then verify against primary sources before promoting it as news.",
-      "url": "https://news.ycombinator.com/item?id=51069464",
-      "published": "2026-12-27",
-      "score": 16
+      "url": "https://news.ycombinator.com/item?id=51081299",
+      "published": "2026-12-28",
+      "score": 7
     },
     {
       "platform": "Hacker News",
-      "name": "Ask HN: How would we know if AI agents are posting on HN disguised as humans?",
-      "handle": "6 points / 9 comments",
+      "name": "Show HN: AgentRules and MCP Guard – Catch hidden Unicode and unpinned npx",
+      "handle": "4 points / 3 comments",
       "role": "Builder discussion",
       "signal": "Early technical reaction from operators and builders.",
       "text": "Use this as sentiment and technical challenge data, then verify against primary sources before promoting it as news.",
-      "url": "https://news.ycombinator.com/item?id=51070265",
+      "url": "https://news.ycombinator.com/item?id=51078585",
       "published": "2026-12-27",
-      "score": 15
+      "score": 7
     },
     {
       "platform": "Hacker News",
-      "name": "Cyberbound.world –> an infinite 3D MMO via your own AI agents",
-      "handle": "4 points / 0 comments",
+      "name": "BurnGuard – a local circuit breaker for runaway AI coding agent spend",
+      "handle": "3 points / 0 comments",
       "role": "Builder discussion",
       "signal": "Early technical reaction from operators and builders.",
       "text": "Use this as sentiment and technical challenge data, then verify against primary sources before promoting it as news.",
-      "url": "https://news.ycombinator.com/item?id=51068748",
-      "published": "2026-12-27",
-      "score": 4
+      "url": "https://news.ycombinator.com/item?id=51080138",
+      "published": "2026-12-28",
+      "score": 3
     },
     {
       "platform": "X",
@@ -228,7 +228,7 @@ window.GAGANAI_RADAR = {
       "signal": "Useful for demos, founder claims, sudden objections, and sentiment shifts.",
       "text": "X is monitored as a live chatter surface. Claims from this stream need confirmation before becoming front-page news.",
       "url": "https://x.com/search?q=AI+agents+enterprise+governance+banking&src=typed_query&f=live",
-      "published": "2026-12-27",
+      "published": "2026-12-28",
       "score": 1
     },
     {
@@ -239,7 +239,7 @@ window.GAGANAI_RADAR = {
       "signal": "Useful for demos, founder claims, sudden objections, and sentiment shifts.",
       "text": "X is monitored as a live chatter surface. Claims from this stream need confirmation before becoming front-page news.",
       "url": "https://x.com/search?q=agentic+AI+deployment+failure+security&src=typed_query&f=live",
-      "published": "2026-12-27",
+      "published": "2026-12-28",
       "score": 1
     },
     {
@@ -250,7 +250,7 @@ window.GAGANAI_RADAR = {
       "signal": "Useful for demos, founder claims, sudden objections, and sentiment shifts.",
       "text": "X is monitored as a live chatter surface. Claims from this stream need confirmation before becoming front-page news.",
       "url": "https://x.com/search?q=GCC+AI+UAE+Saudi+agents+banking&src=typed_query&f=live",
-      "published": "2026-12-27",
+      "published": "2026-12-28",
       "score": 1
     },
     {
@@ -370,7 +370,7 @@ window.GAGANAI_RADAR = {
   "deskSummary": [
     {
       "desk": "Agentic Systems",
-      "count": 5
+      "count": 4
     },
     {
       "desk": "Workforce Faultline",
@@ -382,6 +382,10 @@ window.GAGANAI_RADAR = {
     },
     {
       "desk": "Compute & Infrastructure",
+      "count": 1
+    },
+    {
+      "desk": "Enterprise Strategy",
       "count": 1
     },
     {
@@ -400,8 +404,8 @@ window.GAGANAI_RADAR = {
       "signals": [
         {
           "id": "signal-001",
-          "date": "Mon, 21 Dec 2026 06:17:27 GMT",
-          "title": "Former Biden Official Says Loophole Lets Big Cloud Giants Rent AI to China - Microsoft (NASDAQ:MSFT)",
+          "date": "Sun, 27 Dec 2026 08:32:25 GMT",
+          "title": "Nvidia Vera Rubin Ships With 10x Lower AI Inference Cost Claim as Cloud Providers Build Custom Chips",
           "region": "Global",
           "category": "Compute & Chips",
           "tags": [
@@ -411,9 +415,9 @@ window.GAGANAI_RADAR = {
           ],
           "theme": "governed-autonomy",
           "score": 88,
-          "source": "benzinga.com",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOa0hQYjFtbUs5cTJ2RWRSMng2M1YzbmY0VjIwWGtmMDk4SmRoUXdLeWNIUTZWVk92SnFjNjJTcjRVbUdpeGZLX1FjQUpfdjVQYVNvTllsX2h6Wk12N0p3dDNVWnlPbWxhdUxQY3E0UjRVbWVDR1ltTnVfX1l5bEZDVlpwYUNqMVBteVRzQUMxQUZGX2RDdVh5Q2IyM3RDTXZoQjhYYURKX1B0Y0ZGZDgxVl9sWXQyQzR5QjNSOTV1NUxyWmJ4VGxIc1JB?oc=5",
-          "whatChanged": "Former Biden Official Says Loophole Lets Big Cloud Giants Rent AI to China - Microsoft (NASDAQ:MSFT) Benzinga",
+          "source": "windowsforum.com",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNbkZ4RUJNZXo0dGFZczVXUU9ZZjB5eUZHR0t4Vkt0alh4LVhpbk9ScTY2SFh6RW1UM21vUG1jc25pSkdBZjBUa1ZXaTVJVFhnSWFvNTdRcVQ5cXRTbE1PRC1LVmM0eFdLQ3hnYjNzQldYMkg5N0g5R19iWFBLV0xZYWFqSVhobTlRS0F6em5KMkFrOXpXM3AtNTFta1ptZ2xQQ0d6cU82SE5YU0FWZWNoNFBneGVsR3QyLXJGbERlZXJkaWo3dHh4SkJ1UTkwWGVxX1dIS1o0RU5uM1Ix?oc=5",
+          "whatChanged": "Nvidia Vera Rubin Ships With 10x Lower AI Inference Cost Claim as Cloud Providers Build Custom Chips Windows Forum",
           "whyItMatters": "Infrastructure choices are becoming strategy choices: they decide which regulated AI workloads can actually run.",
           "readThrough": "Review which AI workloads are blocked by residency, latency, procurement, or third-party-risk constraints.",
           "freshness": "fresh",
@@ -427,6 +431,32 @@ window.GAGANAI_RADAR = {
         },
         {
           "id": "signal-002",
+          "date": "Fri, 25 Dec 2026 08:00:00 GMT",
+          "title": "Top 20+ Predictions from Experts on AI Job Loss",
+          "region": "Global",
+          "category": "Enterprise Memory",
+          "tags": [
+            "Global",
+            "Enterprise Platforms"
+          ],
+          "theme": "workflow-economics",
+          "score": 84,
+          "source": "aimultiple.com",
+          "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1LckFPekg2eWZXd2JuN19Bam5tNWV2WmtqOWVTbDJFT0lMNF9MSVpQUjZzZkkwaEJrZ0lmaHhYZ3FZRFVUcTJuVWx3?oc=5",
+          "whatChanged": "Top 20+ Predictions from Experts on AI Job Loss AIMultiple",
+          "whyItMatters": "The labor signal is shifting from headline layoffs to which functions are being redesigned and which control-heavy roles are being funded.",
+          "readThrough": "Track which roles are disappearing, which AI control or deployment roles are opening, and whether your workforce plan matches that shift.",
+          "freshness": "fresh",
+          "source_type": "company",
+          "sourceGrade": "B",
+          "newsQuality": 64,
+          "desk": "Workforce Faultline",
+          "evidenceStrength": "Medium",
+          "gccRelevance": "Context",
+          "actionability": "Immediate"
+        },
+        {
+          "id": "signal-003",
           "date": "Wed, 23 Dec 2026 02:05:00 GMT",
           "title": "OpenAI makes safety cases mandatory for all frontier AI research projects",
           "region": "Global",
@@ -452,7 +482,7 @@ window.GAGANAI_RADAR = {
           "actionability": "Watchlist"
         },
         {
-          "id": "signal-004",
+          "id": "signal-005",
           "date": "Tue, 22 Dec 2026 08:15:00 GMT",
           "title": "Oman-linked $296mln AI data centre project breaks ground in Vietnam",
           "region": "GCC",
@@ -477,33 +507,6 @@ window.GAGANAI_RADAR = {
           "evidenceStrength": "High",
           "gccRelevance": "Direct",
           "actionability": "Immediate"
-        },
-        {
-          "id": "signal-003",
-          "date": "Thu, 24 Dec 2026 12:21:50 GMT",
-          "title": "OpenAI resumes use of AI model where agents planned wedding and created 'daughter'",
-          "region": "GCC",
-          "category": "Agent Execution",
-          "tags": [
-            "GCC",
-            "Agents",
-            "Enterprise Platforms"
-          ],
-          "theme": "gcc-state-capacity",
-          "score": 78,
-          "source": "thenationalnews.com",
-          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOQjVNb2NGM25MZFIzam85MFEyZXFJTnoxUkR2TkhLX3lhelFsa2hnNmc5UWVTbnlpRzFoa2F2LWJTT2RoY3NIV2p3M1VoNzdORjV1TFkxVlVJTUVHYzZIMWcyRENkVGlGc1ExS2JVdlJlZjJHbUszRU04MFZYZnh5bHhTZHFlRTFtTjk2QmczZHVoTUNIeEFEUEZWR0xyQXFEaWpTdlh1U3N2bjQ2ZU1tWGtvSnRncWVnU0c1M1NOZnJocjlTVGVkeGFJSXF1a3VnS3FfbjhWOUk2QQ?oc=5",
-          "whatChanged": "OpenAI resumes use of AI model where agents planned wedding and created 'daughter' The National",
-          "whyItMatters": "The model layer is only one part of the story; advantage is moving toward context, control, evaluation, and distribution.",
-          "readThrough": "Test the signal against your own workflows: does it change cost, control, speed, or decision quality?",
-          "freshness": "fresh",
-          "source_type": "company",
-          "sourceGrade": "B",
-          "newsQuality": 89,
-          "desk": "Agentic Systems",
-          "evidenceStrength": "High",
-          "gccRelevance": "Direct",
-          "actionability": "Immediate"
         }
       ]
     },
@@ -513,8 +516,8 @@ window.GAGANAI_RADAR = {
       "signals": [
         {
           "id": "signal-001",
-          "date": "Mon, 21 Dec 2026 06:17:27 GMT",
-          "title": "Former Biden Official Says Loophole Lets Big Cloud Giants Rent AI to China - Microsoft (NASDAQ:MSFT)",
+          "date": "Sun, 27 Dec 2026 08:32:25 GMT",
+          "title": "Nvidia Vera Rubin Ships With 10x Lower AI Inference Cost Claim as Cloud Providers Build Custom Chips",
           "region": "Global",
           "category": "Compute & Chips",
           "tags": [
@@ -524,9 +527,9 @@ window.GAGANAI_RADAR = {
           ],
           "theme": "governed-autonomy",
           "score": 88,
-          "source": "benzinga.com",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOa0hQYjFtbUs5cTJ2RWRSMng2M1YzbmY0VjIwWGtmMDk4SmRoUXdLeWNIUTZWVk92SnFjNjJTcjRVbUdpeGZLX1FjQUpfdjVQYVNvTllsX2h6Wk12N0p3dDNVWnlPbWxhdUxQY3E0UjRVbWVDR1ltTnVfX1l5bEZDVlpwYUNqMVBteVRzQUMxQUZGX2RDdVh5Q2IyM3RDTXZoQjhYYURKX1B0Y0ZGZDgxVl9sWXQyQzR5QjNSOTV1NUxyWmJ4VGxIc1JB?oc=5",
-          "whatChanged": "Former Biden Official Says Loophole Lets Big Cloud Giants Rent AI to China - Microsoft (NASDAQ:MSFT) Benzinga",
+          "source": "windowsforum.com",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNbkZ4RUJNZXo0dGFZczVXUU9ZZjB5eUZHR0t4Vkt0alh4LVhpbk9ScTY2SFh6RW1UM21vUG1jc25pSkdBZjBUa1ZXaTVJVFhnSWFvNTdRcVQ5cXRTbE1PRC1LVmM0eFdLQ3hnYjNzQldYMkg5N0g5R19iWFBLV0xZYWFqSVhobTlRS0F6em5KMkFrOXpXM3AtNTFta1ptZ2xQQ0d6cU82SE5YU0FWZWNoNFBneGVsR3QyLXJGbERlZXJkaWo3dHh4SkJ1UTkwWGVxX1dIS1o0RU5uM1Ix?oc=5",
+          "whatChanged": "Nvidia Vera Rubin Ships With 10x Lower AI Inference Cost Claim as Cloud Providers Build Custom Chips Windows Forum",
           "whyItMatters": "Infrastructure choices are becoming strategy choices: they decide which regulated AI workloads can actually run.",
           "readThrough": "Review which AI workloads are blocked by residency, latency, procurement, or third-party-risk constraints.",
           "freshness": "fresh",
@@ -593,7 +596,34 @@ window.GAGANAI_RADAR = {
           "actionability": "Near-term"
         },
         {
-          "id": "signal-004",
+          "id": "signal-012",
+          "date": "Wed, 22 Jul 2026 08:00:00 GMT",
+          "title": "Synthesia’s AI training platform is moving beyond videos into live coaching",
+          "region": "Global",
+          "category": "Enterprise Memory",
+          "tags": [
+            "Global",
+            "Consulting",
+            "Enterprise Platforms"
+          ],
+          "theme": "workflow-economics",
+          "score": 82,
+          "source": "techcrunch.com",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOd1A0bFYxenc3QmNyQUpaYWU0YXdRMDRpbERmWThqN1U0Q2libHd5ZU1nUDhOX01kWWFpS0VTRndudmRnRUk3T3lya1g2YTZxXzhEVlhtby1jUUtvaUFUMUVwMmhpS2huZWp1NmxQdUI4THZFby1EWDRoUi1NOUU2R3RWdzRPNTY0UVFTWmIweW1hX2JQR0tfRlYxalNDUXhYUU15bHVfYnQxcGJ0YlE?oc=5",
+          "whatChanged": "Synthesia’s AI training platform is moving beyond videos into live coaching TechCrunch",
+          "whyItMatters": "Consulting signals matter when they show how large enterprises are packaging AI into operating-model change, controls, and sector-specific transformation programs.",
+          "readThrough": "Separate generic AI messaging from repeatable delivery patterns that regulated institutions could actually adopt this year.",
+          "freshness": "carry-forward",
+          "source_type": "company",
+          "sourceGrade": "B",
+          "newsQuality": 89,
+          "desk": "Enterprise Strategy",
+          "evidenceStrength": "High",
+          "gccRelevance": "Context",
+          "actionability": "Watchlist"
+        },
+        {
+          "id": "signal-005",
           "date": "Tue, 22 Dec 2026 08:15:00 GMT",
           "title": "Oman-linked $296mln AI data centre project breaks ground in Vietnam",
           "region": "GCC",
@@ -620,7 +650,7 @@ window.GAGANAI_RADAR = {
           "actionability": "Immediate"
         },
         {
-          "id": "signal-003",
+          "id": "signal-004",
           "date": "Thu, 24 Dec 2026 12:21:50 GMT",
           "title": "OpenAI resumes use of AI model where agents planned wedding and created 'daughter'",
           "region": "GCC",
@@ -644,33 +674,6 @@ window.GAGANAI_RADAR = {
           "desk": "Agentic Systems",
           "evidenceStrength": "High",
           "gccRelevance": "Direct",
-          "actionability": "Immediate"
-        },
-        {
-          "id": "signal-005",
-          "date": "Wed, 23 Dec 2026 18:51:10 GMT",
-          "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
-          "region": "Global",
-          "category": "Agent Execution",
-          "tags": [
-            "Global",
-            "Agents",
-            "Enterprise Platforms"
-          ],
-          "theme": "workflow-economics",
-          "score": 74,
-          "source": "techcrunch.com",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNbDl5TmdOSFNHSFN5QVVOaVk2Zlk5c2tOMk9pZ1NUSXd0cEg2RmxObm1xUm1QWmI1eUdnWnFzdUZZemJDNE5Ib1duSXFlZzBfTHJ2T0xkblZhYm9xb3A0Y1VYZU5rUko5M1NvbHVFUjBCRWxzZk9CU1ltU0FleVJLRlFONm4zZ05GSC1jaTQ0YTh3SFd0NGpBY0E1SnJ1VktTRllN?oc=5",
-          "whatChanged": "Inside Anthropic, AI agents run the show and humans try to catch up TechCrunch",
-          "whyItMatters": "The model layer is only one part of the story; advantage is moving toward context, control, evaluation, and distribution.",
-          "readThrough": "Test the signal against your own workflows: does it change cost, control, speed, or decision quality?",
-          "freshness": "fresh",
-          "source_type": "company",
-          "sourceGrade": "B",
-          "newsQuality": 90,
-          "desk": "Agentic Systems",
-          "evidenceStrength": "High",
-          "gccRelevance": "Context",
           "actionability": "Immediate"
         }
       ]
@@ -791,8 +794,8 @@ window.GAGANAI_RADAR = {
   "signals": [
     {
       "id": "signal-001",
-      "date": "Mon, 21 Dec 2026 06:17:27 GMT",
-      "title": "Former Biden Official Says Loophole Lets Big Cloud Giants Rent AI to China - Microsoft (NASDAQ:MSFT)",
+      "date": "Sun, 27 Dec 2026 08:32:25 GMT",
+      "title": "Nvidia Vera Rubin Ships With 10x Lower AI Inference Cost Claim as Cloud Providers Build Custom Chips",
       "region": "Global",
       "category": "Compute & Chips",
       "tags": [
@@ -802,9 +805,9 @@ window.GAGANAI_RADAR = {
       ],
       "theme": "governed-autonomy",
       "score": 88,
-      "source": "benzinga.com",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOa0hQYjFtbUs5cTJ2RWRSMng2M1YzbmY0VjIwWGtmMDk4SmRoUXdLeWNIUTZWVk92SnFjNjJTcjRVbUdpeGZLX1FjQUpfdjVQYVNvTllsX2h6Wk12N0p3dDNVWnlPbWxhdUxQY3E0UjRVbWVDR1ltTnVfX1l5bEZDVlpwYUNqMVBteVRzQUMxQUZGX2RDdVh5Q2IyM3RDTXZoQjhYYURKX1B0Y0ZGZDgxVl9sWXQyQzR5QjNSOTV1NUxyWmJ4VGxIc1JB?oc=5",
-      "whatChanged": "Former Biden Official Says Loophole Lets Big Cloud Giants Rent AI to China - Microsoft (NASDAQ:MSFT) Benzinga",
+      "source": "windowsforum.com",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNbkZ4RUJNZXo0dGFZczVXUU9ZZjB5eUZHR0t4Vkt0alh4LVhpbk9ScTY2SFh6RW1UM21vUG1jc25pSkdBZjBUa1ZXaTVJVFhnSWFvNTdRcVQ5cXRTbE1PRC1LVmM0eFdLQ3hnYjNzQldYMkg5N0g5R19iWFBLV0xZYWFqSVhobTlRS0F6em5KMkFrOXpXM3AtNTFta1ptZ2xQQ0d6cU82SE5YU0FWZWNoNFBneGVsR3QyLXJGbERlZXJkaWo3dHh4SkJ1UTkwWGVxX1dIS1o0RU5uM1Ix?oc=5",
+      "whatChanged": "Nvidia Vera Rubin Ships With 10x Lower AI Inference Cost Claim as Cloud Providers Build Custom Chips Windows Forum",
       "whyItMatters": "Infrastructure choices are becoming strategy choices: they decide which regulated AI workloads can actually run.",
       "readThrough": "Review which AI workloads are blocked by residency, latency, procurement, or third-party-risk constraints.",
       "freshness": "fresh",
@@ -818,6 +821,32 @@ window.GAGANAI_RADAR = {
     },
     {
       "id": "signal-002",
+      "date": "Fri, 25 Dec 2026 08:00:00 GMT",
+      "title": "Top 20+ Predictions from Experts on AI Job Loss",
+      "region": "Global",
+      "category": "Enterprise Memory",
+      "tags": [
+        "Global",
+        "Enterprise Platforms"
+      ],
+      "theme": "workflow-economics",
+      "score": 84,
+      "source": "aimultiple.com",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1LckFPekg2eWZXd2JuN19Bam5tNWV2WmtqOWVTbDJFT0lMNF9MSVpQUjZzZkkwaEJrZ0lmaHhYZ3FZRFVUcTJuVWx3?oc=5",
+      "whatChanged": "Top 20+ Predictions from Experts on AI Job Loss AIMultiple",
+      "whyItMatters": "The labor signal is shifting from headline layoffs to which functions are being redesigned and which control-heavy roles are being funded.",
+      "readThrough": "Track which roles are disappearing, which AI control or deployment roles are opening, and whether your workforce plan matches that shift.",
+      "freshness": "fresh",
+      "source_type": "company",
+      "sourceGrade": "B",
+      "newsQuality": 64,
+      "desk": "Workforce Faultline",
+      "evidenceStrength": "Medium",
+      "gccRelevance": "Context",
+      "actionability": "Immediate"
+    },
+    {
+      "id": "signal-003",
       "date": "Wed, 23 Dec 2026 02:05:00 GMT",
       "title": "OpenAI makes safety cases mandatory for all frontier AI research projects",
       "region": "Global",
@@ -843,7 +872,7 @@ window.GAGANAI_RADAR = {
       "actionability": "Watchlist"
     },
     {
-      "id": "signal-003",
+      "id": "signal-004",
       "date": "Thu, 24 Dec 2026 12:21:50 GMT",
       "title": "OpenAI resumes use of AI model where agents planned wedding and created 'daughter'",
       "region": "GCC",
@@ -870,7 +899,7 @@ window.GAGANAI_RADAR = {
       "actionability": "Immediate"
     },
     {
-      "id": "signal-004",
+      "id": "signal-005",
       "date": "Tue, 22 Dec 2026 08:15:00 GMT",
       "title": "Oman-linked $296mln AI data centre project breaks ground in Vietnam",
       "region": "GCC",
@@ -897,7 +926,7 @@ window.GAGANAI_RADAR = {
       "actionability": "Immediate"
     },
     {
-      "id": "signal-005",
+      "id": "signal-006",
       "date": "Wed, 23 Dec 2026 18:51:10 GMT",
       "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
       "region": "Global",
@@ -924,7 +953,7 @@ window.GAGANAI_RADAR = {
       "actionability": "Immediate"
     },
     {
-      "id": "signal-006",
+      "id": "signal-007",
       "date": "Mon, 21 Dec 2026 13:48:26 GMT",
       "title": "Voyager",
       "region": "Global",
@@ -947,33 +976,6 @@ window.GAGANAI_RADAR = {
       "newsQuality": 90,
       "desk": "Agentic Systems",
       "evidenceStrength": "High",
-      "gccRelevance": "Context",
-      "actionability": "Immediate"
-    },
-    {
-      "id": "signal-007",
-      "date": "Mon, 21 Dec 2026 08:00:00 GMT",
-      "title": "AI Models Discontinued in 2026: The Running List",
-      "region": "Global",
-      "category": "Model Intelligence",
-      "tags": [
-        "Global",
-        "Models",
-        "Enterprise Platforms"
-      ],
-      "theme": "control-plane",
-      "score": 72,
-      "source": "felloai.com",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE15Vnp4eEprZHlRejltZUFIRUxQNk4yQVRqVjNmWVUwbjgyZDREVmJnTHROVklZdDU2bFpJZUtGTW1IcHlVZXZieEctWEluWDNvT2R3d1V3?oc=5",
-      "whatChanged": "AI Models Discontinued in 2026: The Running List Fello AI",
-      "whyItMatters": "Model velocity matters most when it changes cost, capability, deployment architecture, or vendor leverage.",
-      "readThrough": "Evaluate whether the update changes a real workflow, not only benchmark posture.",
-      "freshness": "fresh",
-      "source_type": "company",
-      "sourceGrade": "B",
-      "newsQuality": 86,
-      "desk": "Agentic Systems",
-      "evidenceStrength": "Medium",
       "gccRelevance": "Context",
       "actionability": "Immediate"
     },
@@ -1085,29 +1087,30 @@ window.GAGANAI_RADAR = {
     },
     {
       "id": "signal-012",
-      "date": "Fri, 24 Jul 2026 07:00:00 GMT",
-      "title": "Top 20+ Predictions from Experts on AI Job Loss",
+      "date": "Wed, 22 Jul 2026 08:00:00 GMT",
+      "title": "Synthesia’s AI training platform is moving beyond videos into live coaching",
       "region": "Global",
       "category": "Enterprise Memory",
       "tags": [
         "Global",
+        "Consulting",
         "Enterprise Platforms"
       ],
       "theme": "workflow-economics",
-      "score": 84,
-      "source": "aimultiple.com",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1LckFPekg2eWZXd2JuN19Bam5tNWV2WmtqOWVTbDJFT0lMNF9MSVpQUjZzZkkwaEJrZ0lmaHhYZ3FZRFVUcTJuVWx3?oc=5",
-      "whatChanged": "Top 20+ Predictions from Experts on AI Job Loss AIMultiple",
-      "whyItMatters": "The labor signal is shifting from headline layoffs to which functions are being redesigned and which control-heavy roles are being funded.",
-      "readThrough": "Track which roles are disappearing, which AI control or deployment roles are opening, and whether your workforce plan matches that shift.",
+      "score": 82,
+      "source": "techcrunch.com",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOd1A0bFYxenc3QmNyQUpaYWU0YXdRMDRpbERmWThqN1U0Q2libHd5ZU1nUDhOX01kWWFpS0VTRndudmRnRUk3T3lya1g2YTZxXzhEVlhtby1jUUtvaUFUMUVwMmhpS2huZWp1NmxQdUI4THZFby1EWDRoUi1NOUU2R3RWdzRPNTY0UVFTWmIweW1hX2JQR0tfRlYxalNDUXhYUU15bHVfYnQxcGJ0YlE?oc=5",
+      "whatChanged": "Synthesia’s AI training platform is moving beyond videos into live coaching TechCrunch",
+      "whyItMatters": "Consulting signals matter when they show how large enterprises are packaging AI into operating-model change, controls, and sector-specific transformation programs.",
+      "readThrough": "Separate generic AI messaging from repeatable delivery patterns that regulated institutions could actually adopt this year.",
       "freshness": "carry-forward",
       "source_type": "company",
       "sourceGrade": "B",
-      "newsQuality": 64,
-      "desk": "Workforce Faultline",
-      "evidenceStrength": "Medium",
+      "newsQuality": 89,
+      "desk": "Enterprise Strategy",
+      "evidenceStrength": "High",
       "gccRelevance": "Context",
-      "actionability": "Near-term"
+      "actionability": "Watchlist"
     }
   ]
 };

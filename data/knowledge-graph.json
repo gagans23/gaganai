@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-27",
+  "generated": "2026-12-28",
   "stats": {
-    "articles": 471,
+    "articles": 472,
     "entities": 49,
     "edges": 100
   },
@@ -24,7 +24,7 @@
     {
       "id": 2,
       "label": "Silicon & Networks",
-      "count": 8
+      "count": 9
     },
     {
       "id": 1,
@@ -43,7 +43,7 @@
     },
     {
       "id": "governed-autonomy",
-      "count": 45
+      "count": 46
     },
     {
       "id": "banking-execution",
@@ -183,6 +183,20 @@
       "lastSeen": "September 11, 2026"
     },
     {
+      "id": "Nvidia",
+      "type": "chip",
+      "count": 18,
+      "score": 1442,
+      "layer": 5,
+      "themes": [
+        "workflow-economics",
+        "governed-autonomy",
+        "gcc-state-capacity"
+      ],
+      "firstSeen": "August 08, 2026",
+      "lastSeen": "September 30, 2026"
+    },
+    {
       "id": "Gemini",
       "type": "model",
       "count": 18,
@@ -194,20 +208,6 @@
       ],
       "firstSeen": "August 10, 2026",
       "lastSeen": "September 22, 2026"
-    },
-    {
-      "id": "Nvidia",
-      "type": "chip",
-      "count": 17,
-      "score": 1354,
-      "layer": 5,
-      "themes": [
-        "workflow-economics",
-        "governed-autonomy",
-        "gcc-state-capacity"
-      ],
-      "firstSeen": "August 08, 2026",
-      "lastSeen": "September 30, 2026"
     },
     {
       "id": "Amazon",

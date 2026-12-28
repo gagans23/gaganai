@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-27",
+  "generated": "2026-12-28",
   "windowDays": 14,
-  "ledgerRecords": 471,
+  "ledgerRecords": 472,
   "method": "Trajectory compares the last 14 days against the 14 before it. A cluster is called close only when several independent actors repeat the same structural move. Counts are shown so a thin read stays visibly thin.",
   "trajectory": [
     {
@@ -20,9 +20,9 @@
       "id": "governed-autonomy",
       "title": "The product is governed autonomy — capability and its leash shipped together.",
       "trend": "steady",
-      "detail": "28 in the last 14 days vs 35 before.",
-      "recent": 28,
-      "prior": 35,
+      "detail": "25 in the last 14 days vs 36 before.",
+      "recent": 25,
+      "prior": 36,
       "distinctActors": 13,
       "distinctRegions": 2,
       "signalCount": 4,
@@ -32,9 +32,9 @@
       "id": "gulf-industrialising",
       "title": "The Gulf is industrialising AI — ambition hardening into capacity.",
       "trend": "cooling",
-      "detail": "7 in the last 14 days vs 21 before.",
+      "detail": "7 in the last 14 days vs 18 before.",
       "recent": 7,
-      "prior": 21,
+      "prior": 18,
       "distinctActors": 6,
       "distinctRegions": 1,
       "signalCount": 6,
@@ -44,9 +44,9 @@
       "id": "labor-structural",
       "title": "The labor story turned structural — from 'does AI help' to 'which functions go away.'",
       "trend": "steady",
-      "detail": "16 in the last 14 days vs 17 before.",
-      "recent": 16,
-      "prior": 17,
+      "detail": "14 in the last 14 days vs 19 before.",
+      "recent": 14,
+      "prior": 19,
       "distinctActors": 7,
       "distinctRegions": 1,
       "signalCount": 2,
@@ -57,8 +57,8 @@
     {
       "id": "compute-buildout",
       "label": "Compute capacity being committed ahead of demand",
-      "count": 67,
-      "recent": 6,
+      "count": 68,
+      "recent": 7,
       "distinctActors": 17,
       "distinctRegions": 2,
       "dominantTest": "Corroboration",
@@ -66,6 +66,11 @@
       "gap": "Enough independent actors to bind into a direction — needs an editorial read.",
       "whatFollows": "Independent actors are repeating the move. This is the signal hardening from anecdote into pattern.",
       "examples": [
+        {
+          "title": "Nvidia Vera Rubin Ships With 10x Lower AI Inference Cost Claim as Cloud Providers Build Custom Chips",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNbkZ4RUJNZXo0dGFZczVXUU9ZZjB5eUZHR0t4Vkt0alh4LVhpbk9ScTY2SFh6RW1UM21vUG1jc25pSkdBZjBUa1ZXaTVJVFhnSWFvNTdRcVQ5cXRTbE1PRC1LVmM0eFdLQ3hnYjNzQldYMkg5N0g5R19iWFBLV0xZYWFqSVhobTlRS0F6em5KMkFrOXpXM3AtNTFta1ptZ2xQQ0d6cU82SE5YU0FWZWNoNFBneGVsR3QyLXJGbERlZXJkaWo3dHh4SkJ1UTkwWGVxX1dIS1o0RU5uM1Ix?oc=5",
+          "date": "December 28, 2026"
+        },
         {
           "title": "Oman-linked $296mln AI data centre project breaks ground in Vietnam",
           "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPa1pWazJDZ3lDcGM2N2VZM0k4ZWNpcDJPaGV0MTN1NDNUamJJd1ZfVldyUFBtMG9UR1VHR18zN001b19vRUpudGg5bzdPaWxTWGVIX05LRmctZGNBTmszVnZlUGx0OThFWDNUcy04N2lidGlnMHdWVHFRbW43N3ZDMXV6TndmT1VhcWJYa2xOZE5oSmRybks1ZWFmM1JVWHdsX3BYZnRtaGNkNE0tOHJENVA2R1lBaG5adFQ1OW1MLXNmQ05DczJKZlRLNnAzVzA?oc=5",
@@ -80,11 +85,6 @@
           "title": "Do Microsoft, Amazon, Google Rent AI Chips to China?",
           "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNOXFiX1BEZEIwR05rbEF5dnllV0w3U0ZybmtrQ1E4Q1dZc1dnVVppUUdoSXo0ZjVRbHlUemZRQV9kWF9GMkJ2cW5FeWhCazdQOWs0ZFZYWFhHcVJlLWVyS3dibEg2UG9mWUNwTWt0YUd4ZUlxUEhkVUt1dVJEeGpaYUtYMU1pNFpvTDN4VXBXOEZXcmsyTVNNRWp6Z3JVOHlpUGxPczNiMjdiMG04akczaUVHbHptcldmVUhsdGZLbnBqRC11QVI4V0ZPVUQ?oc=5",
           "date": "December 21, 2026"
-        },
-        {
-          "title": "Former Biden Official Says Loophole Lets Big Cloud Giants Rent AI to China - Microsoft (NASDAQ:MSFT)",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOa0hQYjFtbUs5cTJ2RWRSMng2M1YzbmY0VjIwWGtmMDk4SmRoUXdLeWNIUTZWVk92SnFjNjJTcjRVbUdpeGZLX1FjQUpfdjVQYVNvTllsX2h6Wk12N0p3dDNVWnlPbWxhdUxQY3E0UjRVbWVDR1ltTnVfX1l5bEZDVlpwYUNqMVBteVRzQUMxQUZGX2RDdVh5Q2IyM3RDTXZoQjhYYURKX1B0Y0ZGZDgxVl9sWXQyQzR5QjNSOTV1NUxyWmJ4VGxIc1JB?oc=5",
-          "date": "December 21, 2026"
         }
       ]
     },
@@ -92,7 +92,7 @@
       "id": "enterprise-adoption",
       "label": "Agents moving into core enterprise workflow",
       "count": 38,
-      "recent": 2,
+      "recent": 1,
       "distinctActors": 17,
       "distinctRegions": 2,
       "dominantTest": "Criterion-shift",
@@ -126,7 +126,7 @@
       "id": "agent-capital",
       "label": "Capital forming around agent infrastructure",
       "count": 30,
-      "recent": 5,
+      "recent": 4,
       "distinctActors": 10,
       "distinctRegions": 2,
       "dominantTest": "Money",
@@ -286,17 +286,17 @@
   "heat": [
     {
       "theme": "workflow-economics",
-      "recent": 16,
-      "prior": 17,
+      "recent": 14,
+      "prior": 19,
       "trend": "steady",
-      "detail": "16 in the last 14 days vs 17 before."
+      "detail": "14 in the last 14 days vs 19 before."
     },
     {
       "theme": "gcc-state-capacity",
       "recent": 7,
-      "prior": 17,
+      "prior": 15,
       "trend": "cooling",
-      "detail": "7 in the last 14 days vs 17 before."
+      "detail": "7 in the last 14 days vs 15 before."
     },
     {
       "theme": "governed-autonomy",
@@ -314,32 +314,24 @@
     },
     {
       "theme": "control-plane",
-      "recent": 1,
-      "prior": 1,
-      "trend": "steady",
-      "detail": "1 in the last 14 days vs 1 before."
+      "recent": 0,
+      "prior": 2,
+      "trend": "cooling",
+      "detail": "0 in the last 14 days vs 2 before."
     }
   ],
   "movers": [
     {
       "entity": "Agents",
-      "count": 21
+      "count": 19
     },
     {
       "entity": "OpenAI",
-      "count": 7
+      "count": 6
     },
     {
       "entity": "Google",
-      "count": 4
-    },
-    {
-      "entity": "Anthropic",
       "count": 3
-    },
-    {
-      "entity": "Gemini",
-      "count": 2
     },
     {
       "entity": "Amazon",
@@ -351,6 +343,14 @@
     },
     {
       "entity": "China",
+      "count": 2
+    },
+    {
+      "entity": "United States",
+      "count": 2
+    },
+    {
+      "entity": "Anthropic",
       "count": 2
     }
   ]
