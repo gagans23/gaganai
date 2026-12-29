@@ -1,17 +1,17 @@
 {
-  "generated": "2026-12-28",
+  "generated": "2026-12-29",
   "month": "2026-06",
   "window": {
     "from": "June 15, 2026",
-    "to": "December 28, 2026"
+    "to": "December 29, 2026"
   },
   "stats": {
-    "stimuli": 472,
-    "signal": 415,
+    "stimuli": 476,
+    "signal": 419,
     "mapped": 19,
     "noise": 57,
     "attractors": 4,
-    "unresolved": 396
+    "unresolved": 400
   },
   "attractors": [
     {
@@ -2343,6 +2343,42 @@
       ]
     },
     {
+      "title": "Globant Selected by First Abu Dhabi Bank to Drive Its AI-Native Banking Reinvention with FAB First",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOVmYwUVRXeGxpTnE4amJ6SzhMNUluak5KRENnME42R3Q1RzgwLVJEMG1TUE0tZ1BBMWkzZ2Y4MzRMQllPNkFTbzBieDYtZ0JxV2hQYzFLTXpDYTlDbnVXcUF6ZXNCb215RVhkUGZ4bmc0WDhkeXNMOHRreF9oUGhrRnYtUjlhcjZudWFKMFVzMUxhOXZ6RFp5YXBuWnpEQU1QQ3R5YW5PdWNLM1U0UzVMMGNhWEZ1N1JRTFdBRmlvZXNXZFRLT1VN?oc=5",
+      "layer": 5,
+      "date": "December 29, 2026",
+      "tests": [
+        "Criterion-shift"
+      ]
+    },
+    {
+      "title": "Merchants Welcome AI Agents but Want Control Over the Customer Relationship",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPeHhUQW5hMXBxRDhnYVlLdU5SQjdPUkh5akx6ZVp3QzZNczJqUVozSjJoVGdCTlhtRUctU3Rad1ZmVGVjR0dkR3hMLU5Fbjhma3dFb01hemh0cDhILXkzcU81NEJkd1ROTkJkamJKMUZ0U09UQ1hSRGtiM2ZQWk52a0JEekpIT1d1SmpqTTNzRW9QdS1yYllVWjBLQzgtNU9qVHU5S3BZRzU3TENzanZ1b2pJYVNLbjBnMkxDTGJYbDhBZ3c?oc=5",
+      "layer": 5,
+      "date": "December 29, 2026",
+      "tests": [
+        "Criterion-shift"
+      ]
+    },
+    {
+      "title": "OpenAI resumes use of experimental model that organized AI agent wedding",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPclhBX244RXZDMXFrSWltVGhudnVKWFBFOWlYbl9wb3VvdHNYWU9OZU9TZmlRb2lrOXIzSXU2MDFSTUVuQzFYN2RZV0hVSW83YURJdXNOdGtVeEo1ZHVkNGUxc2h5bmhfMjFNM0ZHY21pVm10c1VVUUhJd0F6dl9JQl90Vy13ZHRCSVlrODIyZkM1QU5TNUh6cVRjNTk0eGZMd2RGQmtKR3c5U1BvV1E?oc=5",
+      "layer": 5,
+      "date": "December 29, 2026",
+      "tests": [
+        "Criterion-shift"
+      ]
+    },
+    {
+      "title": "UK's FCA Warns Against Sharing Banking Details With AI Agents",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPMl85VGxZNHIxS1JudVlPOGtOTThYdXl6VEdscEZSTEFqSUk4ZndoekFhVzhTUnhDXy14T1JBUnBLT3o1d1d1bGplV3QyZU9wZVdnWndyQ2dSNTd2Q2RXWmwtZGhjRVp1djVKWmVPaS1IMEdNOGx2QU1FYU5zUWlWbkNUVTFyRlVXbVN2cTBlQnl2LTJSYk5vNw?oc=5",
+      "layer": 5,
+      "date": "December 29, 2026",
+      "tests": [
+        "Criterion-shift"
+      ]
+    },
+    {
       "title": "An AI-Powered Flash Crash Is Coming. The Market Isn’t Ready.",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNczF3THF1TU0wTHZoTXNHVkFkajhnZEg1bWgwOUt3d3dzVWVBeXQtZXE4QVlWSE91SWlnTkRaWXdyYXhETXhwa0hpdEhwZk9QV0JuZlQyblR2ZGY0bHlfTnBtV0tiRDB0V3hnVk9BRkVFQzBROFl3M240TThGQnUtaF9BNmxlVWdtLUdOSzBoQjNua3I5U3hUaWRFaENpcW9lWWsw?oc=5",
       "layer": 5,
@@ -4359,10 +4395,13 @@
     }
   ],
   "delta": {
-    "asOf": "2026-12-28",
-    "previous": "2026-12-27",
+    "asOf": "2026-12-29",
+    "previous": "2026-12-28",
     "newSignals": [
-      "Nvidia Vera Rubin Ships With 10x Lower AI Inference Cost Claim as Cloud Providers Build Custom Chips"
+      "Globant Selected by First Abu Dhabi Bank to Drive Its AI-Native Banking Reinvention with FAB First",
+      "Merchants Welcome AI Agents but Want Control Over the Customer Relationship",
+      "OpenAI resumes use of experimental model that organized AI agent wedding",
+      "UK's FCA Warns Against Sharing Banking Details With AI Agents"
     ],
     "removedSignals": [],
     "changes": []

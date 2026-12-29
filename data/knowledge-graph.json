@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-28",
+  "generated": "2026-12-29",
   "stats": {
-    "articles": 472,
+    "articles": 476,
     "entities": 49,
     "edges": 100
   },
@@ -9,7 +9,7 @@
     {
       "id": 5,
       "label": "Agents & Applications",
-      "count": 367
+      "count": 371
     },
     {
       "id": 4,
@@ -35,11 +35,11 @@
   "themes": [
     {
       "id": "workflow-economics",
-      "count": 199
+      "count": 200
     },
     {
       "id": "gcc-state-capacity",
-      "count": 143
+      "count": 145
     },
     {
       "id": "governed-autonomy",
@@ -47,7 +47,7 @@
     },
     {
       "id": "banking-execution",
-      "count": 41
+      "count": 42
     },
     {
       "id": "control-plane",
@@ -62,8 +62,8 @@
     {
       "id": "Agents",
       "type": "concept",
-      "count": 292,
-      "score": 22129,
+      "count": 295,
+      "score": 22359,
       "layer": 5,
       "themes": [
         "workflow-economics",
@@ -78,8 +78,8 @@
     {
       "id": "OpenAI",
       "type": "lab",
-      "count": 67,
-      "score": 5163,
+      "count": 68,
+      "score": 5237,
       "layer": 5,
       "themes": [
         "workflow-economics",
@@ -94,13 +94,13 @@
     {
       "id": "UAE",
       "type": "place",
-      "count": 40,
-      "score": 3461,
+      "count": 41,
+      "score": 3551,
       "layer": 5,
       "themes": [
         "gcc-state-capacity",
-        "governed-autonomy",
-        "banking-execution"
+        "banking-execution",
+        "governed-autonomy"
       ],
       "firstSeen": "August 18, 2026",
       "lastSeen": "September 29, 2026"
@@ -240,8 +240,8 @@
     {
       "id": "United Kingdom",
       "type": "place",
-      "count": 10,
-      "score": 796,
+      "count": 11,
+      "score": 874,
       "layer": 5,
       "themes": [
         "gcc-state-capacity",
@@ -334,6 +334,19 @@
       "lastSeen": "October 21, 2026"
     },
     {
+      "id": "First Abu Dhabi Bank",
+      "type": "bank",
+      "count": 4,
+      "score": 356,
+      "layer": 5,
+      "themes": [
+        "banking-execution",
+        "gcc-state-capacity"
+      ],
+      "firstSeen": "August 18, 2026",
+      "lastSeen": "November 03, 2026"
+    },
+    {
       "id": "Humain",
       "type": "gcc",
       "count": 4,
@@ -358,19 +371,6 @@
       ],
       "firstSeen": "June 17, 2026",
       "lastSeen": "September 21, 2026"
-    },
-    {
-      "id": "First Abu Dhabi Bank",
-      "type": "bank",
-      "count": 3,
-      "score": 266,
-      "layer": 5,
-      "themes": [
-        "banking-execution",
-        "gcc-state-capacity"
-      ],
-      "firstSeen": "August 18, 2026",
-      "lastSeen": "November 03, 2026"
     },
     {
       "id": "G42",
@@ -710,7 +710,7 @@
     {
       "source": "Agents",
       "target": "OpenAI",
-      "weight": 47
+      "weight": 48
     },
     {
       "source": "Agents",
@@ -768,6 +768,11 @@
       "weight": 9
     },
     {
+      "source": "Agents",
+      "target": "United Kingdom",
+      "weight": 8
+    },
+    {
       "source": "Anthropic",
       "target": "Google",
       "weight": 8
@@ -776,11 +781,6 @@
       "source": "Google",
       "target": "OpenAI",
       "weight": 8
-    },
-    {
-      "source": "Agents",
-      "target": "United Kingdom",
-      "weight": 7
     },
     {
       "source": "GPT",
@@ -828,6 +828,11 @@
       "weight": 4
     },
     {
+      "source": "First Abu Dhabi Bank",
+      "target": "UAE",
+      "weight": 3
+    },
+    {
       "source": "ADIB",
       "target": "Agents",
       "weight": 3
@@ -856,11 +861,6 @@
       "source": "Governance",
       "target": "United States",
       "weight": 3
-    },
-    {
-      "source": "First Abu Dhabi Bank",
-      "target": "UAE",
-      "weight": 2
     },
     {
       "source": "Anthropic",
