@@ -1,20 +1,20 @@
 {
-  "generated": "2026-12-29",
+  "generated": "2026-12-30",
   "stats": {
-    "articles": 476,
-    "entities": 49,
+    "articles": 479,
+    "entities": 50,
     "edges": 100
   },
   "layers": [
     {
       "id": 5,
       "label": "Agents & Applications",
-      "count": 371
+      "count": 373
     },
     {
       "id": 4,
       "label": "Models & Intelligence",
-      "count": 35
+      "count": 36
     },
     {
       "id": 3,
@@ -39,7 +39,7 @@
     },
     {
       "id": "gcc-state-capacity",
-      "count": 145
+      "count": 146
     },
     {
       "id": "governed-autonomy",
@@ -47,11 +47,11 @@
     },
     {
       "id": "banking-execution",
-      "count": 42
+      "count": 43
     },
     {
       "id": "control-plane",
-      "count": 30
+      "count": 31
     },
     {
       "id": "responsible-ai",
@@ -62,8 +62,8 @@
     {
       "id": "Agents",
       "type": "concept",
-      "count": 295,
-      "score": 22359,
+      "count": 296,
+      "score": 22437,
       "layer": 5,
       "themes": [
         "workflow-economics",
@@ -94,8 +94,8 @@
     {
       "id": "UAE",
       "type": "place",
-      "count": 41,
-      "score": 3551,
+      "count": 42,
+      "score": 3641,
       "layer": 5,
       "themes": [
         "gcc-state-capacity",
@@ -291,6 +291,19 @@
       "lastSeen": "August 30, 2026"
     },
     {
+      "id": "First Abu Dhabi Bank",
+      "type": "bank",
+      "count": 5,
+      "score": 446,
+      "layer": 5,
+      "themes": [
+        "banking-execution",
+        "gcc-state-capacity"
+      ],
+      "firstSeen": "August 18, 2026",
+      "lastSeen": "November 03, 2026"
+    },
+    {
       "id": "China",
       "type": "place",
       "count": 5,
@@ -332,19 +345,6 @@
       ],
       "firstSeen": "August 14, 2026",
       "lastSeen": "October 21, 2026"
-    },
-    {
-      "id": "First Abu Dhabi Bank",
-      "type": "bank",
-      "count": 4,
-      "score": 356,
-      "layer": 5,
-      "themes": [
-        "banking-execution",
-        "gcc-state-capacity"
-      ],
-      "firstSeen": "August 18, 2026",
-      "lastSeen": "November 03, 2026"
     },
     {
       "id": "Humain",
@@ -704,6 +704,18 @@
       ],
       "firstSeen": "November 09, 2026",
       "lastSeen": "November 10, 2026"
+    },
+    {
+      "id": "DeepSeek",
+      "type": "lab",
+      "count": 1,
+      "score": 72,
+      "layer": 4,
+      "themes": [
+        "control-plane"
+      ],
+      "firstSeen": "December 30, 2026",
+      "lastSeen": "December 30, 2026"
     }
   ],
   "edges": [
@@ -813,6 +825,11 @@
       "weight": 4
     },
     {
+      "source": "First Abu Dhabi Bank",
+      "target": "UAE",
+      "weight": 4
+    },
+    {
       "source": "Saudi Arabia",
       "target": "UAE",
       "weight": 4
@@ -826,11 +843,6 @@
       "source": "Agents",
       "target": "GPT",
       "weight": 4
-    },
-    {
-      "source": "First Abu Dhabi Bank",
-      "target": "UAE",
-      "weight": 3
     },
     {
       "source": "ADIB",

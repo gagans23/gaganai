@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-29",
+  "generated": "2026-12-30",
   "windowDays": 14,
-  "ledgerRecords": 476,
+  "ledgerRecords": 479,
   "method": "Trajectory compares the last 14 days against the 14 before it. A cluster is called close only when several independent actors repeat the same structural move. Counts are shown so a thin read stays visibly thin.",
   "trajectory": [
     {
@@ -20,9 +20,9 @@
       "id": "governed-autonomy",
       "title": "The product is governed autonomy — capability and its leash shipped together.",
       "trend": "steady",
-      "detail": "25 in the last 14 days vs 35 before.",
-      "recent": 25,
-      "prior": 35,
+      "detail": "24 in the last 14 days vs 38 before.",
+      "recent": 24,
+      "prior": 38,
       "distinctActors": 13,
       "distinctRegions": 2,
       "signalCount": 4,
@@ -32,10 +32,10 @@
       "id": "gulf-industrialising",
       "title": "The Gulf is industrialising AI — ambition hardening into capacity.",
       "trend": "steady",
-      "detail": "9 in the last 14 days vs 15 before.",
-      "recent": 9,
-      "prior": 15,
-      "distinctActors": 8,
+      "detail": "10 in the last 14 days vs 16 before.",
+      "recent": 10,
+      "prior": 16,
+      "distinctActors": 7,
       "distinctRegions": 1,
       "signalCount": 6,
       "whatFollows": "Capital commits before capability exists. Expect capacity, hiring, and vendor consolidation next — and procurement criteria to move once it lands."
@@ -43,10 +43,10 @@
     {
       "id": "labor-structural",
       "title": "The labor story turned structural — from 'does AI help' to 'which functions go away.'",
-      "trend": "steady",
-      "detail": "13 in the last 14 days vs 20 before.",
-      "recent": 13,
-      "prior": 20,
+      "trend": "cooling",
+      "detail": "11 in the last 14 days vs 22 before.",
+      "recent": 11,
+      "prior": 22,
       "distinctActors": 5,
       "distinctRegions": 1,
       "signalCount": 2,
@@ -126,7 +126,7 @@
       "id": "agent-capital",
       "label": "Capital forming around agent infrastructure",
       "count": 30,
-      "recent": 4,
+      "recent": 2,
       "distinctActors": 10,
       "distinctRegions": 2,
       "dominantTest": "Money",
@@ -286,17 +286,17 @@
   "heat": [
     {
       "theme": "workflow-economics",
-      "recent": 13,
-      "prior": 20,
-      "trend": "steady",
-      "detail": "13 in the last 14 days vs 20 before."
+      "recent": 11,
+      "prior": 22,
+      "trend": "cooling",
+      "detail": "11 in the last 14 days vs 22 before."
     },
     {
       "theme": "gcc-state-capacity",
       "recent": 8,
-      "prior": 12,
+      "prior": 13,
       "trend": "steady",
-      "detail": "8 in the last 14 days vs 12 before."
+      "detail": "8 in the last 14 days vs 13 before."
     },
     {
       "theme": "governed-autonomy",
@@ -307,31 +307,31 @@
     },
     {
       "theme": "banking-execution",
-      "recent": 2,
+      "recent": 3,
       "prior": 0,
       "trend": "emerging",
-      "detail": "2 in the last 14 days, nothing before it."
+      "detail": "3 in the last 14 days, nothing before it."
     },
     {
       "theme": "control-plane",
-      "recent": 0,
+      "recent": 1,
       "prior": 2,
       "trend": "cooling",
-      "detail": "0 in the last 14 days vs 2 before."
+      "detail": "1 in the last 14 days vs 2 before."
     }
   ],
   "movers": [
     {
       "entity": "Agents",
-      "count": 20
+      "count": 18
     },
     {
       "entity": "OpenAI",
-      "count": 7
+      "count": 6
     },
     {
       "entity": "UAE",
-      "count": 2
+      "count": 3
     },
     {
       "entity": "Google",

@@ -1,17 +1,17 @@
 {
-  "generated": "2026-12-29",
+  "generated": "2026-12-30",
   "month": "2026-06",
   "window": {
     "from": "June 15, 2026",
-    "to": "December 29, 2026"
+    "to": "December 30, 2026"
   },
   "stats": {
-    "stimuli": 476,
-    "signal": 419,
+    "stimuli": 479,
+    "signal": 421,
     "mapped": 19,
-    "noise": 57,
+    "noise": 58,
     "attractors": 4,
-    "unresolved": 400
+    "unresolved": 402
   },
   "attractors": [
     {
@@ -2379,6 +2379,24 @@
       ]
     },
     {
+      "title": "AI Agents and Your Money: 4 Uses, 0 Banks Named",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPVnVRVUd6YzdHSUp2YXVXOTBRQmk1TlRSQV81a2pDVlVtZWJoZDJ3TlhOVlZmY2dtNHdlUDd0eEZ2M21BYWo0OFExNjgxczdHazV5MjhITTJhOC1McmZUZUZkOTFKZ3h5YTN3WFU5VUd6bks0TzI5cUE1Y01jNEFFbVZJbGhubk1PbHdkYmRBd0JZQkVJTkJsdEtoemV2QjdUbkE?oc=5",
+      "layer": 5,
+      "date": "December 30, 2026",
+      "tests": [
+        "Criterion-shift"
+      ]
+    },
+    {
+      "title": "Globant selected by First Abu Dhabi Bank to drive its ai-native banking reinvention with FAB First",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOZzlyaWNWcDRIVGk5NVdEQ2ZYSjVFU05WQzRaLXNjNkExZjN1NWhtQ2tUWlRvTEs4QnZubTFlZ0cySUpnVUhQNzU1WXhzdU53S1JLcGRSdmN1bUlmbnBoZGphWUw5MjIxTWJmWHhWZm5uYUp3QmdtXzdBalByVnN6ZV81eUJaQVJLb0lNZk5rRENGb0duWF95ZWl1VktHbUladUxiSmxYTVdiZzZNc2VCMm5CT1E3MTJDSXdPTVdpTVlrc3prSUdnNnZWSTVkSF9seHNpM2dHLUROUWpPMmJ3amxyUTZvcWlpRWJGanYyWDRTQQ?oc=5",
+      "layer": 5,
+      "date": "December 30, 2026",
+      "tests": [
+        "Criterion-shift"
+      ]
+    },
+    {
       "title": "An AI-Powered Flash Crash Is Coming. The Market Isn’t Ready.",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNczF3THF1TU0wTHZoTXNHVkFkajhnZEg1bWgwOUt3d3dzVWVBeXQtZXE4QVlWSE91SWlnTkRaWXdyYXhETXhwa0hpdEhwZk9QV0JuZlQyblR2ZGY0bHlfTnBtV0tiRDB0V3hnVk9BRkVFQzBROFl3M240TThGQnUtaF9BNmxlVWdtLUdOSzBoQjNua3I5U3hUaWRFaENpcW9lWWsw?oc=5",
       "layer": 5,
@@ -4224,6 +4242,11 @@
       "reason": "Tripped no structural test — capability or commentary. Watch whether it recurs or attaches to a rule, a price, or an institution."
     },
     {
+      "title": "DeepSeek Unveils RSI Roadmap, Explores Next-Gen Model Development",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOQ0lMSUtHX0U3bHNRWVdPTGdxaUJQcXVNM3gyeXdrUzRCU0QtQjRobEhVQTlGQzJjUjEzdkNmSkhoYUllQkVhZllCVWhHLVBIR0VWaklCQU9xTlB6YzhEcndDd28tekg3V1pQcHpwSllxVWRSaFNVWjVrb083bUZRdDU1ZDNfSEN5SjlYd3p1eEhPVG1obFNuYWo1cmVRM28?oc=5",
+      "reason": "Tripped no structural test — capability or commentary. Watch whether it recurs or attaches to a rule, a price, or an institution."
+    },
+    {
       "title": "What is Mistral AI? Everything to know about the OpenAI competitor",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOOGFMWVRTUTB1Mm9LMFJBUFQ1RjZ1ckJRSi1JMmtQQWxEVFZNOUlPYW5NYkJmeF9BNU0zaERVdmh1TDVBVGhSZXMwaG5HR0dPeTlmOEt4VE5uNl8weFR4OHlwdlRjNlJBUzd4cWItNGxNWEx5ZHJzc0lUOEcwWmpKbXhpTWlWUENFNVk1akJ1M05hWVhWcUQ2NDZEeXhaaWY5dEE?oc=5",
       "reason": "Tripped no structural test — capability or commentary. Watch whether it recurs or attaches to a rule, a price, or an institution."
@@ -4395,13 +4418,11 @@
     }
   ],
   "delta": {
-    "asOf": "2026-12-29",
-    "previous": "2026-12-28",
+    "asOf": "2026-12-30",
+    "previous": "2026-12-29",
     "newSignals": [
-      "Globant Selected by First Abu Dhabi Bank to Drive Its AI-Native Banking Reinvention with FAB First",
-      "Merchants Welcome AI Agents but Want Control Over the Customer Relationship",
-      "OpenAI resumes use of experimental model that organized AI agent wedding",
-      "UK's FCA Warns Against Sharing Banking Details With AI Agents"
+      "AI Agents and Your Money: 4 Uses, 0 Banks Named",
+      "Globant selected by First Abu Dhabi Bank to drive its ai-native banking reinvention with FAB First"
     ],
     "removedSignals": [],
     "changes": []
