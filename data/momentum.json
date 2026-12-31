@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-30",
+  "generated": "2026-12-31",
   "windowDays": 14,
-  "ledgerRecords": 479,
+  "ledgerRecords": 483,
   "method": "Trajectory compares the last 14 days against the 14 before it. A cluster is called close only when several independent actors repeat the same structural move. Counts are shown so a thin read stays visibly thin.",
   "trajectory": [
     {
@@ -20,9 +20,9 @@
       "id": "governed-autonomy",
       "title": "The product is governed autonomy — capability and its leash shipped together.",
       "trend": "steady",
-      "detail": "24 in the last 14 days vs 38 before.",
-      "recent": 24,
-      "prior": 38,
+      "detail": "25 in the last 14 days vs 35 before.",
+      "recent": 25,
+      "prior": 35,
       "distinctActors": 13,
       "distinctRegions": 2,
       "signalCount": 4,
@@ -32,10 +32,10 @@
       "id": "gulf-industrialising",
       "title": "The Gulf is industrialising AI — ambition hardening into capacity.",
       "trend": "steady",
-      "detail": "10 in the last 14 days vs 16 before.",
-      "recent": 10,
-      "prior": 16,
-      "distinctActors": 7,
+      "detail": "12 in the last 14 days vs 15 before.",
+      "recent": 12,
+      "prior": 15,
+      "distinctActors": 8,
       "distinctRegions": 1,
       "signalCount": 6,
       "whatFollows": "Capital commits before capability exists. Expect capacity, hiring, and vendor consolidation next — and procurement criteria to move once it lands."
@@ -43,10 +43,10 @@
     {
       "id": "labor-structural",
       "title": "The labor story turned structural — from 'does AI help' to 'which functions go away.'",
-      "trend": "cooling",
-      "detail": "11 in the last 14 days vs 22 before.",
-      "recent": 11,
-      "prior": 22,
+      "trend": "steady",
+      "detail": "12 in the last 14 days vs 21 before.",
+      "recent": 12,
+      "prior": 21,
       "distinctActors": 5,
       "distinctRegions": 1,
       "signalCount": 2,
@@ -193,8 +193,8 @@
     {
       "id": "agent-payments",
       "label": "Payment rails being rebuilt for machine actors",
-      "count": 8,
-      "recent": 0,
+      "count": 9,
+      "recent": 1,
       "distinctActors": 5,
       "distinctRegions": 2,
       "dominantTest": "Criterion-shift",
@@ -202,6 +202,11 @@
       "gap": "Enough independent actors to bind into a direction — needs an editorial read.",
       "whatFollows": "What buyers are judged on is changing. Expect roadmaps and RFP language to be rewritten around it within a cycle or two.",
       "examples": [
+        {
+          "title": "More than 50 Chinese payment firms targeted by hackers using AI tools",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQa2dEcFZHbXdtREp6bVZfQmhNRWxsZDZTUnVMODFVb1JYRE1QeWJIU2E5cV9UTFBYbGpiTXBYOGo5ODd5c1IxX3BwVFBSYnNsemF0MnFuOXVxdTZCS2RuZkVmS2lGckFlb3hTTWlVeVM4S2VuT0w3ekdQcE1LRTBLQjkyZ3dXWGUtMERLLXdtQUEzT1EwaHBlZmFzMHA1UFgwS2lUWE9wTnRudw?oc=5",
+          "date": "December 31, 2026"
+        },
         {
           "title": "AI in Finance – News on AI in Banking & Payments",
           "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFA0TGZZMDFwNXpwanlCbURRX2tKNG02bU5uSWdVZTctTThyYU9hMEVzZnNtV2d6V29NRzhaZUF5OXR1SWdvRFhr?oc=5",
@@ -216,11 +221,6 @@
           "title": "Agentic AI can cut banks' transaction monitoring workload by up to 50%: McKinsey",
           "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQblR5MS0wN25jNTk2djZyVHVSbTFXa2tkUUFLX2FEN01YbUxYUUVJVVJIeEFnampyY3pVV1R2Z0gtbUZiMUQ5RGlzdGZpdmZORVk0bEEwZkcteWdkWWYyZW5UV2lBZUtMNG0wa1RJU2hXcXpuOVM3OTBPSHdGYVFxU1c3eWpsN1FCcWNibXFENUtNR2RxX1RtbG53NDFOcWZJSDlzWXBB?oc=5",
           "date": "October 29, 2026"
-        },
-        {
-          "title": "Should Government Websites Block Personal AI Agent Transactions?",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPMk96QWlXWXlleDdULTRxeV9ES1gxNlA4dlpGQXViQTVlTkozVTZ1REsxSmlCYzVCVWFxNFVHSUduQ2padU1iYncwSnlqT0lNX0xNbEYyeEdmTGkzQVp0eEY4b3FUNjdIdGJqa1JSLUZCSGNhejVRTmpPTmRYemMwc2x3MXpLRThVZVJnekpMOUpWOTFYenB1bUtlaHYxMVB6YnlEMWpEWVAxcmFtV2JhQW5aNWQtcWZBWkJr?oc=5",
-          "date": "October 26, 2026"
         }
       ]
     },
@@ -286,31 +286,31 @@
   "heat": [
     {
       "theme": "workflow-economics",
-      "recent": 11,
-      "prior": 22,
-      "trend": "cooling",
-      "detail": "11 in the last 14 days vs 22 before."
+      "recent": 12,
+      "prior": 21,
+      "trend": "steady",
+      "detail": "12 in the last 14 days vs 21 before."
     },
     {
       "theme": "gcc-state-capacity",
-      "recent": 8,
-      "prior": 13,
+      "recent": 9,
+      "prior": 12,
       "trend": "steady",
-      "detail": "8 in the last 14 days vs 13 before."
+      "detail": "9 in the last 14 days vs 12 before."
+    },
+    {
+      "theme": "banking-execution",
+      "recent": 5,
+      "prior": 0,
+      "trend": "emerging",
+      "detail": "5 in the last 14 days, nothing before it."
     },
     {
       "theme": "governed-autonomy",
       "recent": 4,
-      "prior": 10,
+      "prior": 8,
       "trend": "cooling",
-      "detail": "4 in the last 14 days vs 10 before."
-    },
-    {
-      "theme": "banking-execution",
-      "recent": 3,
-      "prior": 0,
-      "trend": "emerging",
-      "detail": "3 in the last 14 days, nothing before it."
+      "detail": "4 in the last 14 days vs 8 before."
     },
     {
       "theme": "control-plane",
@@ -323,14 +323,18 @@
   "movers": [
     {
       "entity": "Agents",
-      "count": 18
+      "count": 19
     },
     {
       "entity": "OpenAI",
-      "count": 6
+      "count": 7
     },
     {
       "entity": "UAE",
+      "count": 4
+    },
+    {
+      "entity": "First Abu Dhabi Bank",
       "count": 3
     },
     {
@@ -347,10 +351,6 @@
     },
     {
       "entity": "United States",
-      "count": 2
-    },
-    {
-      "entity": "Anthropic",
       "count": 2
     }
   ]

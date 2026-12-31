@@ -1,17 +1,17 @@
 {
-  "generated": "2026-12-30",
+  "generated": "2026-12-31",
   "month": "2026-06",
   "window": {
     "from": "June 15, 2026",
-    "to": "December 30, 2026"
+    "to": "December 31, 2026"
   },
   "stats": {
-    "stimuli": 479,
-    "signal": 421,
+    "stimuli": 483,
+    "signal": 425,
     "mapped": 19,
     "noise": 58,
     "attractors": 4,
-    "unresolved": 402
+    "unresolved": 406
   },
   "attractors": [
     {
@@ -1261,6 +1261,16 @@
       ]
     },
     {
+      "title": "More than 50 Chinese payment firms targeted by hackers using AI tools",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQa2dEcFZHbXdtREp6bVZfQmhNRWxsZDZTUnVMODFVb1JYRE1QeWJIU2E5cV9UTFBYbGpiTXBYOGo5ODd5c1IxX3BwVFBSYnNsemF0MnFuOXVxdTZCS2RuZkVmS2lGckFlb3hTTWlVeVM4S2VuT0w3ekdQcE1LRTBLQjkyZ3dXWGUtMERLLXdtQUEzT1EwaHBlZmFzMHA1UFgwS2lUWE9wTnRudw?oc=5",
+      "layer": 5,
+      "date": "December 31, 2026",
+      "tests": [
+        "Mandate",
+        "Corroboration"
+      ]
+    },
+    {
       "title": "G42 and Microsoft deepen partnership to keep sensitive AI data inside the UAE",
       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQdUk1MnkySDFNUGVLaFlYY1NtQVRoNHFjMHVtN2xIVlI0OTg2SjQ4dm1mUDdDbklwNFZyS21DZ3pLakxqZFIwVVY5UVpIZEpkQ1A4b3AzMWxhQTJaNlNFUnpXN21VMnA2YzF6dXNGdU44UFJBMVJicnBmT1IycGNhMU9lclgwdnB0amhVcjBDTUY0Sld1cVZTcE5DRkJvR3VRaXVra3NwYndBLTdqM01vVmtZLXloWDNwYWNROUZjcUxJc3FRcy1hWFg2T3BEVFdJYzdhOW5n?oc=5",
       "layer": 3,
@@ -2392,6 +2402,33 @@
       "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOZzlyaWNWcDRIVGk5NVdEQ2ZYSjVFU05WQzRaLXNjNkExZjN1NWhtQ2tUWlRvTEs4QnZubTFlZ0cySUpnVUhQNzU1WXhzdU53S1JLcGRSdmN1bUlmbnBoZGphWUw5MjIxTWJmWHhWZm5uYUp3QmdtXzdBalByVnN6ZV81eUJaQVJLb0lNZk5rRENGb0duWF95ZWl1VktHbUladUxiSmxYTVdiZzZNc2VCMm5CT1E3MTJDSXdPTVdpTVlrc3prSUdnNnZWSTVkSF9seHNpM2dHLUROUWpPMmJ3amxyUTZvcWlpRWJGanYyWDRTQQ?oc=5",
       "layer": 5,
       "date": "December 30, 2026",
+      "tests": [
+        "Criterion-shift"
+      ]
+    },
+    {
+      "title": "Globant Selected By First Abu Dhabi Bank To Drive Its AI-Native Banking Reinvention With FAB First",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQVEVJMVBDTTFFSlFJTm1vdnhaOVE3N0JmNEoyaVItYUdKNmJuYy1ZeWkwcmR1c3E5Q3E5bm0xMVcxejhIbHN2TjRwZEpobzBQRUctUF9feVJ3ai1yMXNxSGFjQk1Ja3JibmJhZ0RRSnJuNjRhY1dIaURieDdabmhtVlR0a0ptWnduZHdYNG5oRVNFdktkSFliN0NpV2pyeDNCQmxiUVNHSHhkYnludTZiWUpfQ1d3OExqNDV1SHlJRWo3U0FVbW9N?oc=5",
+      "layer": 5,
+      "date": "December 31, 2026",
+      "tests": [
+        "Criterion-shift"
+      ]
+    },
+    {
+      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxONkw3bVVoVDlLdGxqT0JJN01JWnZ5YXFiZVdoNmZBNVNuS2hzMzBhSTQwOVZNY3ltUGswUXQyX1R3OUkyUm5qOUp2UC1RaHFIckJZeGJHZ1p5UG1sRWZoeTFzZTlTUmJTYS1hNm9SR1o3UVA1VzdvX2JxSXQ4Wnoyb3RfZmUxWFdKeFZKSjJUYWE?oc=5",
+      "layer": 5,
+      "date": "December 31, 2026",
+      "tests": [
+        "Criterion-shift"
+      ]
+    },
+    {
+      "title": "Meta AI chief Alexandr Wang is 'sorry' for comments made about humans during tech event",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRVFjSXhUeTRMVWh0dXBCaVE1cGpzNHRmdzlrUlNlc0xHdDRmbmZJN3ota1dOTWJXWmZlSXJYczgtemo3UUhMVWNxWEpURExocnlNUVhsOUlycDdWeWJyTzBPemZGY282c0gybXZXa0JDbkpSYjRteVhDYWVOMURmeG9JQmVJZ1hOdEt6Vm8wU1hhTHJQMl9tQlhkSnlueWNkOGNoZ2E0dw?oc=5",
+      "layer": 5,
+      "date": "December 31, 2026",
       "tests": [
         "Criterion-shift"
       ]
@@ -4418,11 +4455,13 @@
     }
   ],
   "delta": {
-    "asOf": "2026-12-30",
-    "previous": "2026-12-29",
+    "asOf": "2026-12-31",
+    "previous": "2026-12-30",
     "newSignals": [
-      "AI Agents and Your Money: 4 Uses, 0 Banks Named",
-      "Globant selected by First Abu Dhabi Bank to drive its ai-native banking reinvention with FAB First"
+      "Globant Selected By First Abu Dhabi Bank To Drive Its AI-Native Banking Reinvention With FAB First",
+      "In defense of OpenAI’s anti-capitalist poet AI agents",
+      "Meta AI chief Alexandr Wang is 'sorry' for comments made about humans during tech event",
+      "More than 50 Chinese payment firms targeted by hackers using AI tools"
     ],
     "removedSignals": [],
     "changes": []

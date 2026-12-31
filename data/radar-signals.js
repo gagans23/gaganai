@@ -1,5 +1,5 @@
 window.GAGANAI_RADAR = {
-  "reviewed": "December 30, 2026",
+  "reviewed": "December 31, 2026",
   "filters": [
     "All",
     "GCC",
@@ -189,36 +189,47 @@ window.GAGANAI_RADAR = {
   "marketChatter": [
     {
       "platform": "Hacker News",
-      "name": "I built Culm, a JavaScript framework for coding agents",
-      "handle": "3 points / 2 comments",
+      "name": "Ask HN: What personal tool did you build with coding agents in 2026?",
+      "handle": "4 points / 3 comments",
       "role": "Builder discussion",
       "signal": "Early technical reaction from operators and builders.",
       "text": "Use this as sentiment and technical challenge data, then verify against primary sources before promoting it as news.",
-      "url": "https://news.ycombinator.com/item?id=51114697",
-      "published": "2026-12-30",
-      "score": 5
+      "url": "https://news.ycombinator.com/item?id=51128503",
+      "published": "2026-12-31",
+      "score": 7
     },
     {
       "platform": "Hacker News",
-      "name": "Show HN: Fincept – open-source finance terminal operated by AI agents",
-      "handle": "3 points / 1 comments",
+      "name": "Show HN: Whodis – SEE WHICH AGENTS VISIT YOUR SITE AND WHERE THEY GET STUCK",
+      "handle": "4 points / 0 comments",
       "role": "Builder discussion",
       "signal": "Early technical reaction from operators and builders.",
       "text": "Use this as sentiment and technical challenge data, then verify against primary sources before promoting it as news.",
-      "url": "https://news.ycombinator.com/item?id=51114328",
+      "url": "https://news.ycombinator.com/item?id=51124342",
       "published": "2026-12-30",
       "score": 4
     },
     {
       "platform": "Hacker News",
-      "name": "If AI Killed Coding, Why Am I So Busy?",
-      "handle": "2 points / 2 comments",
+      "name": "Show HN: Prometheus.md – bring Robert Anton Wilson's eight circuits to AI agents",
+      "handle": "3 points / 0 comments",
       "role": "Builder discussion",
       "signal": "Early technical reaction from operators and builders.",
       "text": "Use this as sentiment and technical challenge data, then verify against primary sources before promoting it as news.",
-      "url": "https://news.ycombinator.com/item?id=51116277",
+      "url": "https://news.ycombinator.com/item?id=51128367",
+      "published": "2026-12-31",
+      "score": 3
+    },
+    {
+      "platform": "Hacker News",
+      "name": "Region locks in Rust to stop coding agents rewriting set-in-stone code",
+      "handle": "3 points / 0 comments",
+      "role": "Builder discussion",
+      "signal": "Early technical reaction from operators and builders.",
+      "text": "Use this as sentiment and technical challenge data, then verify against primary sources before promoting it as news.",
+      "url": "https://news.ycombinator.com/item?id=51125098",
       "published": "2026-12-30",
-      "score": 4
+      "score": 3
     },
     {
       "platform": "X",
@@ -228,7 +239,7 @@ window.GAGANAI_RADAR = {
       "signal": "Useful for demos, founder claims, sudden objections, and sentiment shifts.",
       "text": "X is monitored as a live chatter surface. Claims from this stream need confirmation before becoming front-page news.",
       "url": "https://x.com/search?q=AI+agents+enterprise+governance+banking&src=typed_query&f=live",
-      "published": "2026-12-30",
+      "published": "2026-12-31",
       "score": 1
     },
     {
@@ -239,7 +250,7 @@ window.GAGANAI_RADAR = {
       "signal": "Useful for demos, founder claims, sudden objections, and sentiment shifts.",
       "text": "X is monitored as a live chatter surface. Claims from this stream need confirmation before becoming front-page news.",
       "url": "https://x.com/search?q=agentic+AI+deployment+failure+security&src=typed_query&f=live",
-      "published": "2026-12-30",
+      "published": "2026-12-31",
       "score": 1
     },
     {
@@ -250,7 +261,7 @@ window.GAGANAI_RADAR = {
       "signal": "Useful for demos, founder claims, sudden objections, and sentiment shifts.",
       "text": "X is monitored as a live chatter surface. Claims from this stream need confirmation before becoming front-page news.",
       "url": "https://x.com/search?q=GCC+AI+UAE+Saudi+agents+banking&src=typed_query&f=live",
-      "published": "2026-12-30",
+      "published": "2026-12-31",
       "score": 1
     },
     {
@@ -279,15 +290,6 @@ window.GAGANAI_RADAR = {
       "signal": "Useful for seeing what researchers and practitioners think is real versus overclaimed.",
       "text": "Good for checking whether a claimed advance is technically meaningful or just launch language.",
       "url": "https://www.reddit.com/r/MachineLearning/"
-    },
-    {
-      "platform": "GitHub",
-      "name": "GitHub Trending",
-      "handle": "github.com/trending",
-      "role": "Breakout repos, tooling velocity, and infrastructure momentum",
-      "signal": "Useful when a repo starts changing builder behavior before it generates enterprise headlines.",
-      "text": "Watch repos that cluster around agents, MCP, evals, observability, local inference, and deployment control.",
-      "url": "https://github.com/trending"
     }
   ],
   "workforceTracker": {
@@ -370,14 +372,18 @@ window.GAGANAI_RADAR = {
   "deskSummary": [
     {
       "desk": "Agentic Systems",
-      "count": 5
+      "count": 3
     },
     {
       "desk": "Banking AI",
+      "count": 3
+    },
+    {
+      "desk": "GCC Institutions",
       "count": 2
     },
     {
-      "desk": "Frontier Models",
+      "desk": "Workforce Faultline",
       "count": 2
     },
     {
@@ -385,11 +391,7 @@ window.GAGANAI_RADAR = {
       "count": 1
     },
     {
-      "desk": "GCC Institutions",
-      "count": 1
-    },
-    {
-      "desk": "Workforce Faultline",
+      "desk": "Frontier Models",
       "count": 1
     }
   ],
@@ -400,8 +402,8 @@ window.GAGANAI_RADAR = {
       "signals": [
         {
           "id": "signal-001",
-          "date": "Mon, 28 Dec 2026 07:38:00 GMT",
-          "title": "Globant selected by First Abu Dhabi Bank to drive its ai-native banking reinvention with FAB First",
+          "date": "Mon, 28 Dec 2026 06:45:25 GMT",
+          "title": "Globant Selected By First Abu Dhabi Bank To Drive Its AI-Native Banking Reinvention With FAB First",
           "region": "GCC",
           "category": "Financial Services AI",
           "tags": [
@@ -412,15 +414,15 @@ window.GAGANAI_RADAR = {
           ],
           "theme": "banking-execution",
           "score": 90,
-          "source": "zawya.com",
-          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOZzlyaWNWcDRIVGk5NVdEQ2ZYSjVFU05WQzRaLXNjNkExZjN1NWhtQ2tUWlRvTEs4QnZubTFlZ0cySUpnVUhQNzU1WXhzdU53S1JLcGRSdmN1bUlmbnBoZGphWUw5MjIxTWJmWHhWZm5uYUp3QmdtXzdBalByVnN6ZV81eUJaQVJLb0lNZk5rRENGb0duWF95ZWl1VktHbUladUxiSmxYTVdiZzZNc2VCMm5CT1E3MTJDSXdPTVdpTVlrc3prSUdnNnZWSTVkSF9seHNpM2dHLUROUWpPMmJ3amxyUTZvcWlpRWJGanYyWDRTQQ?oc=5",
-          "whatChanged": "Globant selected by First Abu Dhabi Bank to drive its ai-native banking reinvention with FAB First Zawya",
+          "source": "menafn.com",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQVEVJMVBDTTFFSlFJTm1vdnhaOVE3N0JmNEoyaVItYUdKNmJuYy1ZeWkwcmR1c3E5Q3E5bm0xMVcxejhIbHN2TjRwZEpobzBQRUctUF9feVJ3ai1yMXNxSGFjQk1Ja3JibmJhZ0RRSnJuNjRhY1dIaURieDdabmhtVlR0a0ptWnduZHdYNG5oRVNFdktkSFliN0NpV2pyeDNCQmxiUVNHSHhkYnludTZiWUpfQ1d3OExqNDV1SHlJRWo3U0FVbW9N?oc=5",
+          "whatChanged": "Globant Selected By First Abu Dhabi Bank To Drive Its AI-Native Banking Reinvention With FAB First MenaFN",
           "whyItMatters": "The financial-sector AI race is shifting from assistant adoption to governed workflow execution.",
           "readThrough": "Pick one high-value workflow and move it from copilot assistance to measured, governed action.",
           "freshness": "fresh",
           "source_type": "company",
           "sourceGrade": "B",
-          "newsQuality": 89,
+          "newsQuality": 82,
           "desk": "Banking AI",
           "evidenceStrength": "High",
           "gccRelevance": "Direct",
@@ -428,6 +430,32 @@ window.GAGANAI_RADAR = {
         },
         {
           "id": "signal-002",
+          "date": "Tue, 29 Dec 2026 23:05:10 GMT",
+          "title": "Meta AI chief Alexandr Wang is 'sorry' for comments made about humans during tech event",
+          "region": "GCC",
+          "category": "GCC / Middle East",
+          "tags": [
+            "GCC",
+            "Enterprise Platforms"
+          ],
+          "theme": "gcc-state-capacity",
+          "score": 88,
+          "source": "thenationalnews.com",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRVFjSXhUeTRMVWh0dXBCaVE1cGpzNHRmdzlrUlNlc0xHdDRmbmZJN3ota1dOTWJXWmZlSXJYczgtemo3UUhMVWNxWEpURExocnlNUVhsOUlycDdWeWJyTzBPemZGY282c0gybXZXa0JDbkpSYjRteVhDYWVOMURmeG9JQmVJZ1hOdEt6Vm8wU1hhTHJQMl9tQlhkSnlueWNkOGNoZ2E0dw?oc=5",
+          "whatChanged": "Meta AI chief Alexandr Wang is 'sorry' for comments made about humans during tech event The National",
+          "whyItMatters": "Public-sector AI programs are turning national ambition into procurement, infrastructure, and delivery pressure.",
+          "readThrough": "Track which announcements become funded platforms, procurement vehicles, and cross-agency operating capacity.",
+          "freshness": "fresh",
+          "source_type": "company",
+          "sourceGrade": "B",
+          "newsQuality": 89,
+          "desk": "GCC Institutions",
+          "evidenceStrength": "High",
+          "gccRelevance": "Direct",
+          "actionability": "Immediate"
+        },
+        {
+          "id": "signal-003",
           "date": "Sun, 27 Dec 2026 08:32:25 GMT",
           "title": "Nvidia Vera Rubin Ships With 10x Lower AI Inference Cost Claim as Cloud Providers Build Custom Chips",
           "region": "Global",
@@ -454,7 +482,7 @@ window.GAGANAI_RADAR = {
           "actionability": "Immediate"
         },
         {
-          "id": "signal-003",
+          "id": "signal-004",
           "date": "Fri, 25 Dec 2026 08:00:00 GMT",
           "title": "Top 20+ Predictions from Experts on AI Job Loss",
           "region": "Global",
@@ -478,33 +506,6 @@ window.GAGANAI_RADAR = {
           "evidenceStrength": "Medium",
           "gccRelevance": "Context",
           "actionability": "Immediate"
-        },
-        {
-          "id": "signal-006",
-          "date": "Tue, 29 Dec 2026 06:39:54 GMT",
-          "title": "UK's FCA Warns Against Sharing Banking Details With AI Agents",
-          "region": "GCC",
-          "category": "Agent Execution",
-          "tags": [
-            "GCC",
-            "Agents",
-            "Enterprise Platforms"
-          ],
-          "theme": "gcc-state-capacity",
-          "score": 78,
-          "source": "en.tempo.co",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPMl85VGxZNHIxS1JudVlPOGtOTThYdXl6VEdscEZSTEFqSUk4ZndoekFhVzhTUnhDXy14T1JBUnBLT3o1d1d1bGplV3QyZU9wZVdnWndyQ2dSNTd2Q2RXWmwtZGhjRVp1djVKWmVPaS1IMEdNOGx2QU1FYU5zUWlWbkNUVTFyRlVXbVN2cTBlQnl2LTJSYk5vNw?oc=5",
-          "whatChanged": "UK's FCA Warns Against Sharing Banking Details With AI Agents Tempo.co English",
-          "whyItMatters": "The model layer is only one part of the story; advantage is moving toward context, control, evaluation, and distribution.",
-          "readThrough": "Test the signal against your own workflows: does it change cost, control, speed, or decision quality?",
-          "freshness": "fresh",
-          "source_type": "company",
-          "sourceGrade": "B",
-          "newsQuality": 82,
-          "desk": "Agentic Systems",
-          "evidenceStrength": "High",
-          "gccRelevance": "Direct",
-          "actionability": "Immediate"
         }
       ]
     },
@@ -514,8 +515,8 @@ window.GAGANAI_RADAR = {
       "signals": [
         {
           "id": "signal-001",
-          "date": "Mon, 28 Dec 2026 07:38:00 GMT",
-          "title": "Globant selected by First Abu Dhabi Bank to drive its ai-native banking reinvention with FAB First",
+          "date": "Mon, 28 Dec 2026 06:45:25 GMT",
+          "title": "Globant Selected By First Abu Dhabi Bank To Drive Its AI-Native Banking Reinvention With FAB First",
           "region": "GCC",
           "category": "Financial Services AI",
           "tags": [
@@ -526,15 +527,15 @@ window.GAGANAI_RADAR = {
           ],
           "theme": "banking-execution",
           "score": 90,
-          "source": "zawya.com",
-          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOZzlyaWNWcDRIVGk5NVdEQ2ZYSjVFU05WQzRaLXNjNkExZjN1NWhtQ2tUWlRvTEs4QnZubTFlZ0cySUpnVUhQNzU1WXhzdU53S1JLcGRSdmN1bUlmbnBoZGphWUw5MjIxTWJmWHhWZm5uYUp3QmdtXzdBalByVnN6ZV81eUJaQVJLb0lNZk5rRENGb0duWF95ZWl1VktHbUladUxiSmxYTVdiZzZNc2VCMm5CT1E3MTJDSXdPTVdpTVlrc3prSUdnNnZWSTVkSF9seHNpM2dHLUROUWpPMmJ3amxyUTZvcWlpRWJGanYyWDRTQQ?oc=5",
-          "whatChanged": "Globant selected by First Abu Dhabi Bank to drive its ai-native banking reinvention with FAB First Zawya",
+          "source": "menafn.com",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQVEVJMVBDTTFFSlFJTm1vdnhaOVE3N0JmNEoyaVItYUdKNmJuYy1ZeWkwcmR1c3E5Q3E5bm0xMVcxejhIbHN2TjRwZEpobzBQRUctUF9feVJ3ai1yMXNxSGFjQk1Ja3JibmJhZ0RRSnJuNjRhY1dIaURieDdabmhtVlR0a0ptWnduZHdYNG5oRVNFdktkSFliN0NpV2pyeDNCQmxiUVNHSHhkYnludTZiWUpfQ1d3OExqNDV1SHlJRWo3U0FVbW9N?oc=5",
+          "whatChanged": "Globant Selected By First Abu Dhabi Bank To Drive Its AI-Native Banking Reinvention With FAB First MenaFN",
           "whyItMatters": "The financial-sector AI race is shifting from assistant adoption to governed workflow execution.",
           "readThrough": "Pick one high-value workflow and move it from copilot assistance to measured, governed action.",
           "freshness": "fresh",
           "source_type": "company",
           "sourceGrade": "B",
-          "newsQuality": 89,
+          "newsQuality": 82,
           "desk": "Banking AI",
           "evidenceStrength": "High",
           "gccRelevance": "Direct",
@@ -542,6 +543,32 @@ window.GAGANAI_RADAR = {
         },
         {
           "id": "signal-002",
+          "date": "Tue, 29 Dec 2026 23:05:10 GMT",
+          "title": "Meta AI chief Alexandr Wang is 'sorry' for comments made about humans during tech event",
+          "region": "GCC",
+          "category": "GCC / Middle East",
+          "tags": [
+            "GCC",
+            "Enterprise Platforms"
+          ],
+          "theme": "gcc-state-capacity",
+          "score": 88,
+          "source": "thenationalnews.com",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRVFjSXhUeTRMVWh0dXBCaVE1cGpzNHRmdzlrUlNlc0xHdDRmbmZJN3ota1dOTWJXWmZlSXJYczgtemo3UUhMVWNxWEpURExocnlNUVhsOUlycDdWeWJyTzBPemZGY282c0gybXZXa0JDbkpSYjRteVhDYWVOMURmeG9JQmVJZ1hOdEt6Vm8wU1hhTHJQMl9tQlhkSnlueWNkOGNoZ2E0dw?oc=5",
+          "whatChanged": "Meta AI chief Alexandr Wang is 'sorry' for comments made about humans during tech event The National",
+          "whyItMatters": "Public-sector AI programs are turning national ambition into procurement, infrastructure, and delivery pressure.",
+          "readThrough": "Track which announcements become funded platforms, procurement vehicles, and cross-agency operating capacity.",
+          "freshness": "fresh",
+          "source_type": "company",
+          "sourceGrade": "B",
+          "newsQuality": 89,
+          "desk": "GCC Institutions",
+          "evidenceStrength": "High",
+          "gccRelevance": "Direct",
+          "actionability": "Immediate"
+        },
+        {
+          "id": "signal-003",
           "date": "Sun, 27 Dec 2026 08:32:25 GMT",
           "title": "Nvidia Vera Rubin Ships With 10x Lower AI Inference Cost Claim as Cloud Providers Build Custom Chips",
           "region": "Global",
@@ -568,7 +595,7 @@ window.GAGANAI_RADAR = {
           "actionability": "Immediate"
         },
         {
-          "id": "signal-011",
+          "id": "signal-010",
           "date": "Fri, 24 Jul 2026 03:29:27 GMT",
           "title": "No, AI does not have 'free will'",
           "region": "GCC",
@@ -594,7 +621,7 @@ window.GAGANAI_RADAR = {
           "actionability": "Near-term"
         },
         {
-          "id": "signal-012",
+          "id": "signal-011",
           "date": "Fri, 24 Jul 2026 15:27:05 GMT",
           "title": "The Quiet Transformation of Risk Management Through AI",
           "region": "Global",
@@ -622,7 +649,7 @@ window.GAGANAI_RADAR = {
           "actionability": "Near-term"
         },
         {
-          "id": "signal-006",
+          "id": "signal-005",
           "date": "Tue, 29 Dec 2026 06:39:54 GMT",
           "title": "UK's FCA Warns Against Sharing Banking Details With AI Agents",
           "region": "GCC",
@@ -647,33 +674,6 @@ window.GAGANAI_RADAR = {
           "evidenceStrength": "High",
           "gccRelevance": "Direct",
           "actionability": "Immediate"
-        },
-        {
-          "id": "signal-004",
-          "date": "Thu, 24 Dec 2026 12:21:50 GMT",
-          "title": "OpenAI resumes use of AI model where agents planned wedding and created 'daughter'",
-          "region": "GCC",
-          "category": "Agent Execution",
-          "tags": [
-            "GCC",
-            "Agents",
-            "Enterprise Platforms"
-          ],
-          "theme": "gcc-state-capacity",
-          "score": 78,
-          "source": "thenationalnews.com",
-          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOQjVNb2NGM25MZFIzam85MFEyZXFJTnoxUkR2TkhLX3lhelFsa2hnNmc5UWVTbnlpRzFoa2F2LWJTT2RoY3NIV2p3M1VoNzdORjV1TFkxVlVJTUVHYzZIMWcyRENkVGlGc1ExS2JVdlJlZjJHbUszRU04MFZYZnh5bHhTZHFlRTFtTjk2QmczZHVoTUNIeEFEUEZWR0xyQXFEaWpTdlh1U3N2bjQ2ZU1tWGtvSnRncWVnU0c1M1NOZnJocjlTVGVkeGFJSXF1a3VnS3FfbjhWOUk2QQ?oc=5",
-          "whatChanged": "OpenAI resumes use of AI model where agents planned wedding and created 'daughter' The National",
-          "whyItMatters": "The model layer is only one part of the story; advantage is moving toward context, control, evaluation, and distribution.",
-          "readThrough": "Test the signal against your own workflows: does it change cost, control, speed, or decision quality?",
-          "freshness": "fresh",
-          "source_type": "company",
-          "sourceGrade": "B",
-          "newsQuality": 89,
-          "desk": "Agentic Systems",
-          "evidenceStrength": "High",
-          "gccRelevance": "Direct",
-          "actionability": "Immediate"
         }
       ]
     },
@@ -682,7 +682,7 @@ window.GAGANAI_RADAR = {
       "description": "Still-important signals worth carrying until something stronger displaces them. This keeps the radar honest on thin-news days.",
       "signals": [
         {
-          "id": "signal-011",
+          "id": "signal-010",
           "date": "Fri, 24 Jul 2026 03:29:27 GMT",
           "title": "No, AI does not have 'free will'",
           "region": "GCC",
@@ -708,7 +708,7 @@ window.GAGANAI_RADAR = {
           "actionability": "Near-term"
         },
         {
-          "id": "signal-012",
+          "id": "signal-011",
           "date": "Fri, 24 Jul 2026 15:27:05 GMT",
           "title": "The Quiet Transformation of Risk Management Through AI",
           "region": "Global",
@@ -734,6 +734,32 @@ window.GAGANAI_RADAR = {
           "evidenceStrength": "Medium",
           "gccRelevance": "High read-through",
           "actionability": "Near-term"
+        },
+        {
+          "id": "signal-012",
+          "date": "Thu, 23 Jul 2026 10:48:59 GMT",
+          "title": "Amazon Cuts AGI Jobs While Pouring $200 Billion Into AI Infrastructure",
+          "region": "Global",
+          "category": "Enterprise Memory",
+          "tags": [
+            "Global",
+            "Enterprise Platforms"
+          ],
+          "theme": "workflow-economics",
+          "score": 84,
+          "source": "techtimes.com",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxONEVsS2tDMmd3bTBocVZTUUd2bnA2Y1JJM0xFSXhOaWpYYXAtQ0FJT2pSN3F0RE9vNW5mbkQ3ZUJ3MDNPeWEwZFp2b29INkhZUFI0X0RCT1p4ald4RkpYSG50VXVDS1lGY1dnSTZ0YkFLZXVVOHhuUDVVMGp2UFNSVDZrMTI1LVVDejNJeGloSXJUanNkSXRiclFiS1BnTzkxU2J1NEh2VmZQUHUxTFZjZUZyWjUtaEhYTm5R?oc=5",
+          "whatChanged": "Amazon Cuts AGI Jobs While Pouring $200 Billion Into AI Infrastructure Tech Times",
+          "whyItMatters": "The labor signal is shifting from headline layoffs to which functions are being redesigned and which control-heavy roles are being funded.",
+          "readThrough": "Track which roles are disappearing, which AI control or deployment roles are opening, and whether your workforce plan matches that shift.",
+          "freshness": "carry-forward",
+          "source_type": "company",
+          "sourceGrade": "B",
+          "newsQuality": 82,
+          "desk": "Workforce Faultline",
+          "evidenceStrength": "Medium",
+          "gccRelevance": "Context",
+          "actionability": "Near-term"
         }
       ]
     }
@@ -741,8 +767,8 @@ window.GAGANAI_RADAR = {
   "signals": [
     {
       "id": "signal-001",
-      "date": "Mon, 28 Dec 2026 07:38:00 GMT",
-      "title": "Globant selected by First Abu Dhabi Bank to drive its ai-native banking reinvention with FAB First",
+      "date": "Mon, 28 Dec 2026 06:45:25 GMT",
+      "title": "Globant Selected By First Abu Dhabi Bank To Drive Its AI-Native Banking Reinvention With FAB First",
       "region": "GCC",
       "category": "Financial Services AI",
       "tags": [
@@ -753,15 +779,15 @@ window.GAGANAI_RADAR = {
       ],
       "theme": "banking-execution",
       "score": 90,
-      "source": "zawya.com",
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOZzlyaWNWcDRIVGk5NVdEQ2ZYSjVFU05WQzRaLXNjNkExZjN1NWhtQ2tUWlRvTEs4QnZubTFlZ0cySUpnVUhQNzU1WXhzdU53S1JLcGRSdmN1bUlmbnBoZGphWUw5MjIxTWJmWHhWZm5uYUp3QmdtXzdBalByVnN6ZV81eUJaQVJLb0lNZk5rRENGb0duWF95ZWl1VktHbUladUxiSmxYTVdiZzZNc2VCMm5CT1E3MTJDSXdPTVdpTVlrc3prSUdnNnZWSTVkSF9seHNpM2dHLUROUWpPMmJ3amxyUTZvcWlpRWJGanYyWDRTQQ?oc=5",
-      "whatChanged": "Globant selected by First Abu Dhabi Bank to drive its ai-native banking reinvention with FAB First Zawya",
+      "source": "menafn.com",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQVEVJMVBDTTFFSlFJTm1vdnhaOVE3N0JmNEoyaVItYUdKNmJuYy1ZeWkwcmR1c3E5Q3E5bm0xMVcxejhIbHN2TjRwZEpobzBQRUctUF9feVJ3ai1yMXNxSGFjQk1Ja3JibmJhZ0RRSnJuNjRhY1dIaURieDdabmhtVlR0a0ptWnduZHdYNG5oRVNFdktkSFliN0NpV2pyeDNCQmxiUVNHSHhkYnludTZiWUpfQ1d3OExqNDV1SHlJRWo3U0FVbW9N?oc=5",
+      "whatChanged": "Globant Selected By First Abu Dhabi Bank To Drive Its AI-Native Banking Reinvention With FAB First MenaFN",
       "whyItMatters": "The financial-sector AI race is shifting from assistant adoption to governed workflow execution.",
       "readThrough": "Pick one high-value workflow and move it from copilot assistance to measured, governed action.",
       "freshness": "fresh",
       "source_type": "company",
       "sourceGrade": "B",
-      "newsQuality": 89,
+      "newsQuality": 82,
       "desk": "Banking AI",
       "evidenceStrength": "High",
       "gccRelevance": "Direct",
@@ -769,6 +795,32 @@ window.GAGANAI_RADAR = {
     },
     {
       "id": "signal-002",
+      "date": "Tue, 29 Dec 2026 23:05:10 GMT",
+      "title": "Meta AI chief Alexandr Wang is 'sorry' for comments made about humans during tech event",
+      "region": "GCC",
+      "category": "GCC / Middle East",
+      "tags": [
+        "GCC",
+        "Enterprise Platforms"
+      ],
+      "theme": "gcc-state-capacity",
+      "score": 88,
+      "source": "thenationalnews.com",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRVFjSXhUeTRMVWh0dXBCaVE1cGpzNHRmdzlrUlNlc0xHdDRmbmZJN3ota1dOTWJXWmZlSXJYczgtemo3UUhMVWNxWEpURExocnlNUVhsOUlycDdWeWJyTzBPemZGY282c0gybXZXa0JDbkpSYjRteVhDYWVOMURmeG9JQmVJZ1hOdEt6Vm8wU1hhTHJQMl9tQlhkSnlueWNkOGNoZ2E0dw?oc=5",
+      "whatChanged": "Meta AI chief Alexandr Wang is 'sorry' for comments made about humans during tech event The National",
+      "whyItMatters": "Public-sector AI programs are turning national ambition into procurement, infrastructure, and delivery pressure.",
+      "readThrough": "Track which announcements become funded platforms, procurement vehicles, and cross-agency operating capacity.",
+      "freshness": "fresh",
+      "source_type": "company",
+      "sourceGrade": "B",
+      "newsQuality": 89,
+      "desk": "GCC Institutions",
+      "evidenceStrength": "High",
+      "gccRelevance": "Direct",
+      "actionability": "Immediate"
+    },
+    {
+      "id": "signal-003",
       "date": "Sun, 27 Dec 2026 08:32:25 GMT",
       "title": "Nvidia Vera Rubin Ships With 10x Lower AI Inference Cost Claim as Cloud Providers Build Custom Chips",
       "region": "Global",
@@ -795,7 +847,7 @@ window.GAGANAI_RADAR = {
       "actionability": "Immediate"
     },
     {
-      "id": "signal-003",
+      "id": "signal-004",
       "date": "Fri, 25 Dec 2026 08:00:00 GMT",
       "title": "Top 20+ Predictions from Experts on AI Job Loss",
       "region": "Global",
@@ -821,61 +873,7 @@ window.GAGANAI_RADAR = {
       "actionability": "Immediate"
     },
     {
-      "id": "signal-004",
-      "date": "Thu, 24 Dec 2026 12:21:50 GMT",
-      "title": "OpenAI resumes use of AI model where agents planned wedding and created 'daughter'",
-      "region": "GCC",
-      "category": "Agent Execution",
-      "tags": [
-        "GCC",
-        "Agents",
-        "Enterprise Platforms"
-      ],
-      "theme": "gcc-state-capacity",
-      "score": 78,
-      "source": "thenationalnews.com",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOQjVNb2NGM25MZFIzam85MFEyZXFJTnoxUkR2TkhLX3lhelFsa2hnNmc5UWVTbnlpRzFoa2F2LWJTT2RoY3NIV2p3M1VoNzdORjV1TFkxVlVJTUVHYzZIMWcyRENkVGlGc1ExS2JVdlJlZjJHbUszRU04MFZYZnh5bHhTZHFlRTFtTjk2QmczZHVoTUNIeEFEUEZWR0xyQXFEaWpTdlh1U3N2bjQ2ZU1tWGtvSnRncWVnU0c1M1NOZnJocjlTVGVkeGFJSXF1a3VnS3FfbjhWOUk2QQ?oc=5",
-      "whatChanged": "OpenAI resumes use of AI model where agents planned wedding and created 'daughter' The National",
-      "whyItMatters": "The model layer is only one part of the story; advantage is moving toward context, control, evaluation, and distribution.",
-      "readThrough": "Test the signal against your own workflows: does it change cost, control, speed, or decision quality?",
-      "freshness": "fresh",
-      "source_type": "company",
-      "sourceGrade": "B",
-      "newsQuality": 89,
-      "desk": "Agentic Systems",
-      "evidenceStrength": "High",
-      "gccRelevance": "Direct",
-      "actionability": "Immediate"
-    },
-    {
       "id": "signal-005",
-      "date": "Thu, 24 Dec 2026 06:47:41 GMT",
-      "title": "AI Agents and Your Money: 4 Uses, 0 Banks Named",
-      "region": "GCC",
-      "category": "Agent Execution",
-      "tags": [
-        "GCC",
-        "Agents",
-        "Enterprise Platforms"
-      ],
-      "theme": "gcc-state-capacity",
-      "score": 78,
-      "source": "shattered.io",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPVnVRVUd6YzdHSUp2YXVXOTBRQmk1TlRSQV81a2pDVlVtZWJoZDJ3TlhOVlZmY2dtNHdlUDd0eEZ2M21BYWo0OFExNjgxczdHazV5MjhITTJhOC1McmZUZUZkOTFKZ3h5YTN3WFU5VUd6bks0TzI5cUE1Y01jNEFFbVZJbGhubk1PbHdkYmRBd0JZQkVJTkJsdEtoemV2QjdUbkE?oc=5",
-      "whatChanged": "AI Agents and Your Money: 4 Uses, 0 Banks Named shattered.io",
-      "whyItMatters": "The model layer is only one part of the story; advantage is moving toward context, control, evaluation, and distribution.",
-      "readThrough": "Test the signal against your own workflows: does it change cost, control, speed, or decision quality?",
-      "freshness": "fresh",
-      "source_type": "company",
-      "sourceGrade": "B",
-      "newsQuality": 89,
-      "desk": "Agentic Systems",
-      "evidenceStrength": "High",
-      "gccRelevance": "Direct",
-      "actionability": "Immediate"
-    },
-    {
-      "id": "signal-006",
       "date": "Tue, 29 Dec 2026 06:39:54 GMT",
       "title": "UK's FCA Warns Against Sharing Banking Details With AI Agents",
       "region": "GCC",
@@ -902,36 +900,37 @@ window.GAGANAI_RADAR = {
       "actionability": "Immediate"
     },
     {
-      "id": "signal-007",
-      "date": "Thu, 24 Dec 2026 21:09:00 GMT",
-      "title": "OpenAI resumes use of experimental model that organized AI agent wedding",
+      "id": "signal-006",
+      "date": "Sun, 27 Dec 2026 23:02:00 GMT",
+      "title": "More than 50 Chinese payment firms targeted by hackers using AI tools",
       "region": "Global",
-      "category": "Agent Execution",
+      "category": "Financial Services AI",
       "tags": [
         "Global",
-        "Agents",
+        "Financial Services",
+        "Banks",
         "Enterprise Platforms"
       ],
-      "theme": "workflow-economics",
-      "score": 74,
+      "theme": "banking-execution",
+      "score": 78,
       "source": "siliconangle.com",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPclhBX244RXZDMXFrSWltVGhudnVKWFBFOWlYbl9wb3VvdHNYWU9OZU9TZmlRb2lrOXIzSXU2MDFSTUVuQzFYN2RZV0hVSW83YURJdXNOdGtVeEo1ZHVkNGUxc2h5bmhfMjFNM0ZHY21pVm10c1VVUUhJd0F6dl9JQl90Vy13ZHRCSVlrODIyZkM1QU5TNUh6cVRjNTk0eGZMd2RGQmtKR3c5U1BvV1E?oc=5",
-      "whatChanged": "OpenAI resumes use of experimental model that organized AI agent wedding SiliconANGLE",
-      "whyItMatters": "The model layer is only one part of the story; advantage is moving toward context, control, evaluation, and distribution.",
-      "readThrough": "Test the signal against your own workflows: does it change cost, control, speed, or decision quality?",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQa2dEcFZHbXdtREp6bVZfQmhNRWxsZDZTUnVMODFVb1JYRE1QeWJIU2E5cV9UTFBYbGpiTXBYOGo5ODd5c1IxX3BwVFBSYnNsemF0MnFuOXVxdTZCS2RuZkVmS2lGckFlb3hTTWlVeVM4S2VuT0w3ekdQcE1LRTBLQjkyZ3dXWGUtMERLLXdtQUEzT1EwaHBlZmFzMHA1UFgwS2lUWE9wTnRudw?oc=5",
+      "whatChanged": "More than 50 Chinese payment firms targeted by hackers using AI tools SiliconANGLE",
+      "whyItMatters": "Payments, onboarding, fraud, and compliance workflows are becoming early tests for AI-native operating leverage.",
+      "readThrough": "Watch where AI reduces onboarding friction, fraud loss, compliance cost, or transaction handling time.",
       "freshness": "fresh",
       "source_type": "company",
       "sourceGrade": "B",
-      "newsQuality": 90,
-      "desk": "Agentic Systems",
-      "evidenceStrength": "High",
-      "gccRelevance": "Context",
+      "newsQuality": 82,
+      "desk": "Banking AI",
+      "evidenceStrength": "Medium",
+      "gccRelevance": "High read-through",
       "actionability": "Immediate"
     },
     {
-      "id": "signal-008",
-      "date": "Wed, 23 Dec 2026 18:51:10 GMT",
-      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+      "id": "signal-007",
+      "date": "Thu, 24 Dec 2026 22:32:42 GMT",
+      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
       "region": "Global",
       "category": "Agent Execution",
       "tags": [
@@ -942,16 +941,43 @@ window.GAGANAI_RADAR = {
       "theme": "workflow-economics",
       "score": 74,
       "source": "techcrunch.com",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNbDl5TmdOSFNHSFN5QVVOaVk2Zlk5c2tOMk9pZ1NUSXd0cEg2RmxObm1xUm1QWmI1eUdnWnFzdUZZemJDNE5Ib1duSXFlZzBfTHJ2T0xkblZhYm9xb3A0Y1VYZU5rUko5M1NvbHVFUjBCRWxzZk9CU1ltU0FleVJLRlFONm4zZ05GSC1jaTQ0YTh3SFd0NGpBY0E1SnJ1VktTRllN?oc=5",
-      "whatChanged": "Inside Anthropic, AI agents run the show and humans try to catch up TechCrunch",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxONkw3bVVoVDlLdGxqT0JJN01JWnZ5YXFiZVdoNmZBNVNuS2hzMzBhSTQwOVZNY3ltUGswUXQyX1R3OUkyUm5qOUp2UC1RaHFIckJZeGJHZ1p5UG1sRWZoeTFzZTlTUmJTYS1hNm9SR1o3UVA1VzdvX2JxSXQ4Wnoyb3RfZmUxWFdKeFZKSjJUYWE?oc=5",
+      "whatChanged": "In defense of OpenAI’s anti-capitalist poet AI agents TechCrunch",
       "whyItMatters": "The model layer is only one part of the story; advantage is moving toward context, control, evaluation, and distribution.",
       "readThrough": "Test the signal against your own workflows: does it change cost, control, speed, or decision quality?",
       "freshness": "fresh",
-      "source_type": "company",
-      "sourceGrade": "B",
+      "source_type": "developer",
+      "sourceGrade": "C",
       "newsQuality": 90,
       "desk": "Agentic Systems",
-      "evidenceStrength": "High",
+      "evidenceStrength": "Medium",
+      "gccRelevance": "Context",
+      "actionability": "Watchlist"
+    },
+    {
+      "id": "signal-008",
+      "date": "Mon, 28 Dec 2026 08:00:00 GMT",
+      "title": "AI Models Discontinued in 2026: The Running List",
+      "region": "Global",
+      "category": "Model Intelligence",
+      "tags": [
+        "Global",
+        "Models",
+        "Enterprise Platforms"
+      ],
+      "theme": "control-plane",
+      "score": 72,
+      "source": "felloai.com",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE15Vnp4eEprZHlRejltZUFIRUxQNk4yQVRqVjNmWVUwbjgyZDREVmJnTHROVklZdDU2bFpJZUtGTW1IcHlVZXZieEctWEluWDNvT2R3d1V3?oc=5",
+      "whatChanged": "AI Models Discontinued in 2026: The Running List Fello AI",
+      "whyItMatters": "Model velocity matters most when it changes cost, capability, deployment architecture, or vendor leverage.",
+      "readThrough": "Evaluate whether the update changes a real workflow, not only benchmark posture.",
+      "freshness": "fresh",
+      "source_type": "company",
+      "sourceGrade": "B",
+      "newsQuality": 86,
+      "desk": "Agentic Systems",
+      "evidenceStrength": "Medium",
       "gccRelevance": "Context",
       "actionability": "Immediate"
     },
@@ -984,33 +1010,6 @@ window.GAGANAI_RADAR = {
     },
     {
       "id": "signal-010",
-      "date": "Fri, 25 Dec 2026 08:00:00 GMT",
-      "title": "GPT-7 Release Date: What We Know, and Why the Next GPT Probably Isn't GPT-7",
-      "region": "Global",
-      "category": "Model Intelligence",
-      "tags": [
-        "Global",
-        "Models",
-        "Enterprise Platforms"
-      ],
-      "theme": "control-plane",
-      "score": 72,
-      "source": "felloai.com",
-      "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE1GanMyREtHb3BBR0JCTU5qamxrcGZjS1BvZEE4RU1VWVlMYnJ6eGZnNHNRNFV2VXpUaE9ZWVVkNA?oc=5",
-      "whatChanged": "GPT-7 Release Date: What We Know, and Why the Next GPT Probably Isn't GPT-7 Fello AI",
-      "whyItMatters": "Model velocity matters most when it changes cost, capability, deployment architecture, or vendor leverage.",
-      "readThrough": "Evaluate whether the update changes a real workflow, not only benchmark posture.",
-      "freshness": "fresh",
-      "source_type": "company",
-      "sourceGrade": "B",
-      "newsQuality": 82,
-      "desk": "Frontier Models",
-      "evidenceStrength": "Medium",
-      "gccRelevance": "Context",
-      "actionability": "Immediate"
-    },
-    {
-      "id": "signal-011",
       "date": "Fri, 24 Jul 2026 03:29:27 GMT",
       "title": "No, AI does not have 'free will'",
       "region": "GCC",
@@ -1036,7 +1035,7 @@ window.GAGANAI_RADAR = {
       "actionability": "Near-term"
     },
     {
-      "id": "signal-012",
+      "id": "signal-011",
       "date": "Fri, 24 Jul 2026 15:27:05 GMT",
       "title": "The Quiet Transformation of Risk Management Through AI",
       "region": "Global",
@@ -1061,6 +1060,32 @@ window.GAGANAI_RADAR = {
       "desk": "Banking AI",
       "evidenceStrength": "Medium",
       "gccRelevance": "High read-through",
+      "actionability": "Near-term"
+    },
+    {
+      "id": "signal-012",
+      "date": "Thu, 23 Jul 2026 10:48:59 GMT",
+      "title": "Amazon Cuts AGI Jobs While Pouring $200 Billion Into AI Infrastructure",
+      "region": "Global",
+      "category": "Enterprise Memory",
+      "tags": [
+        "Global",
+        "Enterprise Platforms"
+      ],
+      "theme": "workflow-economics",
+      "score": 84,
+      "source": "techtimes.com",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxONEVsS2tDMmd3bTBocVZTUUd2bnA2Y1JJM0xFSXhOaWpYYXAtQ0FJT2pSN3F0RE9vNW5mbkQ3ZUJ3MDNPeWEwZFp2b29INkhZUFI0X0RCT1p4ald4RkpYSG50VXVDS1lGY1dnSTZ0YkFLZXVVOHhuUDVVMGp2UFNSVDZrMTI1LVVDejNJeGloSXJUanNkSXRiclFiS1BnTzkxU2J1NEh2VmZQUHUxTFZjZUZyWjUtaEhYTm5R?oc=5",
+      "whatChanged": "Amazon Cuts AGI Jobs While Pouring $200 Billion Into AI Infrastructure Tech Times",
+      "whyItMatters": "The labor signal is shifting from headline layoffs to which functions are being redesigned and which control-heavy roles are being funded.",
+      "readThrough": "Track which roles are disappearing, which AI control or deployment roles are opening, and whether your workforce plan matches that shift.",
+      "freshness": "carry-forward",
+      "source_type": "company",
+      "sourceGrade": "B",
+      "newsQuality": 82,
+      "desk": "Workforce Faultline",
+      "evidenceStrength": "Medium",
+      "gccRelevance": "Context",
       "actionability": "Near-term"
     }
   ]
