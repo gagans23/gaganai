@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-31",
+  "generated": "2027-01-01",
   "stats": {
-    "articles": 483,
+    "articles": 486,
     "entities": 50,
     "edges": 100
   },
@@ -9,7 +9,7 @@
     {
       "id": 5,
       "label": "Agents & Applications",
-      "count": 377
+      "count": 380
     },
     {
       "id": 4,
@@ -39,7 +39,7 @@
     },
     {
       "id": "gcc-state-capacity",
-      "count": 147
+      "count": 149
     },
     {
       "id": "governed-autonomy",
@@ -55,15 +55,15 @@
     },
     {
       "id": "responsible-ai",
-      "count": 13
+      "count": 14
     }
   ],
   "nodes": [
     {
       "id": "Agents",
       "type": "concept",
-      "count": 297,
-      "score": 22511,
+      "count": 299,
+      "score": 22667,
       "layer": 5,
       "themes": [
         "workflow-economics",
@@ -94,8 +94,8 @@
     {
       "id": "UAE",
       "type": "place",
-      "count": 43,
-      "score": 3731,
+      "count": 44,
+      "score": 3809,
       "layer": 5,
       "themes": [
         "gcc-state-capacity",
@@ -155,8 +155,8 @@
     {
       "id": "Governance",
       "type": "concept",
-      "count": 21,
-      "score": 1838,
+      "count": 22,
+      "score": 1925,
       "layer": 5,
       "themes": [
         "responsible-ai",
@@ -751,13 +751,13 @@
     },
     {
       "source": "Agents",
-      "target": "United States",
+      "target": "UAE",
       "weight": 13
     },
     {
       "source": "Agents",
-      "target": "UAE",
-      "weight": 12
+      "target": "United States",
+      "weight": 13
     },
     {
       "source": "Agents",

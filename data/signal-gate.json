@@ -1,17 +1,17 @@
 {
-  "generated": "2026-12-31",
+  "generated": "2027-01-01",
   "month": "2026-06",
   "window": {
     "from": "June 15, 2026",
-    "to": "December 31, 2026"
+    "to": "January 01, 2027"
   },
   "stats": {
-    "stimuli": 483,
-    "signal": 425,
+    "stimuli": 486,
+    "signal": 428,
     "mapped": 19,
     "noise": 58,
     "attractors": 4,
-    "unresolved": 406
+    "unresolved": 409
   },
   "attractors": [
     {
@@ -1271,6 +1271,16 @@
       ]
     },
     {
+      "title": "AI Is a Strategic Asset. Governance and Data Sovereignty Are Boardroom Responsibilities.",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNTlVIVHB1aDhnTXpFb1BWMTUxTkgzNG1JQ0lFUnJCQ0JoTGV1ZDd0UmpxX19tUUEyYjVUdmVjLWh4dHJsUHFfLUV6N0dBOVFvRUlhb1k5TFhzNGdlMldOTHI2dzdsNmNkZkFock9oYWlyZWlsSllLT1gyNUlTNTlKcE1mLUdPdU1na1RVRF9LZldFODczT0ZwQ0ROdmpZTHpFUXhRWEtYTTdyNElWU0Z0M0pITHVndkhEYjUzQU1qa0tjSlVv?oc=5",
+      "layer": 5,
+      "date": "January 01, 2027",
+      "tests": [
+        "Machinery",
+        "Corroboration"
+      ]
+    },
+    {
       "title": "G42 and Microsoft deepen partnership to keep sensitive AI data inside the UAE",
       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQdUk1MnkySDFNUGVLaFlYY1NtQVRoNHFjMHVtN2xIVlI0OTg2SjQ4dm1mUDdDbklwNFZyS21DZ3pLakxqZFIwVVY5UVpIZEpkQ1A4b3AzMWxhQTJaNlNFUnpXN21VMnA2YzF6dXNGdU44UFJBMVJicnBmT1IycGNhMU9lclgwdnB0amhVcjBDTUY0Sld1cVZTcE5DRkJvR3VRaXVra3NwYndBLTdqM01vVmtZLXloWDNwYWNROUZjcUxJc3FRcy1hWFg2T3BEVFdJYzdhOW5n?oc=5",
       "layer": 3,
@@ -2429,6 +2439,24 @@
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRVFjSXhUeTRMVWh0dXBCaVE1cGpzNHRmdzlrUlNlc0xHdDRmbmZJN3ota1dOTWJXWmZlSXJYczgtemo3UUhMVWNxWEpURExocnlNUVhsOUlycDdWeWJyTzBPemZGY282c0gybXZXa0JDbkpSYjRteVhDYWVOMURmeG9JQmVJZ1hOdEt6Vm8wU1hhTHJQMl9tQlhkSnlueWNkOGNoZ2E0dw?oc=5",
       "layer": 5,
       "date": "December 31, 2026",
+      "tests": [
+        "Criterion-shift"
+      ]
+    },
+    {
+      "title": "From deepfakes to rogue AI agents: Businesses in UAE face new era of cyber threats in 2027",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPVGdzUURERWpnTWRmNzh6cmp3bUVYU3o4T1JnbnZiWUpaSGVqeFFEc2hvWlBDTWFJXzRuV2ZfWU80cDkyQ25UU3cwZ1d3azBIQms2OUl2VWJZcTBtdXdKX2RRNFZXY1RPbTVvTkU3eDZvYVp6UFZqNHRSVjJvcVY3LU9IMjhhbEh6TzA2QVBySWoybkFUNlh4TGhYNWtmamgxbWlZVlNhajF6MHN6Ri1WMVhteU9qekNYcm9TNkZITlhUNVZvbWJSSnRuTVRWZnpDejdLOFYzMlhQOEZmekFyTWtfeDAzdw?oc=5",
+      "layer": 5,
+      "date": "January 01, 2027",
+      "tests": [
+        "Criterion-shift"
+      ]
+    },
+    {
+      "title": "South Korea mounts 'all-out efforts' to fix errors in homegrown AI service",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPQzBQazRzZzhCT1UyUkFfcWFTZ1lRU3ZicEx5b04zbGZwS0JGUERsODVtWF9pbUVWUjVkbVBkZ3YtV0pLX3Ixa3BYZWdSSVZvVndqd0pWdEFGeDF4N2xSakJNVFRjTHR6ZUJrSlNtajl4cjZWSXFrQjJZaGRRMmUzdHVtajFFWW9pdWx2UE5WS1N5N2FEcWVyNkRMdVowX1hoOURKc2k3UnJ2dER0bFdHZGxJQ1dkaUdaOHFUbEdJTEFiWlk?oc=5",
+      "layer": 5,
+      "date": "January 01, 2027",
       "tests": [
         "Criterion-shift"
       ]
@@ -4455,13 +4483,12 @@
     }
   ],
   "delta": {
-    "asOf": "2026-12-31",
-    "previous": "2026-12-30",
+    "asOf": "2027-01-01",
+    "previous": "2026-12-31",
     "newSignals": [
-      "Globant Selected By First Abu Dhabi Bank To Drive Its AI-Native Banking Reinvention With FAB First",
-      "In defense of OpenAI’s anti-capitalist poet AI agents",
-      "Meta AI chief Alexandr Wang is 'sorry' for comments made about humans during tech event",
-      "More than 50 Chinese payment firms targeted by hackers using AI tools"
+      "AI Is a Strategic Asset. Governance and Data Sovereignty Are Boardroom Responsibilities.",
+      "From deepfakes to rogue AI agents: Businesses in UAE face new era of cyber threats in 2027",
+      "South Korea mounts 'all-out efforts' to fix errors in homegrown AI service"
     ],
     "removedSignals": [],
     "changes": []
