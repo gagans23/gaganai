@@ -1,15 +1,15 @@
 {
-  "generated": "2027-01-01",
+  "generated": "2027-01-02",
   "windowDays": 14,
-  "ledgerRecords": 486,
+  "ledgerRecords": 489,
   "method": "Trajectory compares the last 14 days against the 14 before it. A cluster is called close only when several independent actors repeat the same structural move. Counts are shown so a thin read stays visibly thin.",
   "trajectory": [
     {
       "id": "governance-as-infrastructure",
       "title": "Governance is being poured as foundation, not bolted on after.",
       "trend": "emerging",
-      "detail": "1 in the last 14 days, nothing before it.",
-      "recent": 1,
+      "detail": "2 in the last 14 days, nothing before it.",
+      "recent": 2,
       "prior": 0,
       "distinctActors": 1,
       "distinctRegions": 1,
@@ -20,9 +20,9 @@
       "id": "governed-autonomy",
       "title": "The product is governed autonomy — capability and its leash shipped together.",
       "trend": "steady",
-      "detail": "26 in the last 14 days vs 33 before.",
+      "detail": "26 in the last 14 days vs 32 before.",
       "recent": 26,
-      "prior": 33,
+      "prior": 32,
       "distinctActors": 13,
       "distinctRegions": 2,
       "signalCount": 4,
@@ -32,9 +32,9 @@
       "id": "gulf-industrialising",
       "title": "The Gulf is industrialising AI — ambition hardening into capacity.",
       "trend": "steady",
-      "detail": "13 in the last 14 days vs 16 before.",
-      "recent": 13,
-      "prior": 16,
+      "detail": "14 in the last 14 days vs 14 before.",
+      "recent": 14,
+      "prior": 14,
       "distinctActors": 8,
       "distinctRegions": 1,
       "signalCount": 6,
@@ -293,10 +293,10 @@
     },
     {
       "theme": "gcc-state-capacity",
-      "recent": 10,
-      "prior": 13,
+      "recent": 11,
+      "prior": 12,
       "trend": "steady",
-      "detail": "10 in the last 14 days vs 13 before."
+      "detail": "11 in the last 14 days vs 12 before."
     },
     {
       "theme": "banking-execution",
@@ -308,9 +308,16 @@
     {
       "theme": "governed-autonomy",
       "recent": 4,
-      "prior": 8,
-      "trend": "cooling",
-      "detail": "4 in the last 14 days vs 8 before."
+      "prior": 7,
+      "trend": "steady",
+      "detail": "4 in the last 14 days vs 7 before."
+    },
+    {
+      "theme": "responsible-ai",
+      "recent": 2,
+      "prior": 0,
+      "trend": "emerging",
+      "detail": "2 in the last 14 days, nothing before it."
     },
     {
       "theme": "control-plane",
@@ -318,13 +325,6 @@
       "prior": 2,
       "trend": "cooling",
       "detail": "1 in the last 14 days vs 2 before."
-    },
-    {
-      "theme": "responsible-ai",
-      "recent": 1,
-      "prior": 0,
-      "trend": "emerging",
-      "detail": "1 in the last 14 days, nothing before it."
     }
   ],
   "movers": [

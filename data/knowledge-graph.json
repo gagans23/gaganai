@@ -1,7 +1,7 @@
 {
-  "generated": "2027-01-01",
+  "generated": "2027-01-02",
   "stats": {
-    "articles": 486,
+    "articles": 489,
     "entities": 50,
     "edges": 100
   },
@@ -9,7 +9,7 @@
     {
       "id": 5,
       "label": "Agents & Applications",
-      "count": 380
+      "count": 383
     },
     {
       "id": 4,
@@ -35,11 +35,11 @@
   "themes": [
     {
       "id": "workflow-economics",
-      "count": 201
+      "count": 202
     },
     {
       "id": "gcc-state-capacity",
-      "count": 149
+      "count": 150
     },
     {
       "id": "governed-autonomy",
@@ -55,15 +55,15 @@
     },
     {
       "id": "responsible-ai",
-      "count": 14
+      "count": 15
     }
   ],
   "nodes": [
     {
       "id": "Agents",
       "type": "concept",
-      "count": 299,
-      "score": 22667,
+      "count": 300,
+      "score": 22745,
       "layer": 5,
       "themes": [
         "workflow-economics",
@@ -155,8 +155,8 @@
     {
       "id": "Governance",
       "type": "concept",
-      "count": 22,
-      "score": 1925,
+      "count": 23,
+      "score": 2016,
       "layer": 5,
       "themes": [
         "responsible-ai",
@@ -715,7 +715,7 @@
         "control-plane"
       ],
       "firstSeen": "December 30, 2026",
-      "lastSeen": "December 31, 2026"
+      "lastSeen": "January 02, 2027"
     }
   ],
   "edges": [

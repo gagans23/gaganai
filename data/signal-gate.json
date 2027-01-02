@@ -1,17 +1,17 @@
 {
-  "generated": "2027-01-01",
+  "generated": "2027-01-02",
   "month": "2026-06",
   "window": {
     "from": "June 15, 2026",
-    "to": "January 01, 2027"
+    "to": "January 02, 2027"
   },
   "stats": {
-    "stimuli": 486,
-    "signal": 428,
+    "stimuli": 489,
+    "signal": 430,
     "mapped": 19,
-    "noise": 58,
+    "noise": 59,
     "attractors": 4,
-    "unresolved": 409
+    "unresolved": 411
   },
   "attractors": [
     {
@@ -1281,6 +1281,16 @@
       ]
     },
     {
+      "title": "Congress calls on top tech CEOs to testify on AI regulation",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQWV91Uk5EYVN6T24wMXpEVFFZUU1HUk1IcjltMjdVbGFpRkZnYThMRDQ5WmZNeVZobDZmWC1BTkV5NUs5ckVvd0hqWmI4QmJqMHNCYzBhNGNQWjkyRXF3T200M2cyYzFYeEZ1cTEwRTh4OHdRbXg3OExtX0drWWVnZ0JvM0JtU1ZmTnJWOWs0LXdNRFdIdWVTLThLSkY?oc=5",
+      "layer": 5,
+      "date": "January 02, 2027",
+      "tests": [
+        "Mandate",
+        "Corroboration"
+      ]
+    },
+    {
       "title": "G42 and Microsoft deepen partnership to keep sensitive AI data inside the UAE",
       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQdUk1MnkySDFNUGVLaFlYY1NtQVRoNHFjMHVtN2xIVlI0OTg2SjQ4dm1mUDdDbklwNFZyS21DZ3pLakxqZFIwVVY5UVpIZEpkQ1A4b3AzMWxhQTJaNlNFUnpXN21VMnA2YzF6dXNGdU44UFJBMVJicnBmT1IycGNhMU9lclgwdnB0amhVcjBDTUY0Sld1cVZTcE5DRkJvR3VRaXVra3NwYndBLTdqM01vVmtZLXloWDNwYWNROUZjcUxJc3FRcy1hWFg2T3BEVFdJYzdhOW5n?oc=5",
       "layer": 3,
@@ -2457,6 +2467,15 @@
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPQzBQazRzZzhCT1UyUkFfcWFTZ1lRU3ZicEx5b04zbGZwS0JGUERsODVtWF9pbUVWUjVkbVBkZ3YtV0pLX3Ixa3BYZWdSSVZvVndqd0pWdEFGeDF4N2xSakJNVFRjTHR6ZUJrSlNtajl4cjZWSXFrQjJZaGRRMmUzdHVtajFFWW9pdWx2UE5WS1N5N2FEcWVyNkRMdVowX1hoOURKc2k3UnJ2dER0bFdHZGxJQ1dkaUdaOHFUbEdJTEFiWlk?oc=5",
       "layer": 5,
       "date": "January 01, 2027",
+      "tests": [
+        "Criterion-shift"
+      ]
+    },
+    {
+      "title": "Banks push back as personal AI agents seek access to your money",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNQ3V3ZEhQU1M0WnNYMm5mOUE5NEpJQXhTM1VZTTdibWFVQU1KVS1pdENYZ19qUGZYbWdsZVN0VXVhOWZiVHVRekxUOUJNRDY2bXZqZDRZWG9FS3hadTM0ZW9kZHVzOFRxNDBveG1GenNGQnRKam9uQlo5ZVY0bXVnT29WcHh1dndJU2lwUVBQR0djTGNE?oc=5",
+      "layer": 5,
+      "date": "January 02, 2027",
       "tests": [
         "Criterion-shift"
       ]
@@ -4312,6 +4331,11 @@
       "reason": "Tripped no structural test — capability or commentary. Watch whether it recurs or attaches to a rule, a price, or an institution."
     },
     {
+      "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdnpxRFVvTlI4VGRhRUtkLVZQMkluMWZHTmZXOV9Ob3hXYXM4X2dobjR1WmZKR21neFlvQ09VSnY2Sm16TWJTLWEzMG5ZV2c4alpXVnB1OVNkOTZ6WGRGZG8wSWtlRzgxdlRhT19NY1ZRZW1ob2VOOTREMmxPSmpuTy1fQmljMWZkcDBDZlJhWWNGQmIweVI2eV9BcXFZUi00ZUZzdjctOWl0MUM4V3Fz?oc=5",
+      "reason": "Tripped no structural test — capability or commentary. Watch whether it recurs or attaches to a rule, a price, or an institution."
+    },
+    {
       "title": "What is Mistral AI? Everything to know about the OpenAI competitor",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOOGFMWVRTUTB1Mm9LMFJBUFQ1RjZ1ckJRSi1JMmtQQWxEVFZNOUlPYW5NYkJmeF9BNU0zaERVdmh1TDVBVGhSZXMwaG5HR0dPeTlmOEt4VE5uNl8weFR4OHlwdlRjNlJBUzd4cWItNGxNWEx5ZHJzc0lUOEcwWmpKbXhpTWlWUENFNVk1akJ1M05hWVhWcUQ2NDZEeXhaaWY5dEE?oc=5",
       "reason": "Tripped no structural test — capability or commentary. Watch whether it recurs or attaches to a rule, a price, or an institution."
@@ -4483,12 +4507,11 @@
     }
   ],
   "delta": {
-    "asOf": "2027-01-01",
-    "previous": "2026-12-31",
+    "asOf": "2027-01-02",
+    "previous": "2027-01-01",
     "newSignals": [
-      "AI Is a Strategic Asset. Governance and Data Sovereignty Are Boardroom Responsibilities.",
-      "From deepfakes to rogue AI agents: Businesses in UAE face new era of cyber threats in 2027",
-      "South Korea mounts 'all-out efforts' to fix errors in homegrown AI service"
+      "Banks push back as personal AI agents seek access to your money",
+      "Congress calls on top tech CEOs to testify on AI regulation"
     ],
     "removedSignals": [],
     "changes": []
